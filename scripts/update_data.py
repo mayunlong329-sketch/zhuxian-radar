@@ -805,17 +805,36 @@ def discover_mainlines(
 # ---------------------------------------------------------------------------
 
 def _fetch_stock_kline(code: str) -> tuple[str, list[Any]]:
-    """Fetch last 60 daily forward-adjusted K-line bars from Tencent ifzq."""
+    """Fetch last 60 daily forward-adjusted K-line bars (QQ Proxy primary + Sina fallback)."""
     mkt = "sh" if code.startswith(("6", "9")) else "sz"
     sym = f"{mkt}{code}"
-    url = f"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,,60,qfq"
+    # Primary: Tencent proxy.finance.qq.com (high-availability CDN)
+    url1 = f"https://proxy.finance.qq.com/ifzqgtimg/appstock/app/newfqkline/get?param={sym},day,,,60,qfq"
     try:
-        j = _get_json(url, timeout=5)
+        j = _get_json(url1, timeout=6)
         node = (j.get("data") or {}).get(sym) or {}
         rows = node.get("qfqday") or node.get("day") or []
-        return code, rows
+        if rows:
+            return code, rows
     except Exception:
-        return code, []
+        pass
+    # Fallback: Sina Finance daily K-line
+    url2 = (
+        "https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/"
+        f"CN_MarketData.getKLineData?symbol={sym}&scale=240&ma=no&datalen=60"
+    )
+    try:
+        arr = _get_json(url2, timeout=6)
+        if isinstance(arr, list) and arr:
+            rows = [
+                [r.get("day", ""), r.get("open", 0), r.get("close", 0), r.get("high", 0), r.get("low", 0), r.get("volume", 0)]
+                for r in arr
+                if isinstance(r, dict)
+            ]
+            return code, rows
+    except Exception:
+        pass
+    return code, []
 
 
 def _analyze_multi_wave_kline(code: str, rows: list[Any]) -> dict[str, Any] | None:
@@ -1055,7 +1074,7 @@ def detect_four_dragons(
 
     kline_map: dict[str, list[Any]] = {}
     if wave_cands:
-        with ThreadPoolExecutor(max_workers=10) as ex:
+        with ThreadPoolExecutor(max_workers=6) as ex:
             kline_map = dict(ex.map(_fetch_stock_kline, list(wave_cands.keys())))
 
     multi_wave_hits: list[dict[str, Any]] = []
