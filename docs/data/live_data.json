@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-12 18:02:56 CST",
+  "updated_at_cst": "2026-12-12 18:04:07 CST",
   "trade_date": "2026-12-11",
   "snapshot": {
     "sh_index": 3629.1,
@@ -3307,7 +3307,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技"
@@ -3321,7 +3321,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技",
@@ -3336,7 +3336,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技",
@@ -3351,7 +3351,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技"
@@ -3362,8 +3362,8 @@
     {
       "title": "安心支付被央行注销支付牌照",
       "summary": "12月11日，央行官网信息显示，北京安心支付有限公司（简称安心支付）支付牌照已于日前被正式注销，成为年内第13家被注销牌照的支付机构。天眼查显示，安心支付实际控制人为民生置业有限公司，后者由中国民生银行股份有限公司工会委员会100%持股。（中国基金报）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214386",
       "published_at": "2026-12-12T17:39:19+08:00",
       "importance": "S",
@@ -3377,13 +3377,13 @@
     {
       "title": "鲁比奥将离职以准备下届大选？美国务院：毫无根据的猜测",
       "summary": "12月11日，国务院负责全球公共事务的助理国务卿迪伦·约翰逊（Dylan Johnson）称，这一说法是“毫无根据的猜测”。国务院另一名官员表示，鲁比奥明年初的出访行程并没有因为对2028年大选的考量而改期。此前，《环球时报》援引美国广播公司（ABC News）10日的报道称，多名消息人士称，鲁比奥正为在2027年头几个月可能离开特朗普政府做准备，以启动总统竞选。（澎湃新闻）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214375",
       "published_at": "2026-12-12T14:08:00+08:00",
       "importance": "S",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
@@ -3423,7 +3423,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3448,8 +3448,8 @@
     {
       "title": "中信证券：对美股科技股持谨慎的观点",
       "summary": "中信证券表示，对美股科技股持谨慎的观点。黄仁勋2026年11月12日离任、11月23日回归以及12月份的听证会标志美股科技股的定价逻辑由产业基本面转向“产业发展+国际政治博弈的”双重影响。从对英伟达的影响来看，合规约束、创始人权威、产业信任、CEO精力分配四重因素使得AI产业发展的不确定性逐渐增强。同时全球AI Capex ROI、投资持续性等仍面临持续的挑战，不排除科技巨头在2026年四季度财报中主动下修2027年Capex指引的可能",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214377",
       "published_at": "2026-12-12T15:01:51+08:00",
       "importance": "A",
@@ -3731,97 +3731,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "滴滴出海提质增效 巴西外卖覆盖超150城",
-      "summary": "11月27日，滴滴在其官网发布第三季度业绩报告。滴滴国际业务持续提质增效，保持稳健增长，GTV同比增长55.9%。出行业务持续发挥生态锚点作用，连续三个季度实现盈利。巴西外卖服务已覆盖超过150个城市，进一步丰富了当地用户的日常生活服务选择。 作为国内较早“走出去”的互联网企业之一，滴滴国际业务已覆盖拉美、亚太和非洲的14个国家和地区，服务用户总数超过1亿。",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3206975",
-      "published_at": "2026-11-27T17:18:01+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "李泽湘、红杉押注的AI体育硬件「英汉思动力」，再获国科投资超亿元融资",
-      "summary": "2026年11月24日，深圳市英汉思动力科技有限公司正式宣布完成超亿元人民币B轮融资，本轮投资方为国科投资。据企业披露，本轮资金主要用于感知、控制、动力等核心机器人技术的研发与迭代、产能升级扩容，推进体育科技的市场化落地，并进一步加码海外渠道建设，搭建稳定的海外经销与用户服务体系。",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3204722",
-      "published_at": "2026-11-24T14:06:32+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "人形机器人与智能驾驶",
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "黑五订单洪峰承压，菜鸟英国三日达日均单量暴涨300%",
-      "summary": "菜鸟最新数据显示，11月英国三日达线路订单规模显著上涨，日均单量较10月环比增长超300%。在行业普遍出现舱位紧张、清关放缓、末端积压的旺季常态下，菜鸟英国三日达依旧保持稳定送达。 今年8月，菜鸟正式上线全球三日达服务，实现中英线路72小时门到门送达。9月，英国三日达增加“晚必赔”服务——订单超出约定送达时效，平台将主动赔付。这项规则将原本的时效体验，转化为明确的服务标准，精准适配大促期间商家对履约确定性的需求。",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3203874",
-      "published_at": "2026-11-23T10:07:05+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "三季度增速超30%，珀莱雅多品牌矩阵释能",
-      "summary": "天猫美妆“双11”开门红成交斩获四连冠，三季度业绩营收净利双提速，珀莱雅化妆品股份有限公司（以下简称“珀莱雅”）“多品牌、多品类”战略体现增长韧性。10月29日，珀莱雅披露2026年第三季度财务报告。报告显示，前三季度营收76.27亿元，同比增长7.46%，归母净利润12.56亿元，同比增长22.46%；其中，第三季度单季营收22.53亿元，同比增长29.76%。整体可见，珀莱雅的增速较上半年明显加快，前三季度营收增速近 30%。在行业",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3190402",
-      "published_at": "2026-10-29T19:06:36+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "老板电器三季度AI厨电营收占比升至27%，食神及小程序用户突破920万",
-      "summary": "10月27日，老板电器披露2026年三季报。比营收总量更值得看的是结构：三季度AI厨电在整体厨电销售中的营收占比升至27%，较上半年的24%继续提高。 用户侧同样在验证：食神APP及小程序累计服务用户超920万，三季度月均使用用户67万、同比增长63.4%；使用AI对话功能的用户占比达31%、约为年初的6.6倍，月均对话用户数同比增长127%。",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3187723",
-      "published_at": "2026-10-27T20:47:35+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "华为阔折叠6天销量环比提升近4成",
-      "summary": "在苹果首款折叠屏iPhone Duo正式预售后，10月16日至10月21日，华为Pura X Max销量环比增长38%。截至10月21日，华为阔折叠累计出货量突破321万台，华为阔直板累计出货量突破84万台。",
-      "source": "华尔街见闻·科技",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3183232",
-      "published_at": "2026-10-22T14:29:42+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与国产芯片"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -3835,7 +3750,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "B",
       "related_sectors": [
         "大宗商品与能源"
@@ -3849,7 +3764,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "B",
       "related_sectors": [
         "AI算力与科技"
@@ -3863,7 +3778,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -3877,7 +3792,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
-      "published_at": "2026-12-12T18:03:20+08:00",
+      "published_at": "2026-12-12T18:04:35+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -3888,8 +3803,8 @@
     {
       "title": "国家金融研究院吴晓求严正声明：停止传播不实误导内容",
       "summary": "国家金融研究院吴晓求12月12日发布严正声明：近期，有微信公众号发布文章（标题：原人大副校长：老百姓口袋里都没钱了，还在搞刺激消费，这是有问题的！），该文所用标题耸人听闻，断章取义、歪曲我的本意。在此郑重澄清：相关标题表述我从未说过。该公众号及类似公众号未经本人授权，对相关内容进行不当加工演绎，误导广大读者，已经对本人名誉造成不良影响。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214388",
       "published_at": "2026-12-12T17:55:42+08:00",
       "importance": "B",
@@ -3902,8 +3817,8 @@
     {
       "title": "宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
       "summary": "12月10日至12日，宏胜饮料集团有限公司在浙江杭州湘湖会议中心召开2026年度总结大会，参会人员包括各中心总监、各部门部长、各区域经理及省级经理等。知情人士透露，宏胜在会上提出2027年销售目标为300多亿元，并同步了38个现代渠道新品的推进进度，宏胜计划使用“哈兜兜”“呦yo快线”等商标，但相关产品目前尚未进入市场，仍处于前期规划阶段。（一财）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214387",
       "published_at": "2026-12-12T17:41:48+08:00",
       "importance": "B",
@@ -3916,8 +3831,8 @@
     {
       "title": "“量子之父”潘建伟：2035年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
       "summary": "12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。提到近期热议的AI对信息安全的影响，潘建伟表示，人工智能的发展不仅正对现行密码体系构成实质性威胁，也正在动摇后量子密码（PQC）的理论基础。（上证报）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214385",
       "published_at": "2026-12-12T17:31:42+08:00",
       "importance": "B",
@@ -3930,13 +3845,13 @@
     {
       "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
       "summary": "广珠（澳）高铁鹤洲至横琴段项目12月12日在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络，为琴澳一体化高质量发展注入新动能。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214384",
       "published_at": "2026-12-12T17:14:48+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3972,13 +3887,13 @@
     {
       "title": "多家追觅系公司股权遭冻结，追觅回应：属诉讼保全，不影响经营",
       "summary": "据天眼查信息显示，多家追觅系企业股权遭冻结。追觅方面对蓝鲸科技记者回应称，本次股权冻结是诉讼过程中对方申请的财产保全，属于正常司法程序，不等于资产处置，不会直接影响相关企业正常经营。公司正在积极应对诉讼，并依法推进股权冻结解除，后续相关进展将适时对外披露。（蓝鲸新闻）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214383",
       "published_at": "2026-12-12T16:20:23+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3986,13 +3901,13 @@
     {
       "title": "塞尔维亚首都郊区爆炸致人员死亡 700多人受伤",
       "summary": "塞尔维亚内务部官员12日说，首都贝尔格莱德郊区当天凌晨发生的爆炸事件已造成人员死亡，另有700多人受伤。 (新华社)",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214382",
       "published_at": "2026-12-12T16:14:27+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4028,8 +3943,8 @@
     {
       "title": "四川电网首次对直流控制保护系统实施改造",
       "summary": "经过60天施工、16天调试和168小时试运行，±500千伏德阳换流站直流控制保护系统完成“进口换国产”改造，全站核心硬件实现自主可控。这也是四川电网首次对直流控制保护系统实施改造。 (中国新闻网)",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214381",
       "published_at": "2026-12-12T15:53:48+08:00",
       "importance": "B",
@@ -4056,13 +3971,13 @@
     {
       "title": "英国宣布紧急调查公民信息可能遭泄露事件",
       "summary": "英国政府12月11日宣布，将紧急调查本国公民信息可能遭泄露事件。前一天，一名独立网络安全专家指出尼日利亚等六国的移民及海关系统曾经存在漏洞，他还发布了自己获取的英国哈里王子夫妇等名人护照打码图片。英国首相伯纳姆11日告诉媒体记者，尽管公民信息或遭泄露事件发生在别国，但仍对英国国家安全产生影响，英国内政部将负责紧急调查工作。（新华社）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214380",
       "published_at": "2026-12-12T15:30:42+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4070,13 +3985,13 @@
     {
       "title": "农业农村部：抓实农业基础研究、关键核心技术攻关和技术集成推广",
       "summary": "农业农村部党组12月11日召开会议。会议强调，要深刻领会我国经济社会发展取得的新进展新成效，准确把握明年经济工作的总体要求和政策取向，深入谋划农业农村领域贯彻落实举措，全力以赴做好明年“三农”工作，为推动经济社会高质量发展提供有力支撑。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214379",
       "published_at": "2026-12-12T15:22:14+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4084,13 +3999,13 @@
     {
       "title": "供应压力仍存，本周生猪均价继续下探",
       "summary": "据农业农村部监测，本周国内生猪价格呈现下滑走势，周均价环比下跌。据中国养猪网的数据，12月11日，生猪（外三元）价格为9.38元/公斤，与上周五（12月4日）的9.88元/公斤相比，下降5.1%。从一周均价来看，本周生猪均价为9.5元/公斤，与上周9.86元/公斤的均价相比，下降3.7%。卓创资讯预计未来一周全国行情或呈跌后微涨再微跌态势。未来一周生猪均价或环比下滑。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214378",
       "published_at": "2026-12-12T15:08:05+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4168,13 +4083,13 @@
     {
       "title": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全",
       "summary": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全。（英国金融时报）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214376",
       "published_at": "2026-12-12T14:26:51+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "DIVERGENCE",
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
@@ -4210,8 +4125,8 @@
     {
       "title": "沙特主导联军称拦截并摧毁两架胡塞武装无人机",
       "summary": "当地时间12月12日，沙特阿拉伯主导的多国联军发言人图尔基·马利基发表声明称，沙特防空系统当天拦截并摧毁了两架由也门胡塞武装发射的无人机。声明称，这两架无人机分别飞向沙特首都利雅得所在地区及沙特西部地区。当天早些时候，多国联军还宣布，沙特防空系统拦截并摧毁了两枚飞向利雅得的弹道导弹。（央视新闻）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214374",
       "published_at": "2026-12-12T13:33:13+08:00",
       "importance": "B",
@@ -4224,13 +4139,41 @@
     {
       "title": "伊朗革命卫队称俘获美军3架“红龙”无人机",
       "summary": "伊朗伊斯兰革命卫队11日发表声明称，其地面部队在伊朗南部领空成功控制美军3架“红龙”型单向攻击无人机。声明称，伊方通过“精准、智能”的行动俘获上述无人机。任何侵犯伊朗领空的行为均触及伊方“红线”，伊方有权作出回应。（新华社）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
       "url": "https://wallstreetcn.com/livenews/3214373",
       "published_at": "2026-12-12T13:32:01+08:00",
       "importance": "B",
       "related_sectors": [
         "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "天弘基金经理马龙升任副总，周晓明卸任副总",
+      "summary": "12月12日，天弘基金公告，总经理助理、知名基金经理马龙升任公司副总经理，这也意味着马龙加入天弘基金不到两年时间，就完成了从总经理助理到副总的关键一跃。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214372",
+      "published_at": "2026-12-12T13:21:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "雅保被传考虑出售中国四座锂精炼厂，雅保中国区总裁回应：对传言不作评论",
+      "summary": "近日，市场有消息称，美国雅保公司考虑出售其在中国的四座锂精炼厂。12月12日，雅保公司中国区总裁兼对外事务全球副总裁徐旸回应，对传言不作评论。（界面新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214371",
+      "published_at": "2026-12-12T13:18:07+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4973,10 +4916,9 @@
       "region": "domestic"
     },
     "华尔街见闻·A股": {
-      "ok": false,
-      "count": 0,
-      "region": "domestic",
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 18,
+      "region": "domestic"
     },
     "华尔街见闻·科技": {
       "ok": true,
@@ -4989,9 +4931,10 @@
       "region": "domestic"
     },
     "华尔街见闻·全球": {
-      "ok": true,
-      "count": 16,
-      "region": "overseas"
+      "ok": false,
+      "count": 0,
+      "region": "overseas",
+      "error": "The read operation timed out"
     },
     "CNBC Markets": {
       "ok": true,
@@ -5015,6 +4958,17 @@
     }
   },
   "update_history": [
+    {
+      "time_cst": "2026-12-12 18:04:07 CST",
+      "trade_date": "2026-12-11",
+      "sources_ok": "11/12",
+      "zt_zb_dt": "57涨停 / 15炸 / 6跌停",
+      "news_count": 90,
+      "s_news_count": 8,
+      "turnover_trillion": 1.71,
+      "top_mainline": "旅游及景区 (81.1分)",
+      "cycle_phase": "分歧震荡期（聚焦主线）"
+    },
     {
       "time_cst": "2026-12-12 18:02:56 CST",
       "trade_date": "2026-12-11",
