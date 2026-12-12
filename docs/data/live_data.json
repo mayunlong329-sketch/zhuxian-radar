@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-12 18:16:45 CST",
+  "updated_at_cst": "2026-12-12 18:30:41 CST",
   "trade_date": "2026-12-11",
   "snapshot": {
     "sh_index": 3629.1,
@@ -1212,9 +1212,10 @@
       "fbt": "13:44:06",
       "lbc": 1,
       "days_ct": "22天11板",
-      "logic": "【涨停反包穿越龙】22天内斩获 11 个涨停（经历分歧断板不死、今日再度反包涨停），所属【渔业】，成交 15.47 亿、封单 0.51 亿，具备跨周期资金记忆与筹码韧性。",
+      "logic": "【涨停反包穿越龙】22天内高频斩获 11 个涨停（经历分歧断板不死、今日再度反包涨停），所属【渔业】，成交 15.47 亿、封单 0.51 亿，具备极强跨周期资金记忆。",
       "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
-      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
+      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。",
+      "wave_label": "反包穿越"
     },
     {
       "code": "000521",
@@ -1232,9 +1233,10 @@
       "fbt": "13:20:42",
       "lbc": 1,
       "days_ct": "6天5板",
-      "logic": "【涨停反包穿越龙】6天内斩获 5 个涨停（经历分歧断板不死、今日再度反包涨停），所属【白色家电】，成交 17.58 亿、封单 1.16 亿，具备跨周期资金记忆与筹码韧性。",
+      "logic": "【涨停反包穿越龙】6天内高频斩获 5 个涨停（经历分歧断板不死、今日再度反包涨停），所属【白色家电】，成交 17.58 亿、封单 1.16 亿，具备极强跨周期资金记忆。",
       "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
-      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
+      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。",
+      "wave_label": "反包穿越"
     },
     {
       "code": "000525",
@@ -1252,35 +1254,17 @@
       "fbt": "09:47:03",
       "lbc": 1,
       "days_ct": "9天5板",
-      "logic": "【涨停反包穿越龙】9天内斩获 5 个涨停（经历分歧断板不死、今日再度反包涨停），所属【农化制品】，成交 13.43 亿、封单 0.52 亿，具备跨周期资金记忆与筹码韧性。",
+      "logic": "【涨停反包穿越龙】9天内高频斩获 5 个涨停（经历分歧断板不死、今日再度反包涨停），所属【农化制品】，成交 13.43 亿、封单 0.52 亿，具备极强跨周期资金记忆。",
       "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
-      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
-    },
-    {
-      "code": "603112",
-      "name": "华翔股份",
-      "role": "crossing_dragon",
-      "role_label": "穿越龙",
-      "sector_name": "家电零部",
-      "board_tag": "1连板 · 5天3板",
-      "price": 21.79,
-      "pct": 9.99,
-      "turnover_yi": 8.86,
-      "fund_yi": 0.91,
-      "ltsz_yi": 116.5,
-      "hs": 7.9,
-      "fbt": "11:14:23",
-      "lbc": 1,
-      "days_ct": "5天3板",
-      "logic": "【涨停反包穿越龙】5天内斩获 3 个涨停（经历分歧断板不死、今日再度反包涨停），所属【家电零部】，成交 8.86 亿、封单 0.91 亿，具备跨周期资金记忆与筹码韧性。",
-      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
-      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
+      "risk": "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。",
+      "wave_label": "反包穿越"
     },
     {
       "code": "002268",
       "name": "电科网安",
       "role": "crossing_dragon",
       "role_label": "穿越龙",
+      "wave_label": "趋势穿越",
       "sector_name": "计算机设",
       "board_tag": "10天6板 · 创60日新高",
       "price": 24.58,
@@ -1292,69 +1276,9 @@
       "fbt": "--",
       "lbc": 0,
       "days_ct": "10天6板 · 创60日新高",
-      "logic": "【趋势断板穿越龙】虽未封涨停但在大盘回调日逆势收涨 +5.04% 并创60日新高，所属【计算机设】，单日成交 31.88 亿、换手 15.5%（近期 10天6板），属于大资金换手走出的趋势穿越活口。",
+      "logic": "【趋势新高穿越龙】近期 10天6板 且在大盘回调日逆势收涨 +5.04% 创60日新高，所属【计算机设】，单日成交 31.88 亿、换手 15.5%，属于大资金换手走出的趋势穿越活口。",
       "strategy": "趋势穿越龙无需打板追高，重点观察盘中回踩5日线/分时均线的低吸承接，跌破前一日低点止损。",
       "risk": "高位大换手分歧加剧，若次日放量滞涨或跌破关键均线须果断止盈。"
-    },
-    {
-      "code": "002685",
-      "name": "华东重机",
-      "role": "crossing_dragon",
-      "role_label": "穿越龙",
-      "sector_name": "工程机械",
-      "board_tag": "2天1板 · 创60日新高",
-      "price": 9.75,
-      "pct": 4.28,
-      "turnover_yi": 49.32,
-      "fund_yi": 0.0,
-      "ltsz_yi": 98.2,
-      "hs": 49.2,
-      "fbt": "--",
-      "lbc": 0,
-      "days_ct": "2天1板 · 创60日新高",
-      "logic": "【趋势断板穿越龙】虽未封涨停但在大盘回调日逆势收涨 +4.28% 并创60日新高，所属【工程机械】，单日成交 49.32 亿、换手 49.2%（近期 2天1板），属于大资金换手走出的趋势穿越活口。",
-      "strategy": "趋势穿越龙无需打板追高，重点观察盘中回踩5日线/分时均线的低吸承接，跌破前一日低点止损。",
-      "risk": "高位大换手分歧加剧，若次日放量滞涨或跌破关键均线须果断止盈。"
-    },
-    {
-      "code": "002708",
-      "name": "光洋股份",
-      "role": "crossing_dragon",
-      "role_label": "穿越龙",
-      "sector_name": "汽车零部",
-      "board_tag": "放量趋势 · 创60日新高",
-      "price": 30.44,
-      "pct": 4.25,
-      "turnover_yi": 26.62,
-      "fund_yi": 0.0,
-      "ltsz_yi": 163.7,
-      "hs": 16.6,
-      "fbt": "--",
-      "lbc": 0,
-      "days_ct": "放量趋势 · 创60日新高",
-      "logic": "【趋势断板穿越龙】虽未封涨停但在大盘回调日逆势收涨 +4.25% 并创60日新高，所属【汽车零部】，单日成交 26.62 亿、换手 16.6%，属于大资金换手走出的趋势穿越活口。",
-      "strategy": "趋势穿越龙无需打板追高，重点观察盘中回踩5日线/分时均线的低吸承接，跌破前一日低点止损。",
-      "risk": "高位大换手分歧加剧，若次日放量滞涨或跌破关键均线须果断止盈。"
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "role": "crossing_dragon",
-      "role_label": "穿越龙",
-      "sector_name": "农产品加",
-      "board_tag": "高位巨量分歧 · 换手44.4%",
-      "price": 5.98,
-      "pct": -9.94,
-      "turnover_yi": 44.68,
-      "fund_yi": 0.0,
-      "ltsz_yi": 94.5,
-      "hs": 44.4,
-      "fbt": "--",
-      "lbc": 0,
-      "days_ct": "分歧反核观察",
-      "logic": "【穿越龙·高位分歧/反核观察】前期高人气跨周期标杆，当日高位巨量换手 44.4%（成交 44.68 亿）后跳水跌停，所属【农产品加】。此类超级辨识度穿越龙首次跌停需区分“洗盘反核”还是“见顶退潮”。",
-      "strategy": "严禁跌停板盲目接飞刀！次日盯紧集合竞价是否超预期反核、开盘能否快速翻红承接；若继续低开闷杀则确认周期退潮。",
-      "risk": "高位天量分歧波动极大，若反核失败容易触发连续补跌 A 杀，切忌幻想死扛。"
     },
     {
       "code": "000030",
@@ -3347,7 +3271,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技"
@@ -3361,7 +3285,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技",
@@ -3376,7 +3300,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技",
@@ -3449,7 +3373,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3762,7 +3686,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivealice-boss-huang-ran-amegaspeedlinked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well-5083419",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3776,7 +3700,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -3790,7 +3714,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "大宗商品与能源"
@@ -3804,7 +3728,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "AI算力与科技"
@@ -3818,7 +3742,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -3832,10 +3756,40 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
-      "published_at": "2026-12-12T18:17:05+08:00",
+      "published_at": "2026-12-12T18:31:02+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
+      "summary": "商务部新闻发言人：部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。近日，商务部约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。中方敦促美方尊重市场经济规律，停止泛化国家安全概念，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214391",
+      "published_at": "2026-12-12T18:29:04+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利",
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "商务部：提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定",
+      "summary": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问。问：有消息人士表示，商务部近期约谈了通用汽车等美国车企，能否介绍有关情况？ 答：长期以来，中国政府欢迎美国车企来华投资兴业，并致力于提供稳定、公平和可预期的营商环境，使得所有外国企业能够在华与中国企业、中国产品开展公平、公正的竞争。中方信守承诺、履行世贸组织规则，所付出的行动有目共睹。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3214390",
+      "published_at": "2026-12-12T18:26:50+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利",
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4214,20 +4168,6 @@
       "importance": "B",
       "related_sectors": [
         "汽车与机器人"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "天弘基金经理马龙升任副总，周晓明卸任副总",
-      "summary": "12月12日，天弘基金公告，总经理助理、知名基金经理马龙升任公司副总经理，这也意味着马龙加入天弘基金不到两年时间，就完成了从总经理助理到副总的关键一跃。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214372",
-      "published_at": "2026-12-12T13:21:48+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4997,6 +4937,17 @@
     }
   },
   "update_history": [
+    {
+      "time_cst": "2026-12-12 18:30:41 CST",
+      "trade_date": "2026-12-11",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "57涨停 / 15炸 / 6跌停",
+      "news_count": 91,
+      "s_news_count": 7,
+      "turnover_trillion": 1.71,
+      "top_mainline": "旅游及景区 (81.1分)",
+      "cycle_phase": "分歧震荡期（聚焦主线）"
+    },
     {
       "time_cst": "2026-12-12 18:16:45 CST",
       "trade_date": "2026-12-11",

@@ -334,7 +334,7 @@ function renderDragonMatrix() {
     if (role !== 'all' && st.role !== role) return false;
     if (sector !== 'all' && st.sector_name !== sector) return false;
     if (q) {
-      const hay = `${st.name} ${st.code} ${st.sector_name} ${st.board_tag} ${st.logic}`.toLowerCase();
+      const hay = `${st.name} ${st.code} ${st.sector_name} ${st.board_tag} ${st.wave_label || ''} ${st.logic}`.toLowerCase();
       if (!hay.includes(q.toLowerCase())) return false;
     }
     return true;
@@ -356,6 +356,7 @@ function renderDragonMatrix() {
           </div>
           <div class="dragon-badges">
             <span class="tag-pill ${roleTagClass(st.role)}">${escapeHtml(st.role_label)}</span>
+            ${st.wave_label ? `<span class="tag-pill ${st.wave_label.includes('三波') ? 'tag-up' : 'tag-amber'}">${escapeHtml(st.wave_label)}</span>` : ''}
             <span class="tag-pill tag-neutral">${escapeHtml(st.sector_name)}</span>
             <span class="tag-pill tag-neutral">${escapeHtml(st.board_tag)}</span>
             ${st.fund_yi > 0 ? `<span class="tag-pill tag-neutral mono">封单 ${st.fund_yi}亿</span>` : ''}

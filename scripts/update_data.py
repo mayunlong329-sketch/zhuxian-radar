@@ -1,4 +1,4 @@
-"""Full-market automated A-share data crawler & analysis engine (v2.0).
+"""Full-market automated A-share data crawler & analysis engine (v2.2).
 
 Live sources (zero API keys, verified overseas-friendly):
 1. Eastmoney push2ex: Full-market Limit-Up Pool (ZT), Broken-Board Pool (ZB),
@@ -6,7 +6,9 @@ Live sources (zero API keys, verified overseas-friendly):
 2. Tencent Finance proxy.finance.qq.com: Full-market Industry & Concept Sector
    Rankings (1D/5D/20D return, turnover, net main-force flow, breadth, leader)
    and Full-Market Top-60 Turnover Ranking (for institutional Zhongjun detection).
-3. Tencent qt.gtimg.cn: Live major A-share indices & exact two-market turnover.
+3. Tencent web.ifzq.gtimg.cn & qt.gtimg.cn: Live major A-share indices, exact
+   two-market turnover, and 50-day daily K-lines for automatic 2-wave / 3-wave
+   crossing-dragon (二波/三波穿越龙) structural recognition.
 4. Domestic & Overseas News: WallstreetCN (A-Stock/Tech/Global), Sina Finance,
    CNBC, WSJ, BBC Business, Investing.com.
 
@@ -22,6 +24,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -343,7 +346,7 @@ def fetch_em_pools() -> dict[str, Any]:
 
     zb_pool = _pull("getTopicZBPool", 120, "fbt:asc")
     dt_pool = _pull("getTopicDTPool", 100, "fund:asc")
-    qs_pool = _pull("getTopicQSPool", 200, "amount:desc")
+    qs_pool = _pull("getTopicQSPool", 300, "amount:desc")
 
     fmt_date = f"{trade_date_str[:4]}-{trade_date_str[4:6]}-{trade_date_str[6:8]}"
     return {
@@ -801,6 +804,139 @@ def discover_mainlines(
 # 3. Automatic 4-Role Dragon Stock Detection Engine (Zero Hardcoding)
 # ---------------------------------------------------------------------------
 
+def _fetch_stock_kline(code: str) -> tuple[str, list[Any]]:
+    """Fetch last 60 daily forward-adjusted K-line bars from Tencent ifzq."""
+    mkt = "sh" if code.startswith(("6", "9")) else "sz"
+    sym = f"{mkt}{code}"
+    url = f"https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,,60,qfq"
+    try:
+        j = _get_json(url, timeout=5)
+        node = (j.get("data") or {}).get(sym) or {}
+        rows = node.get("qfqday") or node.get("day") or []
+        return code, rows
+    except Exception:
+        return code, []
+
+
+def _analyze_multi_wave_kline(code: str, rows: list[Any]) -> dict[str, Any] | None:
+    """Detect genuine 2-wave / 3-wave cycle-crossing structures on 50-day K-lines."""
+    if len(rows) < 20:
+        return None
+    bars = []
+    for i, r in enumerate(rows):
+        if len(r) < 5:
+            continue
+        o, c, h, l = _f(r[1]), _f(r[2]), _f(r[3]), _f(r[4])
+        pc = _f(rows[i - 1][2]) if i > 0 else o
+        pct = (c / pc - 1.0) * 100.0 if pc > 0 else 0.0
+        bars.append({"d": str(r[0]), "o": o, "c": c, "h": h, "l": l, "pct": pct})
+    bars = bars[-50:]
+    n = len(bars)
+    if n < 20:
+        return None
+
+    is_20 = code.startswith(("300", "301", "688"))
+    zt_th = 19.3 if is_20 else 9.5
+
+    # Macro ZigZag: separate distinct waves only on genuine washouts (-12.5% or >=3d & -9.5%)
+    pivots: list[tuple[str, int, float, str]] = []
+    state: str | None = None
+    low_i, low_p = 0, bars[0]["l"]
+    high_i, high_p = 0, bars[0]["h"]
+    for idx in range(1, n):
+        b = bars[idx]
+        if state is None:
+            if b["h"] >= low_p * 1.18:
+                pivots.append(("L", low_i, low_p, bars[low_i]["d"]))
+                state = "up"
+                high_i, high_p = idx, b["h"]
+            elif b["l"] < low_p:
+                low_i, low_p = idx, b["l"]
+            if state is None and b["l"] <= high_p * 0.87:
+                pivots.append(("H", high_i, high_p, bars[high_i]["d"]))
+                state = "down"
+                low_i, low_p = idx, b["l"]
+            elif state is None and b["h"] > high_p:
+                high_i, high_p = idx, b["h"]
+        elif state == "up":
+            if b["h"] >= high_p:
+                high_i, high_p = idx, b["h"]
+            else:
+                dd = (b["l"] / high_p - 1.0) * 100.0
+                if dd <= -12.5 or (dd <= -9.5 and (idx - high_i) >= 3):
+                    pivots.append(("H", high_i, high_p, bars[high_i]["d"]))
+                    state = "down"
+                    low_i, low_p = idx, b["l"]
+        elif state == "down":
+            if b["l"] <= low_p:
+                low_i, low_p = idx, b["l"]
+            elif b["h"] >= low_p * 1.16:
+                pivots.append(("L", low_i, low_p, bars[low_i]["d"]))
+                state = "up"
+                high_i, high_p = idx, b["h"]
+    if state == "up":
+        pivots.append(("H", high_i, high_p, bars[high_i]["d"]))
+    elif state == "down":
+        pivots.append(("L", low_i, low_p, bars[low_i]["d"]))
+
+    raw_waves: list[dict[str, Any]] = []
+    for k in range(len(pivots) - 1):
+        if pivots[k][0] == "L" and pivots[k + 1][0] == "H":
+            li, lp, ld = pivots[k][1], pivots[k][2], pivots[k][3]
+            hi, hp, hd = pivots[k + 1][1], pivots[k + 1][2], pivots[k + 1][3]
+            gain = (hp / lp - 1.0) * 100.0 if lp > 0 else 0.0
+            zt_w = sum(1 for x in bars[li : hi + 1] if x["pct"] >= zt_th)
+            if gain >= 19.0 and (zt_w >= 1 or gain >= 28.0):
+                raw_waves.append({
+                    "li": li, "hi": hi, "ld": ld, "hd": hd,
+                    "lp": round(lp, 2), "hp": round(hp, 2),
+                    "gain": round(gain, 1), "zt": zt_w,
+                })
+
+    # Merge micro intra-wave shakeouts (<=2 days gap & shallow dip)
+    waves: list[dict[str, Any]] = []
+    for w in raw_waves:
+        if waves:
+            prev = waves[-1]
+            dip = (w["lp"] / prev["hp"] - 1.0) * 100.0
+            gap = w["li"] - prev["hi"]
+            if gap <= 2 and dip > -15.5:
+                prev["hi"] = w["hi"]
+                prev["hd"] = w["hd"]
+                prev["hp"] = max(prev["hp"], w["hp"])
+                prev["gain"] = round((prev["hp"] / prev["lp"] - 1.0) * 100.0, 1)
+                prev["zt"] = sum(1 for x in bars[prev["li"] : prev["hi"] + 1] if x["pct"] >= zt_th)
+                continue
+        waves.append(w)
+
+    zt_50 = sum(1 for x in bars if x["pct"] >= zt_th)
+    last = bars[-1]
+    max_h = max(x["h"] for x in bars)
+    min_l = min(x["l"] for x in bars)
+    total_amp = (max_h / min_l - 1.0) * 100.0 if min_l > 0 else 0.0
+    from_high = (last["c"] / max_h - 1.0) * 100.0 if max_h > 0 else 0.0
+
+    if len(waves) >= 2:
+        last_w = waves[-1]
+        prev_w = waves[-2]
+        is_recent = (n - 1 - last_w["hi"]) <= 5
+        broke_or_near = last_w["hp"] >= prev_w["hp"] * 0.96
+        if is_recent and broke_or_near and from_high >= -18.5 and zt_50 >= 3 and total_amp >= 50.0:
+            disp_waves = waves[-3:] if len(waves) > 3 else waves
+            wave_path = " → ".join(
+                f"{w['ld'][5:]}~{w['hd'][5:]}(+{w['gain']}%,{w['zt']}板)" for w in disp_waves
+            )
+            return {
+                "wave_cnt": len(waves),
+                "wave_label": "三波穿越" if len(waves) >= 3 else "二波穿越",
+                "wave_path": wave_path,
+                "zt_50": zt_50,
+                "total_amp": round(total_amp, 1),
+                "from_high": round(from_high, 1),
+            }
+    return None
+
+
 def detect_four_dragons(
     pools: dict[str, Any],
     top_turnover: list[dict[str, Any]],
@@ -808,6 +944,8 @@ def detect_four_dragons(
 ) -> list[dict[str, Any]]:
     """Automatically classify live A-share stocks into 核心龙头 / 穿越龙 / 补涨龙 / 容量中军."""
     zt = pools.get("zt") or []
+    zb = pools.get("zb") or []
+    dt = pools.get("dt") or []
     qs = pools.get("qs") or []
     dragons: list[dict[str, Any]] = []
     used_codes: set[str] = set()
@@ -827,7 +965,15 @@ def detect_four_dragons(
     )
     max_lbc = max((int(s.get("lbc") or 1) for s in zt), default=1)
 
-    def _make_zt_card(s: dict[str, Any], role: str, role_label: str, logic: str, strategy: str, risk: str) -> dict[str, Any]:
+    def _make_zt_card(
+        s: dict[str, Any],
+        role: str,
+        role_label: str,
+        logic: str,
+        strategy: str,
+        risk: str,
+        wave_label: str = "",
+    ) -> dict[str, Any]:
         tj = s.get("zttj") or {}
         days, ct, lbc = int(tj.get("days") or 1), int(tj.get("ct") or 1), int(s.get("lbc") or 1)
         fbt = _fmt_fbt(s.get("fbt"))
@@ -836,7 +982,7 @@ def detect_four_dragons(
         ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
         hs = round(_f(s.get("hs")), 1)
         board_tag = f"{lbc}连板 · {days}天{ct}板" if days > lbc else f"{lbc}连板 · 首封{fbt}"
-        return {
+        card = {
             "code": s["c"],
             "name": s["n"],
             "role": role,
@@ -856,6 +1002,9 @@ def detect_four_dragons(
             "strategy": strategy,
             "risk": risk,
         }
+        if wave_label:
+            card["wave_label"] = wave_label
+        return card
 
     # --- Role 1: 主线核心龙头 (Highest lbc >= 3, top 3-4 market space leaders) ---
     core_candidates = [s for s in zt_sorted if int(s.get("lbc") or 0) >= max(3, max_lbc - 2)][:4]
@@ -881,98 +1030,215 @@ def detect_four_dragons(
         dragons.append(_make_zt_card(s, "core_dragon", "主线核心龙头", logic, strategy, risk))
         used_codes.add(s["c"])
 
-    # --- Role 2: 穿越龙 (3-tier auto-detection: ZT 反包 + QS 趋势新高断板穿越 + DT 高位分歧反核观察) ---
-    # 2A: ZT multi-day divergence-recovery crossing dragons (days > ct >= 3)
-    cross_zt = [
+    # --- Role 2: 穿越龙 (v2.2: 50-Day K-Line Multi-Wave 2波/3波 Scanner + ZT反包 + QS新高) ---
+    # Gather active market candidates across ZT, ZB, DT, QS for concurrent K-line wave scan
+    wave_cands: dict[str, dict[str, Any]] = {}
+    for src, pool in (("ZT", zt), ("ZB", zb), ("DT", dt), ("QS", qs)):
+        for s in pool:
+            code = str(s.get("c", ""))
+            name = str(s.get("n", ""))
+            if not code or code in used_codes or "ST" in name or code.startswith(("8", "4", "92")):
+                continue
+            amt_yi = _f(s.get("amount")) / 1e8
+            tj = s.get("zttj") or {}
+            ct = int(tj.get("ct") or 0)
+            nh = int(s.get("nh") or 0)
+            hs = _f(s.get("hs"))
+            keep = (
+                (src == "ZT" and (ct >= 2 or amt_yi >= 6.0))
+                or (src == "ZB" and (ct >= 2 or amt_yi >= 6.0))
+                or (src == "DT" and (amt_yi >= 10.0 or hs >= 14.0))
+                or (src == "QS" and (ct >= 2 or (nh == 1 and amt_yi >= 10.0) or amt_yi >= 20.0))
+            )
+            if keep and code not in wave_cands:
+                wave_cands[code] = {"src": src, "raw": s}
+
+    kline_map: dict[str, list[Any]] = {}
+    if wave_cands:
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            kline_map = dict(ex.map(_fetch_stock_kline, list(wave_cands.keys())))
+
+    multi_wave_hits: list[dict[str, Any]] = []
+    for code, entry in wave_cands.items():
+        s = entry["raw"]
+        src = entry["src"]
+        amt_yi = round(_f(s.get("amount")) / 1e8, 2)
+        res = _analyze_multi_wave_kline(code, kline_map.get(code, []))
+        if not res:
+            continue
+        # For non-ZT/ZB pullback stocks in QS, require solid liquidity (>= 8亿)
+        if src == "QS" and amt_yi < 8.0:
+            continue
+        if src == "ZT" and amt_yi < 4.5:
+            continue
+        multi_wave_hits.append({"code": code, "src": src, "raw": s, "wave": res, "amt_yi": amt_yi})
+
+    # Sort: 3-wave before 2-wave, active bullish/ZT/ZB slightly ahead of DT, then turnover
+    def _wave_sort_key(item: dict[str, Any]) -> tuple[int, int, float]:
+        w_tier = 3 if item["wave"]["wave_cnt"] >= 3 else 2
+        src_rank = {"ZT": 4, "ZB": 3, "QS": 2, "DT": 1}.get(item["src"], 0)
+        zdp = _f(item["raw"].get("zdp"))
+        return (w_tier, 1 if zdp > -5.0 else 0, item["amt_yi"] + src_rank * 4.0)
+
+    multi_wave_hits.sort(key=_wave_sort_key, reverse=True)
+
+    cross_cards: list[dict[str, Any]] = []
+    for item in multi_wave_hits[:14]:
+        s = item["raw"]
+        src = item["src"]
+        w = item["wave"]
+        amt_yi = item["amt_yi"]
+        ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
+        hs = round(_f(s.get("hs")), 1)
+        zdp = round(_f(s.get("zdp")), 2)
+        price = round(_f(s.get("p")) / 1000.0, 2)
+        hy = s.get("hybk") or "热门主线"
+        w_lbl = w["wave_label"]
+        w_path = w["wave_path"]
+
+        if src == "ZT":
+            lbc = int(s.get("lbc") or 1)
+            fbt = _fmt_fbt(s.get("fbt"))
+            fund_yi = round(_f(s.get("fund")) / 1e8, 2)
+            state_txt = "涨停加速新高"
+            board_tag = f"{lbc}连板 · 50日{w['zt_50']}板"
+            logic = (
+                f"【{w_lbl}龙 · {state_txt}】近50日累计 {w['zt_50']} 个涨停（波段轨迹：{w_path}），"
+                f"经历多轮分歧深洗不死并于今日强势封板（封单 {fund_yi} 亿、换手 {hs}%），所属【{hy}】。"
+            )
+            strategy = "多波穿越强活口，次日盯紧早盘分歧换手承接或回踩5日线低吸机会，避免无量缩量顶一字。"
+            risk = "多波主升累计涨幅大，若次日大幅高开无承接须防获利盘集中兑现。"
+            card = _make_zt_card(s, "crossing_dragon", "穿越龙", logic, strategy, risk, wave_label=w_lbl)
+            card["board_tag"] = board_tag
+        elif src == "DT" or zdp <= -8.0:
+            state_txt = "高位巨量分歧/反核观察"
+            board_tag = f"高位分歧 · 50日{w['zt_50']}板"
+            logic = (
+                f"【{w_lbl}龙 · {state_txt}】前期超高辨识度跨周期老妖（近50日 {w['zt_50']} 板，波段轨迹：{w_path}），"
+                f"当日高位成交 {amt_yi} 亿、换手 {hs}% 后跳水大跌 {zdp:+.2f}%，所属【{hy}】。首次强分歧需观察能否反核。"
+            )
+            strategy = "严禁跌停板盲目接飞刀！次日盯紧集合竞价是否超预期反核翻红；若继续低开闷杀则确认周期见顶退潮。"
+            risk = "高位天量分歧波动剧烈，若反核失败极易触发连续补跌 A 杀，切忌死扛。"
+            card = {
+                "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+                "wave_label": w_lbl, "sector_name": hy, "board_tag": board_tag,
+                "price": price, "pct": zdp, "turnover_yi": amt_yi, "fund_yi": 0.0,
+                "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
+                "days_ct": f"50日{w['zt_50']}板", "logic": logic, "strategy": strategy, "risk": risk,
+            }
+        elif src == "ZB":
+            state_txt = "炸板大换手"
+            board_tag = f"炸板换手 · 50日{w['zt_50']}板"
+            logic = (
+                f"【{w_lbl}龙 · {state_txt}】近50日斩获 {w['zt_50']} 个涨停（波段轨迹：{w_path}），"
+                f"当日盘中冲板炸板后仍逆势收涨 {zdp:+.2f}%、成交 {amt_yi} 亿、换手 {hs}%，所属【{hy}】，距高点仅 {w['from_high']:+.1f}%。"
+            )
+            strategy = "炸板大换手属于典型分歧洗盘节点：次日若高开/平开快速弱转强反包则延续趋势，低开破5日线则观望。"
+            risk = "炸板留上影线代表高位分歧加大，若次日资金不肯回流反包需谨防冲高回落。"
+            card = {
+                "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+                "wave_label": w_lbl, "sector_name": hy, "board_tag": board_tag,
+                "price": price, "pct": zdp, "turnover_yi": amt_yi, "fund_yi": 0.0,
+                "ltsz_yi": ltsz_yi, "hs": hs, "fbt": _fmt_fbt(s.get("fbt")), "lbc": 0,
+                "days_ct": f"50日{w['zt_50']}板", "logic": logic, "strategy": strategy, "risk": risk,
+            }
+        elif zdp >= 0:
+            state_txt = "趋势新高走强" if int(s.get("nh") or 0) == 1 or w["from_high"] >= -3.5 else "趋势换手承接"
+            board_tag = f"{state_txt} · 50日{w['zt_50']}板"
+            logic = (
+                f"【{w_lbl}龙 · {state_txt}】近50日累计 {w['zt_50']} 板（波段轨迹：{w_path}），"
+                f"虽未封板但在分歧盘面下逆势收涨 {zdp:+.2f}%，成交 {amt_yi} 亿、换手 {hs}%，距高点 {w['from_high']:+.1f}%，所属【{hy}】。"
+            )
+            strategy = "趋势多波穿越龙无需追高打板，适合依托5日/10日均线分歧低吸博弈主升延续，破位止损。"
+            risk = "多波趋势末端若出现放量滞涨或跌破5日均线，须果断兑现利润。"
+            card = {
+                "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+                "wave_label": w_lbl, "sector_name": hy, "board_tag": board_tag,
+                "price": price, "pct": zdp, "turnover_yi": amt_yi, "fund_yi": 0.0,
+                "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
+                "days_ct": f"50日{w['zt_50']}板", "logic": logic, "strategy": strategy, "risk": risk,
+            }
+        else:
+            state_txt = "分歧回踩观察"
+            board_tag = f"回踩分歧 · 50日{w['zt_50']}板"
+            logic = (
+                f"【{w_lbl}龙 · {state_txt}】近50日累计 {w['zt_50']} 板（波段轨迹：{w_path}），"
+                f"当日随大盘分歧回调 {zdp:+.2f}%（成交 {amt_yi} 亿、换手 {hs}%，距高点 {w['from_high']:+.1f}%），所属【{hy}】，仍处于多波强势区间。"
+            )
+            strategy = "多波老龙回踩阶段不急于左侧抄底，观察次日在5日/10日线缩量止跌并出现放量反包信号时再出手。"
+            risk = "若次日继续放量破位收阴，则意味着本轮多波趋势正式结束，严守纪律。"
+            card = {
+                "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+                "wave_label": w_lbl, "sector_name": hy, "board_tag": board_tag,
+                "price": price, "pct": zdp, "turnover_yi": amt_yi, "fund_yi": 0.0,
+                "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
+                "days_ct": f"50日{w['zt_50']}板", "logic": logic, "strategy": strategy, "risk": risk,
+            }
+
+        cross_cards.append(card)
+        used_codes.add(s["c"])
+
+    # Supplement 2B: ZT high-frequency crossing dragons not split by -12.5% dip (e.g. 好当家 22天11板)
+    cross_zt_extra = [
         s for s in zt
         if s["c"] not in used_codes
         and int((s.get("zttj") or {}).get("days") or 0) > int((s.get("zttj") or {}).get("ct") or 0) >= 3
     ]
-    cross_zt.sort(
+    cross_zt_extra.sort(
         key=lambda s: (int((s.get("zttj") or {}).get("ct") or 0), _f(s.get("amount"))),
         reverse=True,
     )
-    for s in cross_zt[:4]:
+    for s in cross_zt_extra[:3]:
         tj = s.get("zttj") or {}
         days, ct = int(tj.get("days") or 1), int(tj.get("ct") or 1)
         amt_yi = round(_f(s.get("amount")) / 1e8, 2)
         fund_yi = round(_f(s.get("fund")) / 1e8, 2)
         logic = (
-            f"【涨停反包穿越龙】{days}天内斩获 {ct} 个涨停（经历分歧断板不死、今日再度反包涨停），"
-            f"所属【{s.get('hybk')}】，成交 {amt_yi} 亿、封单 {fund_yi} 亿，具备跨周期资金记忆与筹码韧性。"
+            f"【涨停反包穿越龙】{days}天内高频斩获 {ct} 个涨停（经历分歧断板不死、今日再度反包涨停），"
+            f"所属【{s.get('hybk')}】，成交 {amt_yi} 亿、封单 {fund_yi} 亿，具备极强跨周期资金记忆。"
         )
         strategy = "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。"
         risk = "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
-        dragons.append(_make_zt_card(s, "crossing_dragon", "穿越龙", logic, strategy, risk))
+        cross_cards.append(_make_zt_card(s, "crossing_dragon", "穿越龙", logic, strategy, risk, wave_label="反包穿越"))
         used_codes.add(s["c"])
 
-    # 2B: QS trend new-high crossing dragons (not limit-up today, nh=1 + high turnover + strong trend/recent limit-ups)
-    cross_qs = [
+    # Supplement 2C: QS 60-day new-high strong crossing dragons (e.g. 电科网安 10天6板)
+    cross_qs_extra = [
         s for s in qs
         if s["c"] not in used_codes
         and int(s.get("nh") or 0) == 1
-        and _f(s.get("zdp")) >= 1.5
-        and _f(s.get("zdp")) < 9.5
-        and (_f(s.get("amount")) / 1e8) >= 15.0
-        and (int((s.get("zttj") or {}).get("ct") or 0) >= 1 or _f(s.get("hs")) >= 14.0)
+        and 1.5 <= _f(s.get("zdp")) < 9.5
+        and (_f(s.get("amount")) / 1e8) >= 18.0
+        and int((s.get("zttj") or {}).get("ct") or 0) >= 3
     ]
-    cross_qs.sort(
+    cross_qs_extra.sort(
         key=lambda s: (int((s.get("zttj") or {}).get("ct") or 0) * 15.0 + _f(s.get("amount")) / 1e8),
         reverse=True,
     )
-    for s in cross_qs[:3]:
+    for s in cross_qs_extra[:2]:
         tj = s.get("zttj") or {}
         days, ct = int(tj.get("days") or 0), int(tj.get("ct") or 0)
         amt_yi = round(_f(s.get("amount")) / 1e8, 2)
         ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
         hs = round(_f(s.get("hs")), 1)
         zdp = round(_f(s.get("zdp")), 2)
-        ct_tag = f"{days}天{ct}板 · 创60日新高" if ct >= 1 else "放量趋势 · 创60日新高"
+        ct_tag = f"{days}天{ct}板 · 创60日新高"
         logic = (
-            f"【趋势断板穿越龙】虽未封涨停但在大盘回调日逆势收涨 {zdp:+.2f}% 并创60日新高，"
-            f"所属【{s.get('hybk')}】，单日成交 {amt_yi} 亿、换手 {hs}%"
-            + (f"（近期 {days}天{ct}板）" if ct >= 1 else "")
-            + "，属于大资金换手走出的趋势穿越活口。"
+            f"【趋势新高穿越龙】近期 {days}天{ct}板 且在大盘回调日逆势收涨 {zdp:+.2f}% 创60日新高，"
+            f"所属【{s.get('hybk')}】，单日成交 {amt_yi} 亿、换手 {hs}%，属于大资金换手走出的趋势穿越活口。"
         )
         strategy = "趋势穿越龙无需打板追高，重点观察盘中回踩5日线/分时均线的低吸承接，跌破前一日低点止损。"
         risk = "高位大换手分歧加剧，若次日放量滞涨或跌破关键均线须果断止盈。"
-        dragons.append({
+        cross_cards.append({
             "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
-            "sector_name": s.get("hybk") or "强势趋势", "board_tag": ct_tag,
+            "wave_label": "趋势穿越", "sector_name": s.get("hybk") or "强势趋势", "board_tag": ct_tag,
             "price": round(_f(s.get("p")) / 1000.0, 2), "pct": zdp, "turnover_yi": amt_yi,
             "fund_yi": 0.0, "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
             "days_ct": ct_tag, "logic": logic, "strategy": strategy, "risk": risk,
         })
         used_codes.add(s["c"])
 
-    # 2C: High-turnover super crossing dragons hitting first big divergence (in DT with amount>=20亿 & hs>=25%)
-    dt_list = pools.get("dt") or []
-    cross_dt = [
-        s for s in dt_list
-        if s["c"] not in used_codes
-        and (_f(s.get("amount")) / 1e8) >= 20.0
-        and _f(s.get("hs")) >= 25.0
-    ]
-    cross_dt.sort(key=lambda s: _f(s.get("amount")), reverse=True)
-    for s in cross_dt[:2]:
-        amt_yi = round(_f(s.get("amount")) / 1e8, 2)
-        ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
-        hs = round(_f(s.get("hs")), 1)
-        zdp = round(_f(s.get("zdp")), 2)
-        logic = (
-            f"【穿越龙·高位分歧/反核观察】前期高人气跨周期标杆，当日高位巨量换手 {hs}%（成交 {amt_yi} 亿）后跳水跌停，"
-            f"所属【{s.get('hybk')}】。此类超级辨识度穿越龙首次跌停需区分“洗盘反核”还是“见顶退潮”。"
-        )
-        strategy = "严禁跌停板盲目接飞刀！次日盯紧集合竞价是否超预期反核、开盘能否快速翻红承接；若继续低开闷杀则确认周期退潮。"
-        risk = "高位天量分歧波动极大，若反核失败容易触发连续补跌 A 杀，切忌幻想死扛。"
-        dragons.append({
-            "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
-            "sector_name": s.get("hybk") or "高位人气", "board_tag": f"高位巨量分歧 · 换手{hs}%",
-            "price": round(_f(s.get("p")) / 1000.0, 2), "pct": zdp, "turnover_yi": amt_yi,
-            "fund_yi": 0.0, "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
-            "days_ct": "分歧反核观察", "logic": logic, "strategy": strategy, "risk": risk,
-        })
-        used_codes.add(s["c"])
+    dragons.extend(cross_cards[:18])
 
     # --- Role 3: 补涨龙 (Auto-detected: 2 <= lbc < max_lbc, early sealing / strong seal fund) ---
     catch_candidates = [
