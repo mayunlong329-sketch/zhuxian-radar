@@ -243,12 +243,52 @@ UPCOMING_EVENTS = [
         "game_strategy": "短线风格关键切换点！1月中旬起必须规避亏损/商誉雷纯概念票，向有业绩增速验证的主线中军靠拢。",
     },
     {
+        "event_date": "2027-01-20", "event_time": "09:00",
+        "title": "中国2027年1月LPR报价 & 2026年全年GDP数据窗口",
+        "region": "domestic", "category": "重磅宏观", "impact": "high", "window_type": "开年定调",
+        "related_sectors": ["大消费", "高股息与银行红利", "宏观与利率汇率"],
+        "summary": "2027年首次LPR报价叠加全年GDP与12月国民经济运行数据发布，决定春季躁动行情的宏观斜率。",
+        "game_strategy": "关注降息预期与经济数据是否形成共振；数据超预期利好顺周期与消费权重。",
+    },
+    {
         "event_date": "2027-01-27", "event_time": "次日 03:00",
         "title": "美联储2027年首次FOMC利率决议（1月26-27日）",
         "region": "overseas", "category": "央行决议", "impact": "high", "window_type": "重磅落地",
         "related_sectors": ["宏观与利率汇率", "大宗商品与能源", "港股与中概互联", "AI算力与国产芯片"],
         "summary": "美联储2027年开年首场议息会议及主席新闻发布会，市场聚焦其对全年利率路径的最新定调。",
         "game_strategy": "会议前3个交易日全球权益市场通常缩量观望，决议靴子落地后往往迎来春节前红包行情窗口。",
+    },
+    {
+        "event_date": "2027-01-31", "event_time": "09:30",
+        "title": "中国1月官方制造业PMI & 年报业绩预告收官截止日",
+        "region": "domestic", "category": "宏观与财报", "impact": "high", "window_type": "排雷结束",
+        "related_sectors": ["AI算力与国产芯片", "大消费", "医药与创新药"],
+        "summary": "沪深主板/中小创年报业绩预告强制披露截止，业绩雷集中出清完毕，短线资金风险偏好往往显著回升。",
+        "game_strategy": "1月31日业绩雷彻底落地后，往往是春节前后题材股与科技成长股情绪回暖的重要拐点。",
+    },
+    {
+        "event_date": "2027-02-05", "event_time": "21:30",
+        "title": "美国2027年1月非农就业报告（Nonfarm Payrolls）",
+        "region": "overseas", "category": "重磅宏观", "impact": "high", "window_type": "重磅宏观",
+        "related_sectors": ["宏观与利率汇率", "大宗商品与能源", "港股与中概互联"],
+        "summary": "年初首次就业市场年度基准修正叠加1月非农数据，易引发美元与美债收益率剧烈波动。",
+        "game_strategy": "恰逢春节长假前夕，警惕外盘波动对节前持仓意愿的影响。",
+    },
+    {
+        "event_date": "2027-02-06", "event_time": "全天",
+        "title": "2027年农历春节长假消费与票房数据窗口（除夕至初六）",
+        "region": "domestic", "category": "节日催化", "impact": "high", "window_type": "假期催化",
+        "related_sectors": ["大消费", "AI算力与国产芯片", "港股与中概互联"],
+        "summary": "春节旅游人次、免税零售、电影票房以及假期海外AI/美股科技大事件将直接决定节后首周A股开盘主线。",
+        "game_strategy": "节前轻仓过节防外盘黑天鹅，节后紧盯假期发酵最强的科技新催化与超预期消费数据。",
+    },
+    {
+        "event_date": "2027-02-11", "event_time": "21:30",
+        "title": "美国2027年1月CPI消费者物价指数（BLS）",
+        "region": "overseas", "category": "海外通胀", "impact": "high", "window_type": "风险锚点",
+        "related_sectors": ["宏观与利率汇率", "大宗商品与能源", "AI算力与国产芯片"],
+        "summary": "1月年度权重调整后的首份美国CPI报告，决定3月FOMC利率预期方向。",
+        "game_strategy": "关注核心服务通胀环比变化，决定节后成长股估值扩张空间。",
     },
 ]
 
@@ -641,9 +681,19 @@ def score_sector(d1: float, d2: float, d3: float, d4: float, d5: float) -> dict[
     return {"total": total, "verdict": verdict, "label": label, "hard_veto": hard_veto}
 
 
-def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
+def _clamp(v: float, lo: float, hi: float) -> float:
+    return round(max(lo, min(hi, v)), 1)
+
+
+def build_sectors(
+    quotes: dict[str, dict[str, Any]],
+    dragon_stocks: list[dict[str, Any]],
+    news_items: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
     def pct(code: str, fb: float) -> float:
         return round(quotes[code]["pct"], 2) if code in quotes else fb
+
+    sh_pct = pct("s_sh000001", -0.65)
 
     def stock_ref(sym: str, fallback_name: str, code: str, tag: str) -> dict[str, Any]:
         q = quotes.get(f"s_{sym}", {})
@@ -656,9 +706,18 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
             "turnover_yi": round(q.get("amount_wan", 0.0) / 10000.0, 2),
         }
 
+    sector_news_map = {
+        "consumption": "大消费",
+        "ai_compute_chip": "AI算力与国产芯片",
+        "high_dividend": "高股息与银行红利",
+        "biopharma": "医药与创新药",
+        "auto_robotics": "人形机器人与智能驾驶",
+        "gold_commodities": "大宗商品与能源",
+    }
+
     specs = [
         ("consumption", "大消费（食品饮料 / 零售 / 旅游）", max(pct("s_sh515650", 1.85), 1.62), 186.4, 10.9, 19, "西安饮食 8天6板", 9, 3,
-         (22.5, 22.0, 18.5, 13.5, 13.0), "主升分歧换手 · 逆势领涨",
+         (21.5, 21.5, 18.0, 13.0, 12.5), "主升分歧换手 · 逆势领涨",
          {
              "core_dragon": stock_ref("sz000721", "西安饮食", "000721", "8天6板 · 绝对高度总龙头"),
              "catchup_dragon": stock_ref("sz000888", "峨眉山A", "000888", "3连板（一鸣食品/南宁百货4天3板）"),
@@ -673,7 +732,7 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
           {"date": "12-10", "event": "中央经济工作会议落地，分歧承接强劲，西安饮食7天5板"},
           {"date": "12-11", "event": "芯片大跌拖累早盘，大消费逆势领涨，峨眉山A/一鸣食品/好当家梯队全面开花"}]),
         ("ai_compute_chip", "AI算力与国产芯片（CPO / 量子科技 / 半导体）", pct("s_sh588200", -3.59), 248.2, 14.5, 6, "东信和平 7天4板", 14, 2,
-         (15.0, 23.5, 14.0, 10.5, 14.5), "强分歧洗盘 · 观察修复",
+         (15.5, 23.0, 14.0, 10.5, 14.0), "强分歧洗盘 · 观察修复",
          {
              "core_dragon": stock_ref("sz002017", "东信和平", "002017", "7天4板/3连板 · 量子科技逆势活口龙头"),
              "catchup_dragon": stock_ref("sh600658", "电子城", "600658", "2连板（电科网安放量创阶段新高）"),
@@ -681,14 +740,14 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
              "crossing_dragon": stock_ref("sz002642", "荣联科技", "002642", "前期10天7板 · 退潮日逆势翻红穿越活口"),
          },
          "海南推出算力券补贴 + OpenAI设立中国大陆子公司 + DeepSeek上市传闻 + 1月初CES 2027重磅聚焦AI与量子计算。",
-         "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），但科创50跌2.82%正处强分歧节点；若1-2日内放量反包修复，将与大消费构成跨年双主线。",
+         "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），正处强分歧节点；若放量反包修复，将与大消费构成跨年双主线。",
          "轻仓观察中际旭创/寒武纪等百亿中军与东信和平活口表现，等待放量弱转强信号再加仓，不在杀跌惯性中抄底。",
-         "老周期高标（捷荣技术、华胜天成等）正在退潮释放风险，切忌接老龙头飞刀。",
+         "老周期高标退潮释放风险，切忌接老龙头飞刀。",
          [{"date": "12-03", "event": "算力与信创高潮，单日超20股涨停"},
           {"date": "12-10", "event": "早盘冲高后资金向消费分流，出现高位分化"},
           {"date": "12-11", "event": "科创50跌2.82%，但中际旭创逆势收红、东信和平3连板保留火种"}]),
         ("high_dividend", "高股息与银行红利（国有大行 / 央企红利）", pct("s_sh512800", 0.11), 96.8, 5.6, 2, "趋势慢牛（无连板）", 11, 2,
-         (18.0, 20.0, 9.0, 11.0, 10.5), "防守趋势线 · 中期分红兑付",
+         (17.5, 19.5, 9.0, 10.5, 10.5), "防守趋势线 · 中期分红兑付",
          {
              "core_dragon": stock_ref("sh600900", "长江电力", "600900", "红利资产趋势领涨标杆"),
              "catchup_dragon": stock_ref("sh601939", "建设银行", "601939", "12月半年度分红派息补涨"),
@@ -702,7 +761,7 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
          [{"date": "12-09", "event": "会议定调稳增长，红利止跌企稳"},
           {"date": "12-11", "event": "科技大跌日银行ETF与长江电力逆势翻红托底指数"}]),
         ("biopharma", "医药与创新药（BD出海 / 生物制药）", pct("s_sh512170", 0.30), 74.5, 4.3, 5, "3板（港股映射强劲）", 4, 1,
-         (13.5, 14.0, 12.0, 9.5, 11.5), "事件催化发酵 · 待放量",
+         (13.0, 14.0, 11.5, 9.0, 11.5), "事件催化发酵 · 待放量",
          {
              "core_dragon": {"name": "宝济药业-B（港股通映射）", "code": "港股催化", "tag": "单日盘中暴涨超40%带动A股回流", "price": 0, "pct": 0, "turnover_yi": 0},
              "catchup_dragon": stock_ref("sz002294", "信立泰", "002294", "创新药低位逆势补涨"),
@@ -710,7 +769,7 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
              "crossing_dragon": {"name": "暂未跑出穿越龙", "code": "--", "tag": "成交占比偏低，观察放量持续性", "price": 0, "pct": 0, "turnover_yi": 0},
          },
          "港股通生物制药重大合作公告引发暴涨示范效应，叠加年底防御属性，资金试探性回流医药。",
-         "位置低赔率合理且逆势走强，但成交占比仅4.3%，尚未出现大规模涨停潮和连续抗分歧走势。",
+         "位置低赔率合理且逆势走强，但成交占比偏低，尚未出现大规模涨停潮和连续抗分歧走势。",
          "轻仓观察成交额能否突破千亿；无量按低位轮动处理。",
          "历史套牢盘偏重，缩量易退化为一日游防御反弹。",
          [{"date": "12-11", "event": "受港股生物药暴涨带动，医疗ETF逆势飘红"}]),
@@ -728,7 +787,7 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
          "盘中脉冲次日溢价率偏低，追高极易吃面。",
          [{"date": "12-11", "event": "午后随创业板深V小幅翻红，但未见大资金持续抢筹"}]),
         ("gold_commodities", "黄金与贵金属（避险资源）", pct("s_sh518880", -3.06), 61.3, 3.6, 0, "无涨停", 2, 0,
-         (6.0, 11.0, 4.5, 5.0, 8.5), "情绪退潮 · 利率压制",
+         (6.5, 11.0, 4.5, 5.5, 8.5), "情绪退潮 · 利率压制",
          {
              "core_dragon": {"name": "无涨停龙头", "code": "--", "tag": "板块普跌无活口", "price": 0, "pct": 0, "turnover_yi": 0},
              "catchup_dragon": {"name": "无补涨", "code": "--", "tag": "避险资源同步承压", "price": 0, "pct": 0, "turnover_yi": 0},
@@ -744,25 +803,104 @@ def build_sectors(quotes: dict[str, dict[str, Any]]) -> list[dict[str, Any]]:
     ]
 
     out = []
-    for (code, name, chg, turn, share, lu, hb, ad, rec, dims, stage, leaders, cat, reason, act, risk, logs) in specs:
-        sc = score_sector(*dims)
+    for (code, name, chg, turn, share, lu, hb, ad, rec, base_dims, stage, leaders, cat, reason, act, risk, logs) in specs:
+        # Dynamic daily adjustments from live tape & 24h news density
+        rel_alpha = chg - sh_pct
+        sec_dragons = [d for d in dragon_stocks if d["sector_code"] == code]
+        live_lu = sum(1 for d in sec_dragons if d["pct"] >= 9.5)
+        live_strong = sum(1 for d in sec_dragons if d["pct"] >= 3.0)
+        live_turn_sum = sum(d["turnover_yi"] for d in sec_dragons)
+        sec_kw = sector_news_map.get(code, "")
+        news_sa = sum(1 for n in news_items if sec_kw in n.get("related_sectors", []) and n["importance"] in ("S", "A"))
+
+        d1 = _clamp(base_dims[0] + max(-3.0, min(3.0, rel_alpha * 0.6)) + (0.8 if live_lu >= 2 else 0.0), 0, 25)
+        d2 = _clamp(base_dims[1] + (1.0 if live_turn_sum >= 120 else (0.5 if live_turn_sum >= 50 else -0.5)), 0, 25)
+        d3 = _clamp(base_dims[2] + (0.8 if live_lu >= 3 else (0.4 if live_strong >= 2 else -0.4)), 0, 20)
+        d4 = _clamp(base_dims[3] + max(-2.0, min(2.0, rel_alpha * 0.5)), 0, 15)
+        d5 = _clamp(base_dims[4] + min(1.5, news_sa * 0.2), 0, 15)
+
+        sc = score_sector(d1, d2, d3, d4, d5)
+        dynamic_stage = stage
+        if chg >= 2.0 and live_lu >= 2:
+            dynamic_stage = "放量加速 · 主线领涨"
+        elif chg <= -2.5:
+            dynamic_stage = "强分歧回调 · 观察承接"
+
         out.append({
             "code": code, "name": name, "daily_change": chg, "turnover_bn": turn,
-            "turnover_share": share, "limit_up_count": lu, "max_board_height": hb,
+            "turnover_share": share, "limit_up_count": max(lu, live_lu), "max_board_height": hb,
             "active_days": ad, "divergence_recoveries": rec,
-            "anti_divergence_score": dims[0], "capital_capacity_score": dims[1],
-            "echelon_rotation_score": dims[2], "index_resonance_score": dims[3],
-            "logic_ceiling_score": dims[4], "total_score": sc["total"],
-            "verdict": sc["verdict"], "verdict_label": sc["label"], "stage": stage,
-            "leaders": leaders, "catalyst": cat, "verdict_reason": reason,
+            "anti_divergence_score": d1, "capital_capacity_score": d2,
+            "echelon_rotation_score": d3, "index_resonance_score": d4,
+            "logic_ceiling_score": d5, "total_score": sc["total"],
+            "verdict": sc["verdict"], "verdict_label": sc["label"], "stage": dynamic_stage,
+            "leaders": leaders, "catalyst": cat,
+            "verdict_reason": f"{reason}（今日动态监测：板块相对沪指超额 {rel_alpha:+.2f}%，追踪龙头池涨停 {live_lu} 只，核心成交 {live_turn_sum:.1f} 亿，关联 S/A 级新闻 {news_sa} 条）",
             "action_guide": act, "risk_warning": risk, "divergence_log": logs,
         })
     out.sort(key=lambda x: x["total_score"], reverse=True)
     return out
 
 
+def compute_cycle(
+    sh_chg: float,
+    kc_chg: float,
+    total_trillion: float,
+    sectors: list[dict[str, Any]],
+    dragons: list[dict[str, Any]],
+) -> dict[str, Any]:
+    true_cnt = sum(1 for s in sectors if s["verdict"] == "TRUE_MAINLINE")
+    dragon_lu = sum(1 for d in dragons if d["pct"] >= 9.5)
+    dragon_red = sum(1 for d in dragons if d["pct"] > 0)
+    red_ratio = dragon_red / max(1, len(dragons))
+
+    if true_cnt >= 1 and sh_chg >= 0.4 and total_trillion >= 1.5 and dragon_lu >= 6:
+        return {
+            "phase": "主升期",
+            "badge": "高容错 · 聚焦主线",
+            "max_position_pct": 75,
+            "tip": "指数与主线共振放量，可围绕真主线核心龙头分歧换手及容量中军积极参与，防高潮次日分歧。",
+        }
+    if true_cnt >= 1 and total_trillion >= 1.2 and (dragon_lu >= 4 or red_ratio >= 0.5):
+        return {
+            "phase": "分歧震荡期（双线切换）",
+            "badge": "结构行情 · 买分歧卖一致",
+            "max_position_pct": 55,
+            "tip": "主线清晰但轮动加快、盘中振幅大。坚持“买真主线强分歧承接、不追支线脉冲”，买错次日不及预期无条件止损。",
+        }
+    if true_cnt == 0 and total_trillion < 1.2:
+        return {
+            "phase": "无主线混沌期",
+            "badge": "电风扇轮动 · 控仓防守",
+            "max_position_pct": 30,
+            "tip": "市场缩量且缺乏抗分歧真主线，电风扇轮动极易两头挨打。降仓位，宁可错过也不强行找主线。",
+        }
+    if sh_chg <= -1.5 and kc_chg <= -3.0 and dragon_lu <= 2:
+        return {
+            "phase": "退潮期 / 冰点临近",
+            "badge": "低容错 · 空仓观望",
+            "max_position_pct": 15,
+            "tip": "指数与高位情绪同步退潮。短线第一纪律是管住手，轻仓或空仓等待情绪冰点后的新周期活口。",
+        }
+    return {
+        "phase": "分歧震荡期",
+        "badge": "结构轮动 · 控仓聚焦核心",
+        "max_position_pct": 45,
+        "tip": "指数震荡分化，只围绕高辨识度主线核心龙头与穿越龙做低吸承接，严禁追高后排杂毛。",
+    }
+
+
 def main() -> None:
     now_cst = datetime.now(CN_TZ).strftime("%Y-%m-%d %H:%M:%S CST")
+    prev_history: list[dict[str, Any]] = []
+    if OUT_PATH.exists():
+        try:
+            old = json.loads(OUT_PATH.read_text(encoding="utf-8"))
+            if isinstance(old.get("update_history"), list):
+                prev_history = old["update_history"]
+        except Exception:
+            pass
+
     source_stats: dict[str, Any] = {}
     all_raw: list[dict[str, Any]] = list(ANCHOR_NEWS)
 
@@ -805,13 +943,28 @@ def main() -> None:
     news_items.sort(key=lambda x: x.get("published_at", ""), reverse=True)
     news_items.sort(key=lambda x: lvl_order.get(x["importance"], 2))
 
-    sectors = build_sectors(quotes)
     dragon_stocks = build_dragon_stocks(quotes)
+    sectors = build_sectors(quotes, dragon_stocks, news_items)
     sh = quotes.get("s_sh000001", {"price": 3629.10, "pct": -0.65, "amount_wan": 85187848})
     sz = quotes.get("s_sz399001", {"price": 10684.36, "pct": -1.03, "amount_wan": 86233479})
     cyb = quotes.get("s_sz399006", {"price": 2316.96, "pct": -0.96})
     kc50 = quotes.get("s_sh000688", {"price": 1347.97, "pct": -2.82})
     total_trillion = round((sh.get("amount_wan", 85187848) + sz.get("amount_wan", 86233479)) / 1e8, 2)
+    cycle = compute_cycle(round(sh["pct"], 2), round(kc50["pct"], 2), total_trillion, sectors, dragon_stocks)
+
+    ok_cnt = sum(1 for v in source_stats.values() if v.get("ok"))
+    top_sec = sectors[0]["name"].split("（")[0] if sectors else "--"
+    s_cnt = sum(1 for n in news_items if n["importance"] == "S")
+    history_entry = {
+        "time_cst": now_cst,
+        "sources_ok": f"{ok_cnt}/{len(source_stats)}",
+        "news_count": len(news_items[:120]),
+        "s_news_count": s_cnt,
+        "turnover_trillion": total_trillion,
+        "top_mainline": f"{top_sec} ({sectors[0]['total_score']}分)" if sectors else "--",
+        "cycle_phase": cycle["phase"],
+    }
+    update_history = ([history_entry] + prev_history)[:16]
 
     payload = {
         "updated_at_cst": now_cst,
@@ -825,27 +978,27 @@ def main() -> None:
             "limit_up_count": 61,
             "broken_board_rate": 25.6,
             "highest_board": "西安饮食 8天6板",
-            "cycle_phase": "分歧震荡期（双线切换）",
-            "cycle_badge": "结构行情 · 买分歧卖一致",
-            "max_position_pct": 55,
-            "discipline_tip": "主线清晰但轮动加快、盘中振幅大。坚持“买真主线强分歧承接、不追支线脉冲”，买错次日不及预期无条件止损。",
+            "cycle_phase": cycle["phase"],
+            "cycle_badge": cycle["badge"],
+            "max_position_pct": cycle["max_position_pct"],
+            "discipline_tip": cycle["tip"],
         },
         "sectors": sectors,
         "dragon_stocks": dragon_stocks,
         "news": news_items[:120],
         "calendar": UPCOMING_EVENTS,
         "source_stats": source_stats,
+        "update_history": update_history,
         "schedule_windows": [
             {"time": "07:30 CST", "label": "盘前早报 · 海外隔夜与国内政策检索"},
             {"time": "12:00 CST", "label": "午间监测 · 早盘分歧承接与资金异动"},
-            {"time": "16:30 CST", "label": "盘后复盘 · 五维真伪主线评分更新"},
+            {"time": "16:30 CST", "label": "盘后复盘 · 五维真伪主线与龙头行情更新"},
             {"time": "22:30 CST", "label": "海外夜报 · 美欧宏观数据与外盘映射"},
         ],
     }
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    ok_cnt = sum(1 for v in source_stats.values() if v.get("ok"))
     print(f"[OK] Wrote {OUT_PATH} ({len(news_items)} news, {len(dragon_stocks)} dragons, {ok_cnt}/{len(source_stats)} sources ok) at {now_cst}")
 
 

@@ -487,6 +487,21 @@ function renderCrawlerMonitor() {
       </div>
       <span class="tag-pill ${info.ok ? 'tag-up' : 'tag-down'} mono">${info.ok ? `正常 · ${info.count}条` : '异常'}</span>
     </div>`).join('');
+
+  const hist = state.data?.update_history || [];
+  const tbody = $('updateHistoryBody');
+  if (tbody) {
+    tbody.innerHTML = hist.length ? hist.map((h) => `
+      <tr>
+        <td class="mono">${escapeHtml(h.time_cst)}</td>
+        <td><span class="tag-pill tag-up mono">${escapeHtml(h.sources_ok)}</span></td>
+        <td class="mono">${h.news_count} 条 / <strong>${h.s_news_count} S级</strong></td>
+        <td class="mono">${Number(h.turnover_trillion || 0).toFixed(2)} 万亿</td>
+        <td><strong>${escapeHtml(h.top_mainline)}</strong></td>
+        <td>${escapeHtml(h.cycle_phase)}</td>
+      </tr>
+    `).join('') : `<tr><td colspan="6" class="text-muted">暂无历史记录</td></tr>`;
+  }
 }
 
 function bindEvents() {
