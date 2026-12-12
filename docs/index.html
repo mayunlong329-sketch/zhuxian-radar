@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>主线雷达 · A股短线真伪主线研判与全球财经每日检索</title>
+  <meta name="description" content="A股短线情绪周期监测、五维真伪主线自动判定、国内外财经消息面与盘面反馈校验、未来30天重磅大事日历及每日定时自动检索。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-block">
+        <div class="brand-title-row">
+          <h1 class="brand-title">主线雷达</h1>
+          <span class="brand-edition">A股短线研判终端</span>
+        </div>
+        <p class="brand-subtitle">五维真伪主线自动判定 · 消息面与盘面反馈校验 · 未来30天大事前瞻 · 每日自动检索国内外财经</p>
+      </div>
+      <div class="masthead-actions">
+        <div class="schedule-meta">
+          <span class="schedule-label">最近自动更新</span>
+          <strong class="mono" id="updatedAtDisplay">加载中...</strong>
+        </div>
+        <button id="btnReload" class="btn btn-primary" type="button">↻ 刷新最新数据</button>
+        <a href="./downloads/zhuxian-radar-v1.1.0.apk" download="zhuxian-radar-v1.1.0.apk" class="btn btn-ghost">⬇ 安卓 APK</a>
+        <button id="btnThemeToggle" class="btn btn-ghost" type="button">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="tape-bar" aria-label="A股大盘与情绪温度">
+    <div class="container tape-grid">
+      <div class="tape-item">
+        <span class="tape-label">上证指数</span>
+        <span class="tape-val mono" id="idxSh">--</span>
+        <span class="tape-chg mono" id="chgSh">--</span>
+      </div>
+      <div class="tape-item">
+        <span class="tape-label">深证成指</span>
+        <span class="tape-val mono" id="idxSz">--</span>
+        <span class="tape-chg mono" id="chgSz">--</span>
+      </div>
+      <div class="tape-item">
+        <span class="tape-label">创业板指</span>
+        <span class="tape-val mono" id="idxCyb">--</span>
+        <span class="tape-chg mono" id="chgCyb">--</span>
+      </div>
+      <div class="tape-item">
+        <span class="tape-label">科创50</span>
+        <span class="tape-val mono" id="idxKc50">--</span>
+        <span class="tape-chg mono" id="chgKc50">--</span>
+      </div>
+      <div class="tape-divider"></div>
+      <div class="tape-item">
+        <span class="tape-label">两市成交额</span>
+        <span class="tape-val mono" id="turnoverVal">--</span>
+        <span class="tape-sub mono" id="turnoverDelta">--</span>
+      </div>
+      <div class="tape-item">
+        <span class="tape-label">涨停 / 炸板率</span>
+        <span class="tape-val mono" id="limitUpVal">--</span>
+        <span class="tape-sub mono" id="brokenRateVal">--</span>
+      </div>
+      <div class="tape-item">
+        <span class="tape-label">最高连板高度</span>
+        <span class="tape-val" id="highestBoardVal">--</span>
+      </div>
+      <div class="tape-item tape-cycle">
+        <span class="tape-label">情绪周期 / 仓位上限</span>
+        <div class="cycle-inline">
+          <strong id="cyclePhaseVal">--</strong>
+          <span class="pos-cap mono" id="posCapVal">--%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tab-nav" aria-label="主导航">
+    <div class="container tab-nav-inner">
+      <button class="tab-btn active" data-tab="mainlines" type="button">
+        真伪主线研判 <span class="tab-count mono" id="cntMainlines">0</span>
+      </button>
+      <button class="tab-btn" data-tab="news" type="button">
+        国内外消息面 <span class="tab-count mono" id="cntNews">0</span>
+      </button>
+      <button class="tab-btn" data-tab="calendar" type="button">
+        未来一个月大事 <span class="tab-count mono" id="cntCalendar">0</span>
+      </button>
+      <button class="tab-btn" data-tab="crawler" type="button">
+        每日自动检索状态
+      </button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- TAB 1: 真伪主线 -->
+    <section id="panel-mainlines" class="tab-panel active">
+      <div class="discipline-banner">
+        <div class="discipline-left">
+          <span class="tag-pill tag-amber" id="cycleBadge">--</span>
+          <p class="discipline-text" id="disciplineTip">正在加载盘面情绪周期...</p>
+        </div>
+        <div class="summary-counters">
+          <div class="mini-stat"><span class="mini-label">确认真主线</span><strong class="mono text-up" id="sumTrue">0</strong></div>
+          <div class="mini-stat"><span class="mini-label">分歧观察线</span><strong class="mono text-amber" id="sumWatch">0</strong></div>
+          <div class="mini-stat"><span class="mini-label">伪主线/支线</span><strong class="mono text-muted" id="sumFake">0</strong></div>
+        </div>
+      </div>
+
+      <div class="mainline-layout">
+        <div class="sector-list-col">
+          <div class="section-head">
+            <h2>当前市场板块五维评分榜</h2>
+            <div class="filter-pills" id="verdictFilterGroup">
+              <button class="pill active" data-verdict="all" type="button">全部</button>
+              <button class="pill" data-verdict="TRUE_MAINLINE" type="button">真主线</button>
+              <button class="pill" data-verdict="WATCH_CANDIDATE" type="button">观察线</button>
+              <button class="pill" data-verdict="FAKE_MAINLINE" type="button">伪主线</button>
+            </div>
+          </div>
+          <div class="sector-cards" id="sectorCards"></div>
+        </div>
+        <aside class="sector-detail-col" id="sectorDetailPanel" aria-live="polite"></aside>
+      </div>
+
+      <section class="simulator-box">
+        <div class="section-head">
+          <div>
+            <h2>自定义五维真伪主线测算器</h2>
+            <p class="section-sub">复盘任意板块时按五大维度打分，自动执行硬否决规则（抗分歧 &lt; 12 或 容量中军 &lt; 10 不直接认确认真主线）。</p>
+          </div>
+          <button id="btnResetSim" class="btn btn-ghost btn-sm" type="button">重置示例</button>
+        </div>
+        <div class="sim-grid">
+          <div class="sim-sliders">
+            <div class="slider-row">
+              <div class="slider-meta"><label for="simD1">1. 抗分歧修复力 <span class="hint">分歧不死、炸板次日反包</span></label><span class="mono" id="valD1">20 / 25</span></div>
+              <input id="simD1" type="range" min="0" max="25" step="0.5" value="20" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-meta"><label for="simD2">2. 资金容量与中军共振 <span class="hint">板块成交占比 + 机构大票趋势</span></label><span class="mono" id="valD2">19 / 25</span></div>
+              <input id="simD2" type="range" min="0" max="25" step="0.5" value="19" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-meta"><label for="simD3">3. 梯队完整与高低切 <span class="hint">高标打高度 + 后排细分扩散</span></label><span class="mono" id="valD3">15 / 20</span></div>
+              <input id="simD3" type="range" min="0" max="20" step="0.5" value="15" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-meta"><label for="simD4">4. 大盘共振与虹吸效应 <span class="hint">逆势抗跌、顺势领涨抽血</span></label><span class="mono" id="valD4">11 / 15</span></div>
+              <input id="simD4" type="range" min="0" max="15" step="0.5" value="11" />
+            </div>
+            <div class="slider-row">
+              <div class="slider-meta"><label for="simD5">5. 逻辑天花板与证伪周期 <span class="hint">大级别政策/产业叙事空间</span></label><span class="mono" id="valD5">12 / 15</span></div>
+              <input id="simD5" type="range" min="0" max="15" step="0.5" value="12" />
+            </div>
+          </div>
+          <div class="sim-result">
+            <div class="sim-score-head">
+              <div>
+                <span class="mini-label">综合主线得分</span>
+                <div class="sim-score-num mono" id="simTotalScore">77.0</div>
+              </div>
+              <span class="verdict-stamp verdict-true" id="simVerdictStamp">确认真主线</span>
+            </div>
+            <p class="sim-veto hidden" id="simHardVeto"></p>
+            <p class="sim-action" id="simActionGuide"></p>
+            <div class="sim-tags" id="simTags"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- TAB 2: 国内外消息面 -->
+    <section id="panel-news" class="tab-panel">
+      <div class="news-principle-bar">
+        <strong>消息面铁律：</strong>短线用消息拼的不是比量化快 1 秒，而是<strong>筛选 S/A 级明牌大催化 + 次日用盘面资金反馈做验证</strong>（好消息高开低走直接放弃）。
+      </div>
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <div class="filter-pills" id="newsRegionFilter">
+            <button class="pill active" data-region="all" type="button">全部区域</button>
+            <button class="pill" data-region="domestic" type="button">国内 A 股</button>
+            <button class="pill" data-region="overseas" type="button">海外全球</button>
+          </div>
+          <div class="filter-pills" id="newsLevelFilter">
+            <button class="pill active" data-level="all" type="button">全部级别</button>
+            <button class="pill" data-level="S" type="button">S 级重磅</button>
+            <button class="pill" data-level="A" type="button">A 级催化</button>
+            <button class="pill" data-level="B" type="button">B 级快讯</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <select id="newsSectorSelect" class="select-input" aria-label="按板块筛选">
+            <option value="all">全部关联板块</option>
+            <option value="大消费">大消费</option>
+            <option value="AI算力与国产芯片">AI算力与国产芯片</option>
+            <option value="高股息与银行红利">高股息与银行红利</option>
+            <option value="医药与创新药">医药与创新药</option>
+            <option value="人形机器人与智能驾驶">人形机器人与智能驾驶</option>
+            <option value="宏观与利率汇率">宏观与利率汇率</option>
+            <option value="大宗商品与能源">大宗商品与能源</option>
+            <option value="港股与中概互联">港股与中概互联</option>
+          </select>
+          <input id="newsSearchInput" class="search-input" type="search" placeholder="检索关键词、机构或海外新闻..." />
+        </div>
+      </div>
+      <div class="news-list" id="newsList"></div>
+    </section>
+
+    <!-- TAB 3: 未来一个月大事 -->
+    <section id="panel-calendar" class="tab-panel">
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <div class="filter-pills" id="calRegionFilter">
+            <button class="pill active" data-region="all" type="button">国内外全部</button>
+            <button class="pill" data-region="domestic" type="button">国内政策与数据</button>
+            <button class="pill" data-region="overseas" type="button">海外央行与科技展</button>
+          </div>
+          <div class="filter-pills" id="calImpactFilter">
+            <button class="pill active" data-impact="all" type="button">全部重要度</button>
+            <button class="pill" data-impact="high" type="button">高影响重磅</button>
+            <button class="pill" data-impact="medium" type="button">中影响事件</button>
+          </div>
+        </div>
+        <div class="cal-legend">倒计时实时按当日自动计算 · 覆盖未来 45 天关键博弈节点</div>
+      </div>
+      <div class="calendar-timeline" id="calendarTimeline"></div>
+    </section>
+
+    <!-- TAB 4: 每日自动检索状态 -->
+    <section id="panel-crawler" class="tab-panel">
+      <div class="crawler-grid">
+        <div class="card">
+          <div class="section-head">
+            <h2>云端每日自动检索时间表</h2>
+            <span class="tag-pill tag-up">GitHub Actions 自动运行</span>
+          </div>
+          <p class="section-sub">由 GitHub Actions 云端定时任务每天 4 个时段自动抓取国内外 9 大财经信源并更新网站数据，无需人工值守。</p>
+          <div class="window-list" id="scheduleWindowsList"></div>
+          <div style="margin-top:14px;">
+            <a href="https://github.com/mayunlong329-sketch/zhuxian-radar/actions" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">打开 Actions 后台 / 手动立即运行 ↗</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="section-head">
+            <h2>9 大国内外信源最新抓取状态</h2>
+          </div>
+          <div class="source-grid" id="sourceHealthGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>主线雷达 · A股短线真伪主线研判与全球财经自动检索</span>
+      <span>信源：华尔街见闻、新浪财经、腾讯行情、CNBC、WSJ、BBC、Investing.com · 仅供复盘研究，不构成投资建议</span>
+    </div>
+  </footer>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

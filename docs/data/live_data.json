@@ -1,0 +1,1981 @@
+{
+  "updated_at_cst": "2026-12-12 17:05:34 CST",
+  "snapshot": {
+    "sh_index": 3629.1,
+    "sh_change": -0.65,
+    "sz_index": 10684.36,
+    "sz_change": -1.03,
+    "cyb_index": 2316.96,
+    "cyb_change": -0.96,
+    "kc50_index": 1347.97,
+    "kc50_change": -2.82,
+    "total_turnover_trillion": 1.71,
+    "turnover_delta_bn": 46.9,
+    "limit_up_count": 61,
+    "broken_board_rate": 25.6,
+    "highest_board": "西安饮食 8天6板",
+    "cycle_phase": "分歧震荡期（双线切换）",
+    "cycle_badge": "结构行情 · 买分歧卖一致",
+    "max_position_pct": 55,
+    "discipline_tip": "主线清晰但轮动加快、盘中振幅大。坚持“买真主线强分歧承接、不追支线脉冲”，买错次日不及预期无条件止损。"
+  },
+  "sectors": [
+    {
+      "code": "consumption",
+      "name": "大消费（食品饮料 / 零售 / 旅游）",
+      "daily_change": 1.62,
+      "turnover_bn": 186.4,
+      "turnover_share": 10.9,
+      "limit_up_count": 19,
+      "max_board_height": "西安饮食 8天6板",
+      "active_days": 9,
+      "divergence_recoveries": 3,
+      "anti_divergence_score": 22.5,
+      "capital_capacity_score": 22.0,
+      "echelon_rotation_score": 18.5,
+      "index_resonance_score": 13.5,
+      "logic_ceiling_score": 13.0,
+      "total_score": 89.5,
+      "verdict": "TRUE_MAINLINE",
+      "verdict_label": "确认真主线",
+      "stage": "主升分歧换手 · 逆势领涨",
+      "leaders": {
+        "dragon": {
+          "name": "西安饮食",
+          "code": "000721",
+          "tag": "8天6板 · 最高情绪标杆"
+        },
+        "zhongjun": {
+          "name": "贵州茅台",
+          "code": "600519",
+          "tag": "午后拉升创半年新高 · 机构中军"
+        },
+        "补涨": {
+          "name": "商超 / 零售 / 冰雪旅游",
+          "code": "细分扩散",
+          "tag": "元旦春节旺季高频高低切"
+        }
+      },
+      "catalyst": "中央经济工作会议把“实施扩大内需战略”摆在首位 + 元旦春节消费旺季临近，机构与游资双向共振。",
+      "verdict_reason": "连续经历盘中分歧均能迅速反包修复；既有高标连板打高度，又有茅台等权重中军创阶段新高，五大维度全面达标。",
+      "action_guide": "围绕板块核心中军与辨识度龙头，在分歧回踩/弱转强时低吸承接，严禁一致高潮追后排杂毛。",
+      "risk_warning": "高标连板积累较大获利盘，谨防一致高潮后的剧烈分歧。",
+      "divergence_log": [
+        {
+          "date": "12-08",
+          "event": "政治局会议定调扩内需，板块首次放量启动"
+        },
+        {
+          "date": "12-10",
+          "event": "中央经济工作会议落地，分歧承接强劲，西安饮食7天5板"
+        },
+        {
+          "date": "12-11",
+          "event": "芯片大跌拖累早盘，大消费逆势领涨完成二次抗分歧确认"
+        }
+      ]
+    },
+    {
+      "code": "ai_compute_chip",
+      "name": "AI算力与国产芯片（CPO / 端侧AI / 半导体）",
+      "daily_change": -3.59,
+      "turnover_bn": 248.2,
+      "turnover_share": 14.5,
+      "limit_up_count": 6,
+      "max_board_height": "算力趋势核心",
+      "active_days": 14,
+      "divergence_recoveries": 2,
+      "anti_divergence_score": 15.0,
+      "capital_capacity_score": 23.5,
+      "echelon_rotation_score": 14.0,
+      "index_resonance_score": 10.5,
+      "logic_ceiling_score": 14.5,
+      "total_score": 77.5,
+      "verdict": "TRUE_MAINLINE",
+      "verdict_label": "确认真主线",
+      "stage": "强分歧洗盘 · 观察修复",
+      "leaders": {
+        "dragon": {
+          "name": "AI大模型 / 应用映射",
+          "code": "港股MiniMax/DeepSeek",
+          "tag": "事件催化密集"
+        },
+        "zhongjun": {
+          "name": "科创芯片ETF / 光模块中军",
+          "code": "588200",
+          "tag": "两市成交占比14.5%第一赛道"
+        },
+        "补涨": {
+          "name": "CES 2027 端侧AI / 量子计算",
+          "code": "提前潜伏",
+          "tag": "1月6日CES 60周年预期"
+        }
+      },
+      "catalyst": "海南推出算力券补贴 + OpenAI设立中国大陆子公司 + DeepSeek上市传闻 + 1月初CES 2027重磅聚焦AI与量子计算。",
+      "verdict_reason": "资金容量与逻辑天花板为全市场最高，但科创50跌2.82%正处强分歧节点；若1-2日内放量反包修复，将与大消费构成跨年双主线。",
+      "action_guide": "轻仓观察核心中军，等待放量止跌/弱转强信号再加仓，不在杀跌惯性中盲目抄底。",
+      "risk_warning": "美联储偏鹰压制全球高估值科技股，谨防缩量阴跌拖累情绪。",
+      "divergence_log": [
+        {
+          "date": "12-03",
+          "event": "算力与信创高潮，单日超20股涨停"
+        },
+        {
+          "date": "12-10",
+          "event": "早盘冲高后资金向消费分流，出现高位分化"
+        },
+        {
+          "date": "12-11",
+          "event": "科创50跌2.82%、芯片链低迷，进入关键抗分歧检验期"
+        }
+      ]
+    },
+    {
+      "code": "high_dividend",
+      "name": "高股息与银行红利（国有大行 / 央企红利）",
+      "daily_change": 0.11,
+      "turnover_bn": 96.8,
+      "turnover_share": 5.6,
+      "limit_up_count": 2,
+      "max_board_height": "趋势慢牛（无连板）",
+      "active_days": 11,
+      "divergence_recoveries": 2,
+      "anti_divergence_score": 18.0,
+      "capital_capacity_score": 20.0,
+      "echelon_rotation_score": 9.0,
+      "index_resonance_score": 11.0,
+      "logic_ceiling_score": 10.5,
+      "total_score": 68.5,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "防守趋势线 · 中期分红兑付",
+      "leaders": {
+        "dragon": {
+          "name": "国有四大行中期分红",
+          "code": "601398/601939",
+          "tag": "12月分红集中兑付高峰"
+        },
+        "zhongjun": {
+          "name": "银行ETF / 红利ETF",
+          "code": "512800",
+          "tag": "成长股大跌日逆势收红"
+        },
+        "补涨": {
+          "name": "水电 / 煤炭 / 公用事业",
+          "code": "低波防守",
+          "tag": "险资年末底仓配置"
+        }
+      },
+      "catalyst": "12月A股银行迎中期分红集中兑付高峰 + 会议重提26个“稳”。",
+      "verdict_reason": "逆势抗跌性与机构容量极佳，但短线弹性与连板梯队弱，属于机构趋势防守线而非短线进攻主线。",
+      "action_guide": "适合作为震荡市防守底仓，不宜用短线打板追高思路参与。",
+      "risk_warning": "市场风险偏好全面回升时易成为被抽血对象。",
+      "divergence_log": [
+        {
+          "date": "12-09",
+          "event": "会议定调稳增长，红利止跌企稳"
+        },
+        {
+          "date": "12-11",
+          "event": "科技大跌日银行ETF逆势翻红托底指数"
+        }
+      ]
+    },
+    {
+      "code": "biopharma",
+      "name": "医药与创新药（BD出海 / 生物制药）",
+      "daily_change": 0.3,
+      "turnover_bn": 74.5,
+      "turnover_share": 4.3,
+      "limit_up_count": 5,
+      "max_board_height": "3板（港股映射强劲）",
+      "active_days": 4,
+      "divergence_recoveries": 1,
+      "anti_divergence_score": 13.5,
+      "capital_capacity_score": 14.0,
+      "echelon_rotation_score": 12.0,
+      "index_resonance_score": 9.5,
+      "logic_ceiling_score": 11.5,
+      "total_score": 60.5,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "事件催化发酵 · 待放量",
+      "leaders": {
+        "dragon": {
+          "name": "港股宝济药业-B映射",
+          "code": "港股通催化",
+          "tag": "盘中暴涨超40%示范效应"
+        },
+        "zhongjun": {
+          "name": "医疗ETF / 头部创新药",
+          "code": "512170",
+          "tag": "逆势收红+0.30%"
+        },
+        "补涨": {
+          "name": "CXO / 低位中药",
+          "code": "低位轮动",
+          "tag": "估值处于低位区间"
+        }
+      },
+      "catalyst": "港股通生物制药重大合作公告引发暴涨示范效应，叠加年底防御属性，资金试探性回流医药。",
+      "verdict_reason": "位置低赔率合理且逆势走强，但成交占比仅4.3%，尚未出现大规模涨停潮和连续抗分歧走势。",
+      "action_guide": "轻仓观察成交额能否突破千亿；无量按低位轮动处理。",
+      "risk_warning": "历史套牢盘偏重，缩量易退化为一日游防御反弹。",
+      "divergence_log": [
+        {
+          "date": "12-11",
+          "event": "受港股生物药暴涨带动，医疗ETF逆势飘红"
+        }
+      ]
+    },
+    {
+      "code": "auto_robotics",
+      "name": "智能汽车与人形机器人（具身智能）",
+      "daily_change": 0.08,
+      "turnover_bn": 82.1,
+      "turnover_share": 4.8,
+      "limit_up_count": 4,
+      "max_board_height": "2-3板",
+      "active_days": 3,
+      "divergence_recoveries": 0,
+      "anti_divergence_score": 10.5,
+      "capital_capacity_score": 13.5,
+      "echelon_rotation_score": 9.5,
+      "index_resonance_score": 8.0,
+      "logic_ceiling_score": 11.0,
+      "total_score": 52.5,
+      "verdict": "FAKE_MAINLINE",
+      "verdict_label": "伪主线 / 轮动支线",
+      "stage": "轮动支线 · 等待CES催化",
+      "leaders": {
+        "dragon": {
+          "name": "汽车零部件低位首板",
+          "code": "轮动为主",
+          "tag": "缺乏持续连板核心"
+        },
+        "zhongjun": {
+          "name": "新能源车ETF / 机器人ETF",
+          "code": "515030",
+          "tag": "缩量横盘震荡"
+        },
+        "补涨": {
+          "name": "丝杠 / 减速器 / 智驾",
+          "code": "脉冲轮动",
+          "tag": "受消息面驱动明显"
+        }
+      },
+      "catalyst": "港股汽车股走强 + 1月初CES 2027具身智能与智驾展品预期。",
+      "verdict_reason": "缺少连续3天以上主动领涨和抗分歧反包记录，梯队高度不足，当前归类为【伪主线 / 轮动支线】。",
+      "action_guide": "按轮动支线处理，严禁追高接力；仅适合围绕1月初CES预期逢低潜伏核心标的。",
+      "risk_warning": "盘中脉冲次日溢价率偏低，追高极易吃面。",
+      "divergence_log": [
+        {
+          "date": "12-11",
+          "event": "午后随创业板深V小幅翻红，但未见大资金持续抢筹"
+        }
+      ]
+    },
+    {
+      "code": "gold_commodities",
+      "name": "黄金与贵金属（避险资源）",
+      "daily_change": -3.06,
+      "turnover_bn": 61.3,
+      "turnover_share": 3.6,
+      "limit_up_count": 0,
+      "max_board_height": "无涨停",
+      "active_days": 2,
+      "divergence_recoveries": 0,
+      "anti_divergence_score": 6.0,
+      "capital_capacity_score": 11.0,
+      "echelon_rotation_score": 4.5,
+      "index_resonance_score": 5.0,
+      "logic_ceiling_score": 8.5,
+      "total_score": 35.0,
+      "verdict": "FAKE_MAINLINE",
+      "verdict_label": "伪主线 / 轮动支线",
+      "stage": "情绪退潮 · 利率压制",
+      "leaders": {
+        "dragon": {
+          "name": "无连板龙头",
+          "code": "--",
+          "tag": "板块普跌无涨停"
+        },
+        "zhongjun": {
+          "name": "黄金ETF",
+          "code": "518880",
+          "tag": "单日重挫-3.06%"
+        },
+        "补涨": {
+          "name": "原油 / 铜铝有色",
+          "code": "跟跌",
+          "tag": "美元走强与油价新低压制"
+        }
+      },
+      "catalyst": "美联储偏鹰利率信号推升美元，压制国际金价与A股贵金属板块。",
+      "verdict_reason": "既无抗分歧承接又无涨停梯队，资金净流出明显，属于典型的【伪主线 / 回避方向】。",
+      "action_guide": "严禁逆势抄底接飞刀，等待1月美国非农及CPI明确利率拐点。",
+      "risk_warning": "美债收益率高位反复，短期波动率放大。",
+      "divergence_log": [
+        {
+          "date": "12-10",
+          "event": "美联储偏鹰信号发酵，外盘贵金属承压"
+        },
+        {
+          "date": "12-11",
+          "event": "A股黄金ETF重挫3.06%，全天无有效反抽"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "OpenAI sets up first mainland China subsidiary",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "鲁比奥将离职以准备下届大选？美国务院：毫无根据的猜测",
+      "summary": "12月11日，国务院负责全球公共事务的助理国务卿迪伦·约翰逊（Dylan Johnson）称，这一说法是“毫无根据的猜测”。国务院另一名官员表示，鲁比奥明年初的出访行程并没有因为对2028年大选的考量而改期。此前，《环球时报》援引美国广播公司（ABC News）10日的报道称，多名消息人士称，鲁比奥正为在2027年头几个月可能离开特朗普政府做准备，以启动总统竞选。（澎湃新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214375",
+      "published_at": "2026-12-12T14:08:00+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+    },
+    {
+      "title": "海南推出算力券，单家企业年度最高补贴200万元",
+      "summary": "政策自2027年1月1日起施行，有效期至2030年12月31日止。 12月12日，第一财经记者从海南省发改委官网获悉，为“构建全省算力一张网”...",
+      "source": "新浪财经·一财网",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcweqp4363407.shtml",
+      "published_at": "2026-12-12T14:02:52+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
+      "summary": "Anything next week that revives some optimism could do much to lift the stock market, after this week's brutal sell-off.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+      "published_at": "2026-12-12T04:26:08+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+    },
+    {
+      "title": "全国金融系统工作会议在京召开，央行党委传达学习中央经济工作会议精神",
+      "summary": "部署明年金融重点工作，央行同步强调保持流动性合理充裕与服务实体经济。",
+      "source": "财联社",
+      "region": "domestic",
+      "url": "https://www.cls.cn/detail/2560360",
+      "published_at": "2026-12-11T20:15:00+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+    },
+    {
+      "title": "中央经济工作会议在京举行：部署2027年经济工作，扩大内需与就业优先摆在突出位置",
+      "summary": "12月9日至10日中央经济工作会议定调2027年继续实施积极有为的宏观政策，全文提及26个“稳”与36个“新”，为跨年大消费与新质生产力主线定下政策基调。",
+      "source": "新华社 / 证券时报",
+      "region": "domestic",
+      "url": "https://www.cls.cn/detail/2559371",
+      "published_at": "2026-12-11T08:30:00+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "大消费",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "CONFIRMED",
+      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+    },
+    {
+      "title": "Federal Reserve Dec FOMC Recap: Officials Signal Hawkish Rate Path Ahead of Jan 27 Meeting",
+      "summary": "美联储12月会议后多位官员释放偏鹰信号，市场重新定价2027年1月26-27日FOMC利率路径，美元走强压制贵金属。",
+      "source": "Federal Reserve / Global Finance",
+      "region": "overseas",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "published_at": "2026-12-11T06:20:00+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "FADE_RISK",
+      "tape_note": "宏观偏鹰或事件扰动，警惕受压方向低开惯性下杀"
+    },
+    {
+      "title": "Exclusive-Bridgewater China stumbles, investor letters show, as ’all-weather’ strategy tested",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "中信证券：短剧对游戏影响几何？",
+      "summary": "中信证券发布研究报告称，短剧及AI漫剧爆发式增长，叠加近期游戏行业增速放缓，引发投资者对游戏行业长期成长空间的担忧。短剧对游戏行业的冲击客观存在...",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-12/doc-inkcweqp4404157.shtml",
+      "published_at": "2026-12-12T15:15:24+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "中信证券：对美股科技股持谨慎的观点",
+      "summary": "中信证券表示，对美股科技股持谨慎的观点。黄仁勋2026年11月12日离任、11月23日回归以及12月份的听证会标志美股科技股的定价逻辑由产业基本面转向“产业发展+国际政治博弈的”双重影响。从对英伟达的影响来看，合规约束、创始人权威、产业信任、CEO精力分配四重因素使得AI产业发展的不确定性逐渐增强。同时全球AI Capex ROI、投资持续性等仍面临持续的挑战，不排除科技巨头在2026年四季度财报中主动下修2027年Capex指引的可能",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214377",
+      "published_at": "2026-12-12T15:01:51+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "原力灵机范浩强：2027年最缺的不是现金和出货量，是技术本身",
+      "summary": "12月12日下午消息，2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。谈及2027年机器人公司如何“活下去以及下一步的...",
+      "source": "新浪财经",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcweqp4379256.shtml",
+      "published_at": "2026-12-12T14:35:03+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "高股息与银行红利",
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "published_at": "2026-12-12T14:00:01+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "12月A股银行板块迎中期分红集中兑付高峰，高股息与红利资产逆势收红",
+      "summary": "工行、农行派发中期分红后，建行、交行相继披露半年度派息实施公告，险资及年末配置盘持续托底高股息资产。",
+      "source": "中国基金报",
+      "region": "domestic",
+      "url": "https://www.chnfund.com/article/AR1b7c4b20-05fc-f0cb-b788-3a257b3cc745",
+      "published_at": "2026-12-12T07:40:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "高股息与银行红利"
+      ],
+      "tape_feedback": "CONFIRMED",
+      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+    },
+    {
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "published_at": "2026-12-12T06:29:18+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T05:49:15+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "summary": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "published_at": "2026-12-12T05:20:43+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "published_at": "2026-12-11T23:29:07+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T21:53:36+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "FADE_RISK",
+      "tape_note": "宏观偏鹰或事件扰动，警惕受压方向低开惯性下杀"
+    },
+    {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T19:15:53+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "What Past CEO Scandals Say About Nvidia’s Future",
+      "summary": "History suggests that corporate governance changes are paramount to successful recovery.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
+      "published_at": "2026-12-11T18:30:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
+      "summary": "Oil slumps on weak demand",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
+      "published_at": "2026-12-11T18:06:26+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "大宗商品与能源",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "A股12月11日复盘：两市成交1.71万亿放量469亿，大消费逆势走强、西安饮食8天6板",
+      "summary": "早盘科创50与芯片产业链全天低迷跌2.82%，大消费逆势爆发，贵州茅台午后触及半年新高，创业板指早盘跌超3%后深V回升。",
+      "source": "东方财富 / 财联社",
+      "region": "domestic",
+      "url": "https://finance.eastmoney.com/a/202612113953557179.html",
+      "published_at": "2026-12-11T16:45:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "大消费",
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "CONFIRMED",
+      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+    },
+    {
+      "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+      "summary": "Plays on the nuclear fuel have fallen with tech stocks, even as long-term demand remains robust.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
+      "published_at": "2026-12-10T18:30:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "summary": "Whether the accounting firm can rely on the Nvidia CEO’s word could make or break his return to the company.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+      "published_at": "2026-12-09T09:00:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "Without Tesla, SpaceX Is on Its Own Dime",
+      "summary": "The failed merger leaves Elon Musk’s rocket company to finance a massive AI build-out alone.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+      "published_at": "2026-12-08T02:13:00+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "滴滴出海提质增效 巴西外卖覆盖超150城",
+      "summary": "11月27日，滴滴在其官网发布第三季度业绩报告。滴滴国际业务持续提质增效，保持稳健增长，GTV同比增长55.9%。出行业务持续发挥生态锚点作用，连续三个季度实现盈利。巴西外卖服务已覆盖超过150个城市，进一步丰富了当地用户的日常生活服务选择。 作为国内较早“走出去”的互联网企业之一，滴滴国际业务已覆盖拉美、亚太和非洲的14个国家和地区，服务用户总数超过1亿。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3206975",
+      "published_at": "2026-11-27T17:18:01+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "李泽湘、红杉押注的AI体育硬件「英汉思动力」，再获国科投资超亿元融资",
+      "summary": "2026年11月24日，深圳市英汉思动力科技有限公司正式宣布完成超亿元人民币B轮融资，本轮投资方为国科投资。据企业披露，本轮资金主要用于感知、控制、动力等核心机器人技术的研发与迭代、产能升级扩容，推进体育科技的市场化落地，并进一步加码海外渠道建设，搭建稳定的海外经销与用户服务体系。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3204722",
+      "published_at": "2026-11-24T14:06:32+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "人形机器人与智能驾驶",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "黑五订单洪峰承压，菜鸟英国三日达日均单量暴涨300%",
+      "summary": "菜鸟最新数据显示，11月英国三日达线路订单规模显著上涨，日均单量较10月环比增长超300%。在行业普遍出现舱位紧张、清关放缓、末端积压的旺季常态下，菜鸟英国三日达依旧保持稳定送达。 今年8月，菜鸟正式上线全球三日达服务，实现中英线路72小时门到门送达。9月，英国三日达增加“晚必赔”服务——订单超出约定送达时效，平台将主动赔付。这项规则将原本的时效体验，转化为明确的服务标准，精准适配大促期间商家对履约确定性的需求。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3203874",
+      "published_at": "2026-11-23T10:07:05+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "三季度增速超30%，珀莱雅多品牌矩阵释能",
+      "summary": "天猫美妆“双11”开门红成交斩获四连冠，三季度业绩营收净利双提速，珀莱雅化妆品股份有限公司（以下简称“珀莱雅”）“多品牌、多品类”战略体现增长韧性。10月29日，珀莱雅披露2026年第三季度财务报告。报告显示，前三季度营收76.27亿元，同比增长7.46%，归母净利润12.56亿元，同比增长22.46%；其中，第三季度单季营收22.53亿元，同比增长29.76%。整体可见，珀莱雅的增速较上半年明显加快，前三季度营收增速近 30%。在行业",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3190402",
+      "published_at": "2026-10-29T19:06:36+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "老板电器三季度AI厨电营收占比升至27%，食神及小程序用户突破920万",
+      "summary": "10月27日，老板电器披露2026年三季报。比营收总量更值得看的是结构：三季度AI厨电在整体厨电销售中的营收占比升至27%，较上半年的24%继续提高。 用户侧同样在验证：食神APP及小程序累计服务用户超920万，三季度月均使用用户67万、同比增长63.4%；使用AI对话功能的用户占比达31%、约为年初的6.6倍，月均对话用户数同比增长127%。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3187723",
+      "published_at": "2026-10-27T20:47:35+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华为阔折叠6天销量环比提升近4成",
+      "summary": "在苹果首款折叠屏iPhone Duo正式预售后，10月16日至10月21日，华为Pura X Max销量环比增长38%。截至10月21日，华为阔折叠累计出货量突破321万台，华为阔直板累计出货量突破84万台。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183232",
+      "published_at": "2026-10-22T14:29:42+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Can Eurozone equities regain their edge over UK and Swiss markets?",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Suspected cyberattack disrupts health insurance in nine U.S. states - WSJ",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158",
+      "published_at": "2026-12-12T17:05:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+      "summary": "Ryanair said the data theft at a payment processor involved passenger names, contact details and booking references, but no payment information.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html",
+      "published_at": "2026-12-12T17:02:13+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "OpenAI据报营收广泛落后于目标 正争取明年年初上市",
+      "summary": "据报道，OpenAI多项关键业务的收入均未达第四季度目标，企业产品销售额落后了42%。 该报称，这家AI公司的关键客户，包括开发者平台GitHub...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcwkwp5779573.shtml",
+      "published_at": "2026-12-12T16:27:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "多家追觅系公司股权遭冻结，追觅回应：属诉讼保全，不影响经营",
+      "summary": "据天眼查信息显示，多家追觅系企业股权遭冻结。追觅方面对蓝鲸科技记者回应称，本次股权冻结是诉讼过程中对方申请的财产保全，属于正常司法程序，不等于资产处置，不会直接影响相关企业正常经营。公司正在积极应对诉讼，并依法推进股权冻结解除，后续相关进展将适时对外披露。（蓝鲸新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214383",
+      "published_at": "2026-12-12T16:20:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "塞尔维亚首都郊区爆炸致人员死亡 700多人受伤",
+      "summary": "塞尔维亚内务部官员12日说，首都贝尔格莱德郊区当天凌晨发生的爆炸事件已造成人员死亡，另有700多人受伤。 (新华社)",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214382",
+      "published_at": "2026-12-12T16:14:27+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+      "summary": "The U.S. Trade Representative's office said Mexico has \"structural excess capacity and production\" in manufacturing and would propose a response.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
+      "published_at": "2026-12-12T16:13:03+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "追觅回应旗下多家公司股权冻结：正常司法程序，不直接影响日常经营",
+      "summary": "12月12日，据天眼查APP披露，近日追觅旗下多家公司股权被冻结。其中包括追觅锋行科技（苏州）有限公司、星空计划（上海）汽车零部件制造有限责任公司等...",
+      "source": "新浪财经·界面",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcweqf2937491.shtml",
+      "published_at": "2026-12-12T15:56:14+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "四川电网首次对直流控制保护系统实施改造",
+      "summary": "经过60天施工、16天调试和168小时试运行，±500千伏德阳换流站直流控制保护系统完成“进口换国产”改造，全站核心硬件实现自主可控。这也是四川电网首次对直流控制保护系统实施改造。 (中国新闻网)",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214381",
+      "published_at": "2026-12-12T15:53:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-12T15:37:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "英国宣布紧急调查公民信息可能遭泄露事件",
+      "summary": "英国政府12月11日宣布，将紧急调查本国公民信息可能遭泄露事件。前一天，一名独立网络安全专家指出尼日利亚等六国的移民及海关系统曾经存在漏洞，他还发布了自己获取的英国哈里王子夫妇等名人护照打码图片。英国首相伯纳姆11日告诉媒体记者，尽管公民信息或遭泄露事件发生在别国，但仍对英国国家安全产生影响，英国内政部将负责紧急调查工作。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214380",
+      "published_at": "2026-12-12T15:30:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "农业农村部：抓实农业基础研究、关键核心技术攻关和技术集成推广",
+      "summary": "农业农村部党组12月11日召开会议。会议强调，要深刻领会我国经济社会发展取得的新进展新成效，准确把握明年经济工作的总体要求和政策取向，深入谋划农业农村领域贯彻落实举措，全力以赴做好明年“三农”工作，为推动经济社会高质量发展提供有力支撑。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214379",
+      "published_at": "2026-12-12T15:22:14+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "供应压力仍存，本周生猪均价继续下探",
+      "summary": "据农业农村部监测，本周国内生猪价格呈现下滑走势，周均价环比下跌。据中国养猪网的数据，12月11日，生猪（外三元）价格为9.38元/公斤，与上周五（12月4日）的9.88元/公斤相比，下降5.1%。从一周均价来看，本周生猪均价为9.5元/公斤，与上周9.86元/公斤的均价相比，下降3.7%。卓创资讯预计未来一周全国行情或呈跌后微涨再微跌态势。未来一周生猪均价或环比下滑。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214378",
+      "published_at": "2026-12-12T15:08:05+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "耶希埃尔·莱特辞职",
+      "summary": "来源：参考消息 据法新社12月11日报道，以色列驻美国大使耶希埃尔·莱特11日在以色列新政府上台后宣布辞职。他是以色列前总理内塔尼亚胡的长期盟友。",
+      "source": "新浪财经·滚动播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/gjcj/2026-12-12/doc-inkcweqk5369973.shtml",
+      "published_at": "2026-12-12T14:35:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "比尔盖茨：没有和马斯克不和",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqf2882386.shtml",
+      "published_at": "2026-12-12T14:33:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "比尔盖茨：黄仁勋并非无可替代",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5836777.shtml",
+      "published_at": "2026-12-12T14:31:35+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "比尔盖茨：美议员对AI使用程度“比想象中还低”",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqp4376263.shtml",
+      "published_at": "2026-12-12T14:30:58+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "全文|比尔盖茨最新访谈：除了父母，从巴菲特身上学的东西最多",
+      "summary": "微软创始人、前首席执行官比尔·盖茨于当地时间周五与媒体记者安德鲁·罗斯·索尔金展开了最新访谈，探讨人工智能监管、技术进展与安全风险、他和沃伦·巴菲特的交情...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqf2880036.shtml",
+      "published_at": "2026-12-12T14:30:13+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全",
+      "summary": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全。（英国金融时报）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214376",
+      "published_at": "2026-12-12T14:26:51+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "英国首相伯纳姆的十年规划被当下多重危机掩盖",
+      "summary": "伯纳姆的十年规划被当下多重危机掩盖 英国首相安迪·伯纳姆正在敲定一份重塑英国未来十年的方案。但工党内部人士越来越担心，他能否熬过接下来这一年。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2026-12-12/doc-inkcweqf2874391.shtml",
+      "published_at": "2026-12-12T14:19:04+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Anthropic遭早期投资者指责：将利润置于安全之上",
+      "summary": "Anthropic的首位主要投资者指责这家估值达万亿的企业以及其他头部人工智能实验室，任由市场压力凌驾于安全考量之上，同时呼吁暂停训练新模型。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5826544.shtml",
+      "published_at": "2026-12-12T14:12:38+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "沙特主导联军称拦截并摧毁两架胡塞武装无人机",
+      "summary": "当地时间12月12日，沙特阿拉伯主导的多国联军发言人图尔基·马利基发表声明称，沙特防空系统当天拦截并摧毁了两架由也门胡塞武装发射的无人机。声明称，这两架无人机分别飞向沙特首都利雅得所在地区及沙特西部地区。当天早些时候，多国联军还宣布，沙特防空系统拦截并摧毁了两枚飞向利雅得的弹道导弹。（央视新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214374",
+      "published_at": "2026-12-12T13:33:13+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗革命卫队称俘获美军3架“红龙”无人机",
+      "summary": "伊朗伊斯兰革命卫队11日发表声明称，其地面部队在伊朗南部领空成功控制美军3架“红龙”型单向攻击无人机。声明称，伊方通过“精准、智能”的行动俘获上述无人机。任何侵犯伊朗领空的行为均触及伊方“红线”，伊方有权作出回应。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214373",
+      "published_at": "2026-12-12T13:32:01+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "天弘基金经理马龙升任副总，周晓明卸任副总",
+      "summary": "12月12日，天弘基金公告，总经理助理、知名基金经理马龙升任公司副总经理，这也意味着马龙加入天弘基金不到两年时间，就完成了从总经理助理到副总的关键一跃。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214372",
+      "published_at": "2026-12-12T13:21:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "雅保被传考虑出售中国四座锂精炼厂，雅保中国区总裁回应：对传言不作评论",
+      "summary": "近日，市场有消息称，美国雅保公司考虑出售其在中国的四座锂精炼厂。12月12日，雅保公司中国区总裁兼对外事务全球副总裁徐旸回应，对传言不作评论。（界面新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214371",
+      "published_at": "2026-12-12T13:18:07+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "马来西亚东海岸铁路一期工程正式开通",
+      "summary": "当地时间12月12日，马来西亚东海岸铁路（马东铁）的一期工程，哥打巴鲁至鹅唛段正式投入商业运营‌。马来西亚总理安瓦尔出席开通庆典并致辞。由中企承建的东海岸铁路是马来西亚历史上第一条采用标准轨距的电气化客货共线铁路，铁路起点为马来西亚吉兰丹州的哥打巴鲁，终点为雪兰莪州的巴生港，全长665公里，预计将于2027年底实现全线通车。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214370",
+      "published_at": "2026-12-12T13:17:04+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "美国贸易代表办公室：就墨西哥制造业领域结构性产能过剩及生产问题，作出第301条款调查的裁定",
+      "summary": "美国贸易代表办公室：就墨西哥制造业领域结构性产能过剩及生产问题，作出第301条款调查的裁定。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214369",
+      "published_at": "2026-12-12T13:03:06+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "马斯克现身曼哈顿法庭 争夺小儿子监护权",
+      "summary": "据女方律师称，科技巨头埃隆·马斯克当地时间周五现身曼哈顿法庭，神情愠怒，与关系不和的前女友阿什利·圣克莱尔碰面，两人围绕两岁儿子的激烈监护权纠纷最终“得到解决”。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2026-12-12/doc-inkcvyhi2967427.shtml",
+      "published_at": "2026-12-12T13:01:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "多家追觅系公司股权被冻结",
+      "summary": "据爱企查披露的工商信息，追觅造车主体星空计划（上海）汽车科技有限责任公司持有的星空计划（上海）汽车零部件制造有限责任公司21万元股权，于2026年11月25日被冻结，冻结期至2029年11月24日。星空计划这笔21万元的冻结，是近期追觅系涉及多起司法记录的一个缩影。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214368",
+      "published_at": "2026-12-12T12:35:20+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "六国边境系统被攻破，多国政要、名流信息泄漏",
+      "summary": "澎湃新闻记者 南博一 六国边境系统被曝存在安全漏洞，多名知名人士信息疑似泄漏。 12月10日，美国网络安全研究员伊顿·兹维亚雷（Eaton Zveare）声称，他利用尼日利亚...",
+      "source": "新浪财经·澎湃新闻",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvyhi2959264.shtml",
+      "published_at": "2026-12-12T12:34:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "微短剧专项治理新规落地，平台内容推荐发生了什么变化？",
+      "summary": "来源：上观新闻 一滑就是冲突，一集好几重反转，主角受辱之后快速翻盘，各类套路剧本轮番登场，这是此前微短剧常见的状态。看似繁荣的微短剧，不能只靠刺激、靠爽感...",
+      "source": "新浪财经·滚动播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvyhn5416222.shtml",
+      "published_at": "2026-12-12T11:59:35+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+      "summary": "根据气象部门最新预报，预计12月中旬，我国中东部地区气温将持续偏低，并伴有低温雨雪冰冻天气。12日至15日，陕西南部、山西南部、山东南部、河南中南部、湖北、江苏和安徽中北部及西藏东南部等地部分地区有大到暴雪，河南中南部、湖北西部等局地大暴雪。湖北、湖南、重庆、贵州等地部分地区有冻雨或冰粒。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214366",
+      "published_at": "2026-12-12T11:52:25+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
+      "summary": "12月12日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战：",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214367",
+      "published_at": "2026-12-12T11:50:25+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "summary": "The government funding bill will extend funding at current levels through March 2027.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "published_at": "2026-12-12T10:05:02+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+      "summary": "Principal Financial took its customer-facing systems offline after a cyberattack last week, adding to the raft of technology gaffes hitting the financial system.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+      "published_at": "2026-12-12T06:04:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "published_at": "2026-12-12T05:42:31+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "published_at": "2026-12-12T05:41:41+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Stocks Stabilize After Big Drop",
+      "summary": "Plus, Treasury yields fall further and airline stocks take off",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+      "published_at": "2026-12-12T05:37:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
+      "summary": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
+      "published_at": "2026-12-12T02:12:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "summary": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "published_at": "2026-12-12T02:05:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "AI大模型催化频出：市场热议DeepSeek拟于2027年初推进上市进程，港股MiniMax周涨近50%",
+      "summary": "国产大模型商业化与资本化预期升温，港股AI龙头领涨；1月初CES 2027将提供新一轮科技催化窗口。",
+      "source": "东方财富 / 财联社",
+      "region": "domestic",
+      "url": "https://www.cls.cn/detail/2559836",
+      "published_at": "2026-12-11T23:52:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+      "summary": "Investment scams often rely on the trust salespeople build up with their neighbors.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+      "published_at": "2026-12-11T22:00:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T21:47:05+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "NHS contract with Palantir to cost three times original estimate",
+      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T21:44:53+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "published_at": "2026-12-11T20:59:15+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "The CEO Is a Total Dork. That’s Good.",
+      "summary": "Plus, investors had nowhere to hide",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
+      "published_at": "2026-12-11T19:35:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T18:07:51+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T09:34:21+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Why packaging is becoming collectable",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T08:02:31+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-11T08:01:36+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "summary": "The investor loved brands, but today’s American consumer loves them less.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=rss_markets_main",
+      "published_at": "2026-12-08T18:30:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+      "summary": "Growing competition and sky-high valuations leave the industry’s biggest names little room for error.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+      "published_at": "2026-12-07T18:30:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "滴滴打通万象会会员 享受购物停车等折扣权益",
+      "summary": "近日，滴滴与华润万象生活旗下商业会员平台「万象会MIXCLUB」达成合作，滴滴V6至V8会员可在滴滴App领取万象会银卡、金卡、白金卡体验卡，享受万象星权益、停车优惠、生日礼遇、购物折扣、沙龙活动、客户经理服务等多项专属礼遇。万象会会员亦可领取滴滴V5至V7礼遇卡，享受90天专属出行权益。 此次合作是滴滴会员体系首次落地商业购物中心场景。此前，滴滴已与海底捞、万豪旅享家、希尔顿、凤凰知音、长隆度假区等达成权益合作。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209350",
+      "published_at": "2026-12-02T18:48:03+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "岚图梦想家拿下30万以上插混MPV保值率第一",
+      "summary": "中国汽车流通协会与精真估发布2026年11月保值率数据：30万起售插电混动MPV市场，岚图梦想家位列第一。继销量、口碑、质量”三冠王”后，再添保值率冠军，加冕高端MPV”四冠王”。 新能源保值率长期是行业痛点，此次登顶意味着竞争正从新车配置与购车权益，延伸到使用体验、市场认可与再交易价值的全生命周期价值。上市四年、超20万用户，每卖出3台高端MPV就有1台是梦想家：2026年10月销量5177辆，居高端MPV销量冠军；2024–2025",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209145",
+      "published_at": "2026-12-02T12:48:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "AIGLE在北京展示秋冬系列产品，在华门店近200家",
+      "summary": "近日，法国户外品牌AIGLE在北京的限时快闪活动中集中展示2026秋冬棉羽、滑雪系列及胶靴等产品，覆盖日常穿着、旅行和滑雪等场景，品牌代言人马龙出席活动。据品牌披露，AIGLE目前业务覆盖24个国家和地区，在中国设有近200家门店。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3200412",
+      "published_at": "2026-11-16T12:30:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "微信香港钱包入选香港金管局智能体金融专家小组，持续探索AI智能体支付",
+      "summary": "11月2日，香港金融管理局宣布推出SAGE项目，并成立智能体金融专家小组，微信香港钱包（WeChat Pay HK）入选成为小组成员。继今年8月两项人工智能创新案例入选香港金管局首期GenA.I.沙盒++后，微信香港钱包进一步参与香港智能体金融发展探索。 据悉，SAGE项目旨在推动智能体金融在香港的负责任发展及应用，聚焦应用场景探索、代理身份与授权核验、互通性标准，以及法律与监管框架四大方向，潜在应用涵盖代理式购物、日常支付、企业采购及",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3193055",
+      "published_at": "2026-11-03T12:07:11+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "EinsiaAI发布量化评测基准",
+      "summary": "EinsiaAI旗下团队近日发布量化交易评测基准Quant Arena，将GPT、Claude、DeepSeek等6家厂商的9款头部大模型置于A股真实数据中进行全链路回测。 测试表明，通用大模型虽能构建“小盘、低波、价值”等教科书式策略，且具备一定信号预测能力，但无法有效转化为实际收益，在头部选股与择时上存在显著短板；其策略迭代往往只能修正基础错误，难以挖掘超额Alpha。 值得注意的是，EinsiaAI自研的私有模型Kepler-1在",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183682",
+      "published_at": "2026-10-22T18:53:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "「喜茶·茶坊」2.0首店落地深圳，开卖现炸薯条",
+      "summary": "华尔街见闻10月19日获悉，喜茶全国首家「喜茶·茶坊」2.0门店在深圳中心书城正式开业，这是喜茶时隔三年再次开出茶坊新店。 新店推出「鲜作茶食」系列，含鲜切带皮薯条与盐酥脱骨鸡腿肉，配柠打茉王酱、烧椒皮蛋酱、红酸汤酱等5款门店自研蘸酱；同期上线4款茶坊限定「茶冰淇淋」，以九窨茉王、闽东丹红、山青乌龙等经典茶底为灵感。 据悉，今年以来，除「喜茶·茶坊」全国首家2.0门店落地深圳中心书城店外，喜茶还在上海丰盛里落地喜茶lab 2.0门店，烘",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3180857",
+      "published_at": "2026-10-19T11:53:12+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    }
+  ],
+  "calendar": [
+    {
+      "event_date": "2026-12-14",
+      "event_time": "10:00",
+      "title": "中国11月社会消费品零售总额 / 工业增加值 / 固投数据",
+      "region": "domestic",
+      "category": "宏观数据",
+      "impact": "high",
+      "window_type": "落地验证",
+      "related_sectors": [
+        "大消费",
+        "高股息与银行红利",
+        "宏观与利率汇率"
+      ],
+      "summary": "国家统计局公布11月国民经济月度运行数据，重点验证扩大内需政策前期的社零消费增速与制造业韧性。",
+      "game_strategy": "若社零增速超预期，将直接强化大消费真主线的第二波加速；若不及预期，防短线借利空洗盘后的政策加码博弈。"
+    },
+    {
+      "event_date": "2026-12-15",
+      "event_time": "21:30",
+      "title": "美国11月PPI生产者物价指数（BLS）",
+      "region": "overseas",
+      "category": "海外通胀",
+      "impact": "medium",
+      "window_type": "事件博弈",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源",
+        "AI算力与国产芯片"
+      ],
+      "summary": "美联储12月会议刚结束后的首个核心通胀读数，检验美国上游通胀黏性及1月利率预期。",
+      "game_strategy": "高于预期利空美债/黄金与高估值科技；温和回落则有利于次日A股科创芯片修复反弹。"
+    },
+    {
+      "event_date": "2026-12-17",
+      "event_time": "20:00 / 21:15",
+      "title": "英国央行(BoE) & 欧洲央行(ECB)12月利率决议",
+      "region": "overseas",
+      "category": "央行决议",
+      "impact": "high",
+      "window_type": "情绪扰动",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源",
+        "港股与中概互联"
+      ],
+      "summary": "欧英两大央行同日公布年度收官货币政策决议及最新经济预测，直接牵动美元指数与全球流动性预期。",
+      "game_strategy": "关注决议后美元指数方向；若美元回落，利好次日港股及A股核心资产情绪修复。"
+    },
+    {
+      "event_date": "2026-12-18",
+      "event_time": "11:00 / 15:00",
+      "title": "日本央行(BOJ)利率决议 & A股12月股指期货交割日",
+      "region": "overseas",
+      "category": "央行与交割",
+      "impact": "high",
+      "window_type": "防波动低吸",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "summary": "日本央行货币政策会议叠加A股月度期指交割，亚太市场流动性与套息交易容易引发盘中急跌急拉。",
+      "game_strategy": "期指交割日盘中振幅往往加大，适合做主线核心的急跌低吸，切忌早盘盲目追高。"
+    },
+    {
+      "event_date": "2026-12-21",
+      "event_time": "09:00",
+      "title": "中国12月1年期/5年期LPR贷款市场报价利率公布",
+      "region": "domestic",
+      "category": "货币政策",
+      "impact": "high",
+      "window_type": "政策窗口",
+      "related_sectors": [
+        "高股息与银行红利",
+        "大消费",
+        "宏观与利率汇率"
+      ],
+      "summary": "中央经济工作会议定调2027年“积极有为宏观政策”后的首次LPR报价，观察货币宽松节奏。",
+      "game_strategy": "若超预期下调，利好顺周期、大消费与金融权重；若按兵不动则维持结构性题材轮动。"
+    },
+    {
+      "event_date": "2026-12-25",
+      "event_time": "全天",
+      "title": "欧美及港股圣诞节休市（外资通道关闭）",
+      "region": "overseas",
+      "category": "休市日历",
+      "impact": "medium",
+      "window_type": "内资定价",
+      "related_sectors": [
+        "大消费",
+        "AI算力与国产芯片",
+        "港股与中概互联"
+      ],
+      "summary": "美股、欧股、港股休市，外资与北向扰动消失，A股完全进入内资游资与国内机构定价时间。",
+      "game_strategy": "历史上圣诞前后A股易缩量抱团核心妖股与内需主线，警惕无量跟风杂毛的流动性风险。"
+    },
+    {
+      "event_date": "2026-12-27",
+      "event_time": "09:30",
+      "title": "中国1-11月全国规模以上工业企业利润数据",
+      "region": "domestic",
+      "category": "宏观数据",
+      "impact": "medium",
+      "window_type": "业绩前瞻",
+      "related_sectors": [
+        "高股息与银行红利",
+        "AI算力与国产芯片",
+        "大宗商品与能源"
+      ],
+      "summary": "验证上游工业制造与中游装备盈利修复斜率，为年底业绩预告行情提供前瞻线索。",
+      "game_strategy": "关注高景气细分制造业利润增速变化，辅助筛选1月年报预告超预期方向。"
+    },
+    {
+      "event_date": "2026-12-31",
+      "event_time": "09:30 / 15:00",
+      "title": "中国12月官方制造业PMI公布 & 2026年A股收官战",
+      "region": "domestic",
+      "category": "宏观与节点",
+      "impact": "high",
+      "window_type": "跨年调仓",
+      "related_sectors": [
+        "大消费",
+        "高股息与银行红利",
+        "AI算力与国产芯片"
+      ],
+      "summary": "年末最后交易日叠加12月PMI，公募基金年度排名结算收官，跨年资金为2027年“春季躁动”调仓换股。",
+      "game_strategy": "警惕年末排名股尾盘兑现；重点留意机构调仓加码的新年主线雏形。"
+    },
+    {
+      "event_date": "2027-01-04",
+      "event_time": "美西时间",
+      "title": "CES 2027 媒体日开启（CES 60周年 · AI与机器人新品前瞻）",
+      "region": "overseas",
+      "category": "科技产业",
+      "impact": "high",
+      "window_type": "提前潜伏",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "人形机器人与智能驾驶"
+      ],
+      "summary": "全球芯片、AI硬件、端侧设备与具身智能巨头集中剧透2027旗舰新品。",
+      "game_strategy": "典型“提前1-2周潜伏、媒体日/开幕日防兑现”科技大事件，节前科技分歧低吸赔率高于开幕后追高。"
+    },
+    {
+      "event_date": "2027-01-06",
+      "event_time": "01-06 至 01-09",
+      "title": "CES 2027 国际消费电子展正式开幕（拉斯维加斯）",
+      "region": "overseas",
+      "category": "科技产业",
+      "impact": "high",
+      "window_type": "兑现/爆品切换",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "人形机器人与智能驾驶",
+        "大消费"
+      ],
+      "summary": "CES 60周年特别设立 CES Foundry 专区，聚焦 AI 硬件落地、量子计算、AI眼镜与人形机器人。",
+      "game_strategy": "盯紧展会超预期爆品；无超预期爆点则按“买预期卖事实”逢高减仓。"
+    },
+    {
+      "event_date": "2027-01-08",
+      "event_time": "21:30",
+      "title": "美国2026年12月非农就业报告（Nonfarm Payrolls）",
+      "region": "overseas",
+      "category": "重磅宏观",
+      "impact": "high",
+      "window_type": "重磅宏观",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源",
+        "AI算力与国产芯片"
+      ],
+      "summary": "2027年首份美国非农就业与失业率报告，直接决定市场对1月27日美联储FOMC利率决议的押注概率。",
+      "game_strategy": "周五晚间公布，周四/周五A股高位科技与贵金属容易提前降波避险，周一看结果应对。"
+    },
+    {
+      "event_date": "2027-01-09",
+      "event_time": "09:30",
+      "title": "中国12月CPI / PPI通胀数据 & 社融金融数据窗口",
+      "region": "domestic",
+      "category": "宏观数据",
+      "impact": "high",
+      "window_type": "基本面验证",
+      "related_sectors": [
+        "大消费",
+        "高股息与银行红利",
+        "宏观与利率汇率"
+      ],
+      "summary": "检验年底消费旺季物价温和回升情况与社融信贷投放节奏。",
+      "game_strategy": "CPI温和回暖利好消费主线延续；社融超预期则提振顺周期与金融。"
+    },
+    {
+      "event_date": "2027-01-13",
+      "event_time": "21:30",
+      "title": "美国2026年12月CPI消费者物价指数（BLS）",
+      "region": "overseas",
+      "category": "重磅宏观",
+      "impact": "high",
+      "window_type": "风险锚点",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源",
+        "港股与中概互联"
+      ],
+      "summary": "1月FOMC会议前最关键的一份美国通胀数据，牵动全球美元流动性与纳指风险偏好。",
+      "game_strategy": "数据落地前控制高弹性成长股仓位，待核心CPI方向明朗后再顺势加仓。"
+    },
+    {
+      "event_date": "2027-01-15",
+      "event_time": "全天起",
+      "title": "A股2026年年报业绩预告密集披露期开启",
+      "region": "domestic",
+      "category": "财报窗口",
+      "impact": "high",
+      "window_type": "风格切换排雷",
+      "related_sectors": [
+        "AI算力与国产芯片",
+        "大消费",
+        "医药与创新药",
+        "高股息与银行红利"
+      ],
+      "summary": "1月中下旬进入年报预告排雷高发期，纯题材无业绩小票面临估值回归，资金切向业绩预增线。",
+      "game_strategy": "短线风格关键切换点！1月中旬起必须规避亏损/商誉雷纯概念票，向有业绩增速验证的主线中军靠拢。"
+    },
+    {
+      "event_date": "2027-01-27",
+      "event_time": "次日 03:00",
+      "title": "美联储2027年首次FOMC利率决议（1月26-27日）",
+      "region": "overseas",
+      "category": "央行决议",
+      "impact": "high",
+      "window_type": "重磅落地",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源",
+        "港股与中概互联",
+        "AI算力与国产芯片"
+      ],
+      "summary": "美联储2027年开年首场议息会议及主席新闻发布会，市场聚焦其对全年利率路径的最新定调。",
+      "game_strategy": "会议前3个交易日全球权益市场通常缩量观望，决议靴子落地后往往迎来春节前红包行情窗口。"
+    }
+  ],
+  "source_stats": {
+    "华尔街见闻·A股": {
+      "ok": true,
+      "count": 18,
+      "region": "domestic"
+    },
+    "华尔街见闻·科技": {
+      "ok": true,
+      "count": 12,
+      "region": "domestic"
+    },
+    "新浪财经滚动": {
+      "ok": true,
+      "count": 16,
+      "region": "domestic"
+    },
+    "华尔街见闻·全球": {
+      "ok": true,
+      "count": 16,
+      "region": "overseas"
+    },
+    "CNBC Markets": {
+      "ok": true,
+      "count": 12,
+      "region": "overseas"
+    },
+    "WSJ Markets": {
+      "ok": true,
+      "count": 12,
+      "region": "overseas"
+    },
+    "BBC Business": {
+      "ok": true,
+      "count": 10,
+      "region": "overseas"
+    },
+    "Investing.com": {
+      "ok": true,
+      "count": 10,
+      "region": "overseas"
+    },
+    "腾讯A股实时行情": {
+      "ok": true,
+      "count": 11,
+      "region": "domestic"
+    }
+  },
+  "schedule_windows": [
+    {
+      "time": "07:30 CST",
+      "label": "盘前早报 · 海外隔夜与国内政策检索"
+    },
+    {
+      "time": "12:00 CST",
+      "label": "午间监测 · 早盘分歧承接与资金异动"
+    },
+    {
+      "time": "16:30 CST",
+      "label": "盘后复盘 · 五维真伪主线评分更新"
+    },
+    {
+      "time": "22:30 CST",
+      "label": "海外夜报 · 美欧宏观数据与外盘映射"
+    }
+  ]
+}

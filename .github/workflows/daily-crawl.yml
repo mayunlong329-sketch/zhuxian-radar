@@ -1,0 +1,40 @@
+name: 每日自动检索国内外财经新闻与主线更新
+
+on:
+  schedule:
+    # Beijing Time (UTC+8): 07:30, 12:00, 16:30, 22:30
+    - cron: '30 23 * * *'
+    - cron: '0 4 * * *'
+    - cron: '30 8 * * *'
+    - cron: '30 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch live domestic & overseas financial news and A-share quotes
+        run: python3 scripts/update_data.py
+
+      - name: Commit updated live_data.json if changed
+        run: |
+          git config user.name "Zhuxian Radar Bot"
+          git config user.email "bot@zhuxian-radar.local"
+          git add docs/data/live_data.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: auto-update domestic & global financial news ($(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M CST'))"
+            git push
+          fi

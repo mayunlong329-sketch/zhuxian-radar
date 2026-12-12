@@ -1,0 +1,483 @@
+/* 主线雷达 · GitHub Pages Frontend Controller */
+
+const state = {
+  data: null,
+  selectedCode: null,
+  verdictFilter: 'all',
+  newsFilters: { region: 'all', level: 'all', sector: 'all', q: '' },
+  calFilters: { region: 'all', impact: 'all' },
+};
+
+const $ = (id) => document.getElementById(id);
+
+function showToast(msg) {
+  const el = $('toast');
+  el.textContent = msg;
+  el.classList.remove('hidden');
+  clearTimeout(showToast._t);
+  showToast._t = setTimeout(() => el.classList.add('hidden'), 2800);
+}
+
+function escapeHtml(s) {
+  return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function fmtPct(v) {
+  const n = Number(v);
+  return Number.isNaN(n) ? '--' : `${n > 0 ? '+' : ''}${n.toFixed(2)}%`;
+}
+
+function pctClass(v) {
+  const n = Number(v);
+  return n > 0 ? 'text-up' : n < 0 ? 'text-down' : 'text-muted';
+}
+
+function fmtShortTime(iso) {
+  if (!iso) return '--';
+  return iso.replace('T', ' ').slice(5, 16);
+}
+
+function daysUntil(dateStr) {
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const [y, m, d] = dateStr.split('-').map(Number);
+  return Math.round((new Date(y, m - 1, d) - today) / 86400000);
+}
+
+function verdictMeta(verdict) {
+  if (verdict === 'TRUE_MAINLINE') return { cls: 'verdict-true', color: 'var(--up)' };
+  if (verdict === 'WATCH_CANDIDATE') return { cls: 'verdict-watch', color: 'var(--amber)' };
+  return { cls: 'verdict-fake', color: 'var(--ink-muted)' };
+}
+
+async function loadLiveData(showFeedback = false) {
+  try {
+    const res = await fetch(`./data/live_data.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    state.data = await res.json();
+    if (!state.selectedCode && state.data.sectors?.length) {
+      state.selectedCode = state.data.sectors[0].code;
+    }
+    renderAll();
+    if (showFeedback) showToast(`已刷新数据（更新于 ${state.data.updated_at_cst}）`);
+  } catch (err) {
+    showToast(`数据加载失败：${err.message}`);
+  }
+}
+
+function renderAll() {
+  const d = state.data;
+  if (!d) return;
+
+  $('updatedAtDisplay').textContent = d.updated_at_cst || '--';
+  const snap = d.snapshot;
+  if (snap) {
+    $('idxSh').textContent = snap.sh_index.toFixed(2);
+    $('chgSh').textContent = fmtPct(snap.sh_change);
+    $('chgSh').className = `tape-chg mono ${pctClass(snap.sh_change)}`;
+    $('idxSz').textContent = snap.sz_index.toFixed(2);
+    $('chgSz').textContent = fmtPct(snap.sz_change);
+    $('chgSz').className = `tape-chg mono ${pctClass(snap.sz_change)}`;
+    $('idxCyb').textContent = snap.cyb_index.toFixed(2);
+    $('chgCyb').textContent = fmtPct(snap.cyb_change);
+    $('chgCyb').className = `tape-chg mono ${pctClass(snap.cyb_change)}`;
+    $('idxKc50').textContent = snap.kc50_index.toFixed(2);
+    $('chgKc50').textContent = fmtPct(snap.kc50_change);
+    $('chgKc50').className = `tape-chg mono ${pctClass(snap.kc50_change)}`;
+
+    $('turnoverVal').textContent = `${snap.total_turnover_trillion.toFixed(2)} 万亿`;
+    $('turnoverDelta').textContent = `${snap.turnover_delta_bn >= 0 ? '放量+' : '缩量'}${snap.turnover_delta_bn}亿`;
+    $('limitUpVal').textContent = `${snap.limit_up_count} 家`;
+    $('brokenRateVal').textContent = `炸板率 ${snap.broken_board_rate}%`;
+    $('highestBoardVal').textContent = snap.highest_board;
+    $('cyclePhaseVal').textContent = snap.cycle_phase;
+    $('posCapVal').textContent = `建议≤${snap.max_position_pct}%`;
+    $('cycleBadge').textContent = `${snap.cycle_phase} · ${snap.cycle_badge}`;
+    $('disciplineTip').textContent = snap.discipline_tip;
+  }
+
+  const sectors = d.sectors || [];
+  $('cntMainlines').textContent = sectors.length;
+  $('sumTrue').textContent = sectors.filter((s) => s.verdict === 'TRUE_MAINLINE').length;
+  $('sumWatch').textContent = sectors.filter((s) => s.verdict === 'WATCH_CANDIDATE').length;
+  $('sumFake').textContent = sectors.filter((s) => s.verdict === 'FAKE_MAINLINE').length;
+  $('cntNews').textContent = (d.news || []).length;
+  $('cntCalendar').textContent = (d.calendar || []).length;
+
+  renderSectorCards();
+  renderSectorDetail();
+  renderNewsList();
+  renderCalendar();
+  renderCrawlerMonitor();
+}
+
+function renderSectorCards() {
+  const sectors = (state.data?.sectors || []).filter((s) =>
+    state.verdictFilter === 'all' ? true : s.verdict === state.verdictFilter
+  );
+  const container = $('sectorCards');
+  if (!sectors.length) {
+    container.innerHTML = `<div class="card"><p class="text-muted">当前筛选下暂无板块。</p></div>`;
+    return;
+  }
+  if (!sectors.some((s) => s.code === state.selectedCode)) {
+    state.selectedCode = sectors[0].code;
+    renderSectorDetail();
+  }
+
+  container.innerHTML = sectors.map((sec) => {
+    const vm = verdictMeta(sec.verdict);
+    const dims = [
+      { k: '抗分歧', v: sec.anti_divergence_score, m: 25 },
+      { k: '容量中军', v: sec.capital_capacity_score, m: 25 },
+      { k: '梯队高切', v: sec.echelon_rotation_score, m: 20 },
+      { k: '大盘共振', v: sec.index_resonance_score, m: 15 },
+      { k: '逻辑空间', v: sec.logic_ceiling_score, m: 15 },
+    ];
+    return `
+      <article class="sector-card ${sec.code === state.selectedCode ? 'selected' : ''}" data-code="${escapeHtml(sec.code)}">
+        <div class="sector-card-top">
+          <div>
+            <h3 class="sector-name">${escapeHtml(sec.name)}</h3>
+            <div class="sector-stage">${escapeHtml(sec.stage)} · 活跃 ${sec.active_days} 日 · 分歧修复 ${sec.divergence_recoveries} 次</div>
+          </div>
+          <div class="score-box">
+            <span class="score-num mono" style="color:${vm.color}">${sec.total_score.toFixed(1)}</span>
+            <span class="verdict-stamp ${vm.cls}">${escapeHtml(sec.verdict_label)}</span>
+          </div>
+        </div>
+        <div class="sector-metrics">
+          <div class="metric-cell"><span>最新涨跌幅</span><strong class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</strong></div>
+          <div class="metric-cell"><span>成交额 / 占比</span><strong class="mono">${sec.turnover_bn}亿 (${sec.turnover_share}%)</strong></div>
+          <div class="metric-cell"><span>涨停家数</span><strong class="mono">${sec.limit_up_count} 家</strong></div>
+          <div class="metric-cell"><span>高度标杆</span><strong>${escapeHtml(sec.max_board_height)}</strong></div>
+        </div>
+        <div class="mini-bars">
+          ${dims.map((d) => `
+            <div class="mini-bar-item">
+              <span class="mini-bar-label">${d.k}</span>
+              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:${Math.round((d.v / d.m) * 100)}%;background:${vm.color}"></div></div>
+            </div>`).join('')}
+        </div>
+      </article>`;
+  }).join('');
+
+  container.querySelectorAll('.sector-card').forEach((card) => {
+    card.addEventListener('click', () => {
+      state.selectedCode = card.dataset.code;
+      renderSectorCards();
+      renderSectorDetail();
+    });
+  });
+}
+
+function buildRadarSVG(dims, color) {
+  const size = 216, cx = 108, cy = 112, r = 72;
+  const pt = (i, rad) => {
+    const a = (Math.PI * 2 * i) / 5 - Math.PI / 2;
+    return [cx + rad * Math.cos(a), cy + rad * Math.sin(a)];
+  };
+  const rings = [0.25, 0.5, 0.75, 1].map((k) =>
+    `<polygon points="${dims.map((_, i) => pt(i, r * k).join(',')).join(' ')}" fill="none" stroke="var(--border)" stroke-width="1"/>`
+  ).join('');
+  const axes = dims.map((d, i) => {
+    const [x, y] = pt(i, r);
+    const [lx, ly] = pt(i, r + 22);
+    return `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="var(--border)" stroke-width="1"/>
+            <text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="11" fill="var(--ink-secondary)" font-weight="600">${d.short}</text>`;
+  }).join('');
+  const pts = dims.map((d, i) => pt(i, r * (d.score / d.max)).join(',')).join(' ');
+  const dots = dims.map((d, i) => {
+    const [x, y] = pt(i, r * (d.score / d.max));
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.5" fill="${color}"/>`;
+  }).join('');
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}">${rings}${axes}<polygon points="${pts}" fill="${color}" fill-opacity="0.18" stroke="${color}" stroke-width="2"/>${dots}</svg>`;
+}
+
+function renderSectorDetail() {
+  const panel = $('sectorDetailPanel');
+  const sectors = state.data?.sectors || [];
+  const sec = sectors.find((s) => s.code === state.selectedCode) || sectors[0];
+  if (!sec) return;
+
+  const vm = verdictMeta(sec.verdict);
+  const dims = [
+    { label: '抗分歧修复力', short: '抗分歧', score: sec.anti_divergence_score, max: 25 },
+    { label: '资金容量与中军共振', short: '容量中军', score: sec.capital_capacity_score, max: 25 },
+    { label: '梯队完整与高低切', short: '梯队高切', score: sec.echelon_rotation_score, max: 20 },
+    { label: '大盘共振与虹吸效应', short: '大盘共振', score: sec.index_resonance_score, max: 15 },
+    { label: '逻辑天花板与证伪周期', short: '逻辑天花板', score: sec.logic_ceiling_score, max: 15 },
+  ];
+  const leaders = sec.leaders || {};
+  const leaderEntries = [
+    { role: '情绪高标龙头', obj: leaders.dragon },
+    { role: '大容量机构中军', obj: leaders.zhongjun },
+    { role: '高低切细分补涨', obj: leaders['补涨'] },
+  ].filter((x) => x.obj);
+
+  panel.innerHTML = `
+    <div class="detail-header">
+      <div>
+        <h3>${escapeHtml(sec.name)}</h3>
+        <div class="sector-stage">${escapeHtml(sec.stage)} · 最新涨跌 <span class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</span></div>
+      </div>
+      <div class="score-box">
+        <span class="score-num mono" style="color:${vm.color}">${sec.total_score.toFixed(1)}<small style="font-size:12px;color:var(--ink-muted)">/100</small></span>
+        <span class="verdict-stamp ${vm.cls}">${escapeHtml(sec.verdict_label)}</span>
+      </div>
+    </div>
+    <div class="detail-visual-grid">
+      <div class="radar-wrap">${buildRadarSVG(dims, vm.color)}</div>
+      <div class="dim-breakdown">
+        ${dims.map((d) => `
+          <div>
+            <div class="dim-row-head"><span>${d.label}</span><strong class="mono">${d.score} / ${d.max}</strong></div>
+            <div class="dim-track"><div class="dim-fill" style="width:${Math.round((d.score / d.max) * 100)}%;background:${vm.color}"></div></div>
+          </div>`).join('')}
+      </div>
+    </div>
+    <div class="detail-section">
+      <h4>三层核心标的梯队</h4>
+      <div class="leaders-grid">
+        ${leaderEntries.map(({ role, obj }) => `
+          <div class="leader-box">
+            <div class="leader-role">${role}</div>
+            <div class="leader-name">${escapeHtml(obj.name)} <span class="mono text-muted" style="font-size:11px">${escapeHtml(obj.code || '')}</span></div>
+            <div class="leader-tag">${escapeHtml(obj.tag || '')}</div>
+          </div>`).join('')}
+      </div>
+    </div>
+    <div class="detail-section">
+      <h4>催化逻辑与自动研判依据</h4>
+      <p class="verdict-note"><strong>核心催化：</strong>${escapeHtml(sec.catalyst)}</p>
+      <p class="verdict-note"><strong>判定结论：</strong>${escapeHtml(sec.verdict_reason)}</p>
+      <div class="action-box"><strong>操作预案：</strong>${escapeHtml(sec.action_guide)}</div>
+      <div class="risk-box"><strong>风险警示：</strong>${escapeHtml(sec.risk_warning)}</div>
+    </div>
+    <div class="detail-section">
+      <h4>近期分歧与修复检验轨迹</h4>
+      <ul class="div-log">
+        ${(sec.divergence_log || []).map((it) => `<li><span class="div-date mono">${escapeHtml(it.date)}</span><span>${escapeHtml(it.event)}</span></li>`).join('')}
+      </ul>
+    </div>
+  `;
+}
+
+function updateSimulator() {
+  const d1 = +$('simD1').value, d2 = +$('simD2').value, d3 = +$('simD3').value, d4 = +$('simD4').value, d5 = +$('simD5').value;
+  $('valD1').textContent = `${d1} / 25`;
+  $('valD2').textContent = `${d2} / 25`;
+  $('valD3').textContent = `${d3} / 20`;
+  $('valD4').textContent = `${d4} / 15`;
+  $('valD5').textContent = `${d5} / 15`;
+  const total = d1 + d2 + d3 + d4 + d5;
+  let verdict = 'FAKE_MAINLINE', label = '伪主线 / 轮动支线', veto = '', action = '按轮动支线处理，严禁重仓格局与追高接力，借脉冲逢高兑现。';
+  if (total >= 75 && d1 < 12) {
+    verdict = 'WATCH_CANDIDATE'; label = '潜在主线（待分歧验证）';
+    veto = '触发硬否决：抗分歧修复力 < 12，尚未经过强分歧反包检验，暂不直接定性为确认真主线。';
+    action = '轻仓观察核心前排，等经历一次强分歧承接后再加权确认。';
+  } else if (total >= 75 && d2 < 10) {
+    verdict = 'WATCH_CANDIDATE'; label = '小票抱团（缺大容量中军）';
+    veto = '触发硬否决：资金容量与中军共振 < 10，谨防纯情绪退潮踩踏。';
+    action = '小仓位博弈，不按大容量主线格局。';
+  } else if (total >= 75) {
+    verdict = 'TRUE_MAINLINE'; label = '确认真主线';
+    action = '围绕核心中军与辨识度龙头，在分歧回踩/弱转强时低吸承接，禁追高潮杂毛。';
+  } else if (total >= 55) {
+    verdict = 'WATCH_CANDIDATE'; label = '潜在主线 / 分歧观察';
+    action = '轻仓观察，等待放量与强分歧修复确认后再升级。';
+  }
+  const vm = verdictMeta(verdict);
+  $('simTotalScore').textContent = total.toFixed(1);
+  $('simTotalScore').style.color = vm.color;
+  $('simVerdictStamp').textContent = label;
+  $('simVerdictStamp').className = `verdict-stamp ${vm.cls}`;
+  if (veto) { $('simHardVeto').textContent = veto; $('simHardVeto').classList.remove('hidden'); }
+  else { $('simHardVeto').classList.add('hidden'); }
+  $('simActionGuide').textContent = action;
+}
+
+function feedbackBadge(fb) {
+  if (fb === 'CONFIRMED') return `<span class="tag-pill tag-up">盘面强反馈确认</span>`;
+  if (fb === 'DIVERGENCE') return `<span class="tag-pill tag-amber">盘面分歧考验中</span>`;
+  if (fb === 'FADE_RISK') return `<span class="tag-pill tag-down">偏空/警惕兑现</span>`;
+  return `<span class="tag-pill tag-neutral">待开盘盘面验证</span>`;
+}
+
+function renderNewsList() {
+  const { region, level, sector, q } = state.newsFilters;
+  const items = (state.data?.news || []).filter((n) => {
+    if (region !== 'all' && n.region !== region) return false;
+    if (level !== 'all' && n.importance !== level) return false;
+    if (sector !== 'all' && !(n.related_sectors || []).includes(sector)) return false;
+    if (q && !(`${n.title} ${n.summary} ${n.source} ${(n.related_sectors || []).join(' ')}`.toLowerCase().includes(q.toLowerCase()))) return false;
+    return true;
+  });
+
+  const list = $('newsList');
+  if (!items.length) {
+    list.innerHTML = `<div class="card"><p class="text-muted">没有匹配的国内外财经资讯，请调整筛选条件。</p></div>`;
+    return;
+  }
+
+  list.innerHTML = items.map((item) => {
+    const lvlTag = item.importance === 'S'
+      ? `<span class="tag-pill tag-up">S级重磅</span>`
+      : item.importance === 'A'
+        ? `<span class="tag-pill tag-amber">A级催化</span>`
+        : `<span class="tag-pill tag-neutral">B级快讯</span>`;
+    const titleHtml = item.url
+      ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`
+      : escapeHtml(item.title);
+    return `
+      <article class="news-card">
+        <div class="news-meta-row">
+          <div class="news-badges">
+            ${lvlTag}
+            <span class="tag-pill tag-neutral">${item.region === 'domestic' ? '国内' : '海外'}</span>
+            ${feedbackBadge(item.tape_feedback)}
+            <span class="news-time">${escapeHtml(item.source)}</span>
+          </div>
+          <span class="news-time mono">${fmtShortTime(item.published_at)} CST</span>
+        </div>
+        <h3 class="news-title">${titleHtml}</h3>
+        ${item.summary ? `<p class="news-summary">${escapeHtml(item.summary)}</p>` : ''}
+        <div class="news-footer">
+          <span class="tape-verify-note"><strong>盘面对照：</strong>${escapeHtml(item.tape_note)}</span>
+          <div class="cal-sectors">
+            ${(item.related_sectors || []).map((s) => `<span class="tag-pill tag-neutral">${escapeHtml(s)}</span>`).join('')}
+          </div>
+        </div>
+      </article>`;
+  }).join('');
+}
+
+function renderCalendar() {
+  const { region, impact } = state.calFilters;
+  const items = (state.data?.calendar || [])
+    .map((e) => ({ ...e, days_until: daysUntil(e.event_date) }))
+    .filter((e) => e.days_until >= -2)
+    .filter((e) => (region === 'all' || e.region === region) && (impact === 'all' || e.impact === impact));
+
+  const wrap = $('calendarTimeline');
+  wrap.innerHTML = items.length ? items.map((evt) => `
+    <article class="cal-card">
+      <div class="cal-date-col">
+        <span class="cal-countdown mono ${evt.days_until <= 7 ? 'soon' : 'later'}">${evt.days_until <= 0 ? '今日/近期' : `D-${evt.days_until} 天`}</span>
+        <span class="cal-date-main mono">${escapeHtml(evt.event_date)}</span>
+        <span class="cal-time mono">${escapeHtml(evt.event_time || '待定')}</span>
+      </div>
+      <div>
+        <div class="cal-body-top">
+          <span class="tag-pill ${evt.region === 'domestic' ? 'tag-up' : 'tag-neutral'}">${evt.region === 'domestic' ? '国内大事' : '海外重磅'}</span>
+          <span class="tag-pill ${evt.impact === 'high' ? 'tag-amber' : 'tag-neutral'}">${evt.impact === 'high' ? '高影响' : '中影响'}</span>
+          <span class="tag-pill tag-neutral">${escapeHtml(evt.category)}</span>
+          <span class="tag-pill tag-neutral">窗口：${escapeHtml(evt.window_type)}</span>
+        </div>
+        <h3 class="cal-title">${escapeHtml(evt.title)}</h3>
+        <p class="cal-summary">${escapeHtml(evt.summary)}</p>
+        <div class="cal-strategy"><strong>短线博弈预案：</strong>${escapeHtml(evt.game_strategy)}</div>
+        <div class="cal-sectors">${(evt.related_sectors || []).map((s) => `<span class="tag-pill tag-neutral">${escapeHtml(s)}</span>`).join('')}</div>
+      </div>
+    </article>
+  `).join('') : `<div class="card"><p class="text-muted">当前筛选范围内暂无财经大事。</p></div>`;
+}
+
+function renderCrawlerMonitor() {
+  const windows = state.data?.schedule_windows || [];
+  $('scheduleWindowsList').innerHTML = windows.map((w) => `
+    <div class="window-item">
+      <span class="window-time mono">${escapeHtml(w.time)}</span>
+      <span>${escapeHtml(w.label)}</span>
+    </div>`).join('');
+
+  const stats = Object.entries(state.data?.source_stats || {});
+  $('sourceHealthGrid').innerHTML = stats.map(([name, info]) => `
+    <div class="source-item">
+      <div>
+        <div class="source-name">${escapeHtml(name)}</div>
+        <div class="source-region">${info.region === 'domestic' ? '国内信源' : '海外信源'}</div>
+      </div>
+      <span class="tag-pill ${info.ok ? 'tag-up' : 'tag-down'} mono">${info.ok ? `正常 · ${info.count}条` : '异常'}</span>
+    </div>`).join('');
+}
+
+function bindEvents() {
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === `panel-${target}`));
+    });
+  });
+
+  $('btnThemeToggle').addEventListener('click', () => {
+    const isDark = document.documentElement.classList.toggle('dark');
+    $('btnThemeToggle').textContent = isDark ? '浅色' : '深色';
+    localStorage.setItem('zx_pages_theme', isDark ? 'dark' : 'light');
+  });
+  if (localStorage.getItem('zx_pages_theme') === 'dark') {
+    document.documentElement.classList.add('dark');
+    $('btnThemeToggle').textContent = '浅色';
+  }
+
+  $('btnReload').addEventListener('click', () => loadLiveData(true));
+
+  $('verdictFilterGroup').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.verdictFilter = btn.dataset.verdict;
+      $('verdictFilterGroup').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderSectorCards();
+    });
+  });
+
+  ['simD1', 'simD2', 'simD3', 'simD4', 'simD5'].forEach((id) => $(id).addEventListener('input', updateSimulator));
+  $('btnResetSim').addEventListener('click', () => {
+    $('simD1').value = 20; $('simD2').value = 19; $('simD3').value = 15; $('simD4').value = 11; $('simD5').value = 12;
+    updateSimulator();
+  });
+
+  $('newsRegionFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.newsFilters.region = btn.dataset.region;
+      $('newsRegionFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderNewsList();
+    });
+  });
+  $('newsLevelFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.newsFilters.level = btn.dataset.level;
+      $('newsLevelFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderNewsList();
+    });
+  });
+  $('newsSectorSelect').addEventListener('change', (e) => {
+    state.newsFilters.sector = e.target.value;
+    renderNewsList();
+  });
+  $('newsSearchInput').addEventListener('input', (e) => {
+    state.newsFilters.q = e.target.value.trim();
+    renderNewsList();
+  });
+
+  $('calRegionFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.calFilters.region = btn.dataset.region;
+      $('calRegionFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderCalendar();
+    });
+  });
+  $('calImpactFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.calFilters.impact = btn.dataset.impact;
+      $('calImpactFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderCalendar();
+    });
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  bindEvents();
+  updateSimulator();
+  loadLiveData(false);
+});
