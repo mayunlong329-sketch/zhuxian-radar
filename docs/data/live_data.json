@@ -1,5 +1,6 @@
 {
-  "updated_at_cst": "2026-12-12 17:41:15 CST",
+  "updated_at_cst": "2026-12-12 18:02:56 CST",
+  "trade_date": "2026-12-11",
   "snapshot": {
     "sh_index": 3629.1,
     "sh_change": -0.65,
@@ -10,747 +11,3295 @@
     "kc50_index": 1347.97,
     "kc50_change": -2.82,
     "total_turnover_trillion": 1.71,
-    "turnover_delta_bn": 46.9,
-    "limit_up_count": 61,
-    "broken_board_rate": 25.6,
-    "highest_board": "西安饮食 8天6板",
-    "cycle_phase": "分歧震荡期（双线切换）",
+    "limit_up_count": 57,
+    "broken_count": 15,
+    "broken_board_rate": 20.8,
+    "limit_down_count": 6,
+    "highest_board": "西安饮食 5连板(8天6板)",
+    "cycle_phase": "分歧震荡期（聚焦主线）",
     "cycle_badge": "结构行情 · 买分歧卖一致",
     "max_position_pct": 55,
-    "discipline_tip": "主线清晰但轮动加快、盘中振幅大。坚持“买真主线强分歧承接、不追支线脉冲”，买错次日不及预期无条件止损。"
+    "discipline_tip": "全市场涨停 57 家、炸板率 20.8%、跌停 6 家，高标存在分化。坚持买主线强分歧承接与穿越活口，不追支线脉冲。"
   },
   "sectors": [
     {
-      "code": "consumption",
-      "name": "大消费（食品饮料 / 零售 / 旅游）",
-      "daily_change": 1.62,
-      "turnover_bn": 186.4,
-      "turnover_share": 10.9,
-      "limit_up_count": 19,
-      "max_board_height": "西安饮食 8天6板",
-      "active_days": 9,
-      "divergence_recoveries": 3,
-      "anti_divergence_score": 23.7,
-      "capital_capacity_score": 22.5,
-      "echelon_rotation_score": 18.8,
-      "index_resonance_score": 14.1,
-      "logic_ceiling_score": 12.9,
-      "total_score": 92.0,
+      "code": "pt01801993",
+      "name": "旅游及景区（行业）",
+      "raw_name": "旅游及景区",
+      "board_type": "行业",
+      "daily_change": 2.98,
+      "change_d5": 16.5,
+      "change_d20": 6.09,
+      "turnover_bn": 83.9,
+      "turnover_share": 0.49,
+      "zgb": "22/25",
+      "zljlr_yi": -1.35,
+      "limit_up_count": 3,
+      "broken_count": 1,
+      "limit_down_count": 0,
+      "max_board_height": "峨眉山Ａ 3天3板",
+      "anti_divergence_score": 23.6,
+      "capital_capacity_score": 18.0,
+      "echelon_rotation_score": 20.0,
+      "index_resonance_score": 12.0,
+      "logic_ceiling_score": 7.5,
+      "total_score": 81.1,
       "verdict": "TRUE_MAINLINE",
       "verdict_label": "确认真主线",
-      "stage": "主升分歧换手 · 逆势领涨",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "峨眉山Ａ",
+          "code": "000888",
+          "price": 14.42,
+          "pct": 9.99,
+          "turnover_yi": 2.53,
+          "tag": "3连板 · 3天3板 · 首封09:25:00"
+        },
+        "catchup_dragon": {
+          "name": "桂林旅游",
+          "code": "000978",
+          "price": 7.47,
+          "pct": 10.01,
+          "turnover_yi": 9.46,
+          "tag": "2连板 · 2天2板 · 首封09:30:12"
+        },
+        "zhongjun": {
+          "name": "旅游及景区板块容量",
+          "code": "pt01801993",
+          "price": 0,
+          "pct": 2.98,
+          "turnover_yi": 83.9,
+          "tag": "板块成交83.9亿 · 5日主力+6.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.98%（相对沪指 +3.63%），5日累计 +16.50%、20日 +6.09%；板块成交 83.9 亿（占两市 0.49%），上涨家数 22/25，实盘涨停 3 只；炸板 1 只。",
+      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
+      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +6.09%，主力净流 -1.5 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +16.50%，主力净流 +6.6 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +2.98%，涨股比 22/25，涨停 3 只，炸板 1 只，成交 83.9 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801203",
+      "name": "一般零售（行业）",
+      "raw_name": "一般零售",
+      "board_type": "行业",
+      "daily_change": 1.89,
+      "change_d5": 5.82,
+      "change_d20": -0.92,
+      "turnover_bn": 159.6,
+      "turnover_share": 0.93,
+      "zgb": "51/60",
+      "zljlr_yi": 5.28,
+      "limit_up_count": 3,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "南宁百货 4天3板",
+      "anti_divergence_score": 17.5,
+      "capital_capacity_score": 23.6,
+      "echelon_rotation_score": 20.0,
+      "index_resonance_score": 10.9,
+      "logic_ceiling_score": 5.8,
+      "total_score": 77.8,
+      "verdict": "TRUE_MAINLINE",
+      "verdict_label": "确认真主线",
+      "stage": "震荡走强 · 换手上行",
+      "leaders": {
+        "core_dragon": {
+          "name": "南宁百货",
+          "code": "600712",
+          "price": 5.12,
+          "pct": 10.11,
+          "turnover_yi": 3.54,
+          "tag": "2连板 · 4天3板 · 首封10:36:53"
+        },
+        "catchup_dragon": {
+          "name": "国芳集团",
+          "code": "601086",
+          "price": 11.35,
+          "pct": 9.98,
+          "turnover_yi": 9.27,
+          "tag": "1连板 · 1天1板 · 首封10:36:45"
+        },
+        "zhongjun": {
+          "name": "一般零售板块容量",
+          "code": "pt01801203",
+          "price": 0,
+          "pct": 1.89,
+          "turnover_yi": 159.6,
+          "tag": "板块成交159.6亿 · 5日主力+7.0亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +1.89%（相对沪指 +2.54%），5日累计 +5.82%、20日 -0.92%；板块成交 159.6 亿（占两市 0.93%），上涨家数 51/60，实盘涨停 3 只（含 1 只跨日反包穿越活口）。",
+      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
+      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 -0.92%，主力净流 -3.1 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +5.82%，主力净流 +7.0 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +1.89%，涨股比 51/60，涨停 3 只，炸板 0 只，成交 159.6 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801113",
+      "name": "小家电（行业）",
+      "raw_name": "小家电",
+      "board_type": "行业",
+      "daily_change": 4.87,
+      "change_d5": 11.65,
+      "change_d20": 22.14,
+      "turnover_bn": 109.9,
+      "turnover_share": 0.64,
+      "zgb": "20/20",
+      "zljlr_yi": -9.24,
+      "limit_up_count": 0,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "欧圣电气 (+11.86%)",
+      "anti_divergence_score": 22.1,
+      "capital_capacity_score": 18.0,
+      "echelon_rotation_score": 11.0,
+      "index_resonance_score": 13.6,
+      "logic_ceiling_score": 10.0,
+      "total_score": 74.7,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "欧圣电气",
+          "code": "301187",
+          "price": 16.79,
+          "pct": 11.86,
+          "turnover_yi": 0,
+          "tag": "当日板块领涨先锋"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "小家电板块容量",
+          "code": "pt01801113",
+          "price": 0,
+          "pct": 4.87,
+          "turnover_yi": 109.9,
+          "tag": "板块成交109.9亿 · 5日主力-14.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +4.87%（相对沪指 +5.52%），5日累计 +11.65%、20日 +22.14%；板块成交 109.9 亿（占两市 0.64%），上涨家数 20/20，实盘涨停 0 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +22.14%，主力净流 -45.2 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +11.65%，主力净流 -14.6 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +4.87%，涨股比 20/20，涨停 0 只，炸板 0 只，成交 109.9 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt02071024",
+      "name": "新零售（概念）",
+      "raw_name": "新零售",
+      "board_type": "概念",
+      "daily_change": 1.87,
+      "change_d5": 6.8,
+      "change_d20": -1.03,
+      "turnover_bn": 560.6,
+      "turnover_share": 3.28,
+      "zgb": "141/183",
+      "zljlr_yi": 13.8,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "南宁百货 4天3板",
+      "anti_divergence_score": 16.1,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 15.4,
+      "index_resonance_score": 12.5,
+      "logic_ceiling_score": 5.7,
+      "total_score": 74.7,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "震荡走强 · 换手上行",
+      "leaders": {
+        "core_dragon": {
+          "name": "南宁百货",
+          "code": "600712",
+          "price": 5.12,
+          "pct": 10.11,
+          "turnover_yi": 3.54,
+          "tag": "2连板 · 4天3板 · 首封10:36:53"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "新零售板块容量",
+          "code": "pt02071024",
+          "price": 0,
+          "pct": 1.87,
+          "turnover_yi": 560.6,
+          "tag": "板块成交560.6亿 · 5日主力+24.5亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +1.87%（相对沪指 +2.52%），5日累计 +6.80%、20日 -1.03%；板块成交 560.6 亿（占两市 3.28%），上涨家数 141/183，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 -1.03%，主力净流 -14.5 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +6.80%，主力净流 +24.5 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +1.87%，涨股比 141/183，涨停 1 只，炸板 0 只，成交 560.6 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801015",
+      "name": "渔业（行业）",
+      "raw_name": "渔业",
+      "board_type": "行业",
+      "daily_change": 3.87,
+      "change_d5": 7.64,
+      "change_d20": 14.42,
+      "turnover_bn": 27.9,
+      "turnover_share": 0.16,
+      "zgb": "5/6",
+      "zljlr_yi": 1.64,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "好当家 22天11板",
+      "anti_divergence_score": 21.8,
+      "capital_capacity_score": 14.3,
+      "echelon_rotation_score": 15.9,
+      "index_resonance_score": 13.0,
+      "logic_ceiling_score": 9.6,
+      "total_score": 74.6,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "好当家",
+          "code": "600467",
+          "price": 3.82,
+          "pct": 10.09,
+          "turnover_yi": 15.47,
+          "tag": "1连板 · 22天11板 · 首封13:44:06"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "渔业板块容量",
+          "code": "pt01801015",
+          "price": 0,
+          "pct": 3.87,
+          "turnover_yi": 27.9,
+          "tag": "板块成交27.9亿 · 5日主力+4.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +3.87%（相对沪指 +4.52%），5日累计 +7.64%、20日 +14.42%；板块成交 27.9 亿（占两市 0.16%），上涨家数 5/6，实盘涨停 1 只（含 1 只跨日反包穿越活口）。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +14.42%，主力净流 +4.3 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +7.64%，主力净流 +4.6 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +3.87%，涨股比 5/6，涨停 1 只，炸板 0 只，成交 27.9 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt02071405",
+      "name": "社区团购（概念）",
+      "raw_name": "社区团购",
+      "board_type": "概念",
+      "daily_change": 2.58,
+      "change_d5": 9.8,
+      "change_d20": 1.89,
+      "turnover_bn": 118.5,
+      "turnover_share": 0.69,
+      "zgb": "35/41",
+      "zljlr_yi": 3.44,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "一鸣食品 4天3板",
+      "anti_divergence_score": 19.1,
+      "capital_capacity_score": 21.2,
+      "echelon_rotation_score": 16.1,
+      "index_resonance_score": 11.6,
+      "logic_ceiling_score": 6.5,
+      "total_score": 74.5,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "一鸣食品",
+          "code": "605179",
+          "price": 23.71,
+          "pct": 10.02,
+          "turnover_yi": 4.04,
+          "tag": "2连板 · 4天3板 · 首封09:31:30"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "社区团购板块容量",
+          "code": "pt02071405",
+          "price": 0,
+          "pct": 2.58,
+          "turnover_yi": 118.5,
+          "tag": "板块成交118.5亿 · 5日主力+5.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.58%（相对沪指 +3.23%），5日累计 +9.80%、20日 +1.89%；板块成交 118.5 亿（占两市 0.69%），上涨家数 35/41，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +1.89%，主力净流 -1.7 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +9.80%，主力净流 +5.6 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +2.58%，涨股比 35/41，涨停 1 只，炸板 0 只，成交 118.5 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801219",
+      "name": "酒店餐饮（行业）",
+      "raw_name": "酒店餐饮",
+      "board_type": "行业",
+      "daily_change": 2.27,
+      "change_d5": 15.93,
+      "change_d20": 14.57,
+      "turnover_bn": 22.4,
+      "turnover_share": 0.13,
+      "zgb": "8/9",
+      "zljlr_yi": 1.0,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "西安饮食 8天6板",
+      "anti_divergence_score": 25.0,
+      "capital_capacity_score": 14.2,
+      "echelon_rotation_score": 14.8,
+      "index_resonance_score": 10.7,
+      "logic_ceiling_score": 9.6,
+      "total_score": 74.3,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
       "leaders": {
         "core_dragon": {
           "name": "西安饮食",
           "code": "000721",
-          "tag": "8天6板 · 绝对高度总龙头",
           "price": 9.14,
           "pct": 9.99,
-          "turnover_yi": 1.37
+          "turnover_yi": 1.37,
+          "tag": "5连板 · 8天6板 · 首封09:25:00"
         },
         "catchup_dragon": {
-          "name": "峨眉山A",
-          "code": "000888",
-          "tag": "3连板（一鸣食品/南宁百货4天3板）",
-          "price": 14.42,
-          "pct": 9.99,
-          "turnover_yi": 2.53
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
         },
         "zhongjun": {
-          "name": "贵州茅台",
-          "code": "600519",
-          "tag": "创半年新高 · 机构容量中军",
-          "price": 1542.0,
-          "pct": 1.08,
-          "turnover_yi": 76.31
+          "name": "酒店餐饮板块容量",
+          "code": "pt01801219",
+          "price": 0,
+          "pct": 2.27,
+          "turnover_yi": 22.4,
+          "tag": "板块成交22.4亿 · 5日主力+4.2亿"
         },
         "crossing_dragon": {
-          "name": "长虹美菱",
-          "code": "000521",
-          "tag": "6天5板反包 · 消费+量子穿越龙（另有好当家）",
-          "price": 7.0,
-          "pct": 10.06,
-          "turnover_yi": 17.58
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "中央经济工作会议把“实施扩大内需战略”摆在首位 + 元旦春节消费旺季临近，机构与游资双向共振。",
-      "verdict_reason": "连续经历盘中分歧均能迅速反包修复；既有西安饮食8天6板打高度，又有茅台等权重中军创阶段新高、峨眉山A/一鸣食品梯队补涨、长虹美菱/好当家跨周期穿越，五大维度全面达标。（今日动态监测：板块相对沪指超额 +2.27%，追踪龙头池涨停 7 只，核心成交 142.1 亿，关联 S/A 级新闻 2 条）",
-      "action_guide": "围绕板块核心中军与辨识度龙头，在分歧回踩/弱转强时低吸承接，严禁一致高潮追后排杂毛。",
-      "risk_warning": "高标连板积累较大获利盘，谨防一致高潮后的剧烈分歧。",
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.27%（相对沪指 +2.92%），5日累计 +15.93%、20日 +14.57%；板块成交 22.4 亿（占两市 0.13%），上涨家数 8/9，实盘涨停 1 只（含 1 只跨日反包穿越活口）。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
       "divergence_log": [
         {
-          "date": "12-08",
-          "event": "政治局会议定调扩内需，板块首次放量启动"
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +14.57%，主力净流 +5.1 亿"
         },
         {
-          "date": "12-10",
-          "event": "中央经济工作会议落地，分歧承接强劲，西安饮食7天5板"
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +15.93%，主力净流 +4.2 亿"
         },
         {
           "date": "12-11",
-          "event": "芯片大跌拖累早盘，大消费逆势领涨，峨眉山A/一鸣食品/好当家梯队全面开花"
+          "event": "当日 +2.27%，涨股比 8/9，涨停 1 只，炸板 0 只，成交 22.4 亿"
         }
       ]
     },
     {
-      "code": "ai_compute_chip",
-      "name": "AI算力与国产芯片（CPO / 量子科技 / 半导体）",
-      "daily_change": -3.59,
-      "turnover_bn": 248.2,
-      "turnover_share": 14.5,
-      "limit_up_count": 6,
-      "max_board_height": "东信和平 7天4板",
-      "active_days": 14,
-      "divergence_recoveries": 2,
-      "anti_divergence_score": 14.5,
-      "capital_capacity_score": 24.0,
-      "echelon_rotation_score": 14.4,
-      "index_resonance_score": 9.0,
-      "logic_ceiling_score": 15,
-      "total_score": 76.9,
-      "verdict": "TRUE_MAINLINE",
-      "verdict_label": "确认真主线",
-      "stage": "强分歧回调 · 观察承接",
-      "leaders": {
-        "core_dragon": {
-          "name": "东信和平",
-          "code": "002017",
-          "tag": "7天4板/3连板 · 量子科技逆势活口龙头",
-          "price": 17.38,
-          "pct": 10.0,
-          "turnover_yi": 13.39
-        },
-        "catchup_dragon": {
-          "name": "电子城",
-          "code": "600658",
-          "tag": "2连板（电科网安放量创阶段新高）",
-          "price": 4.0,
-          "pct": 9.89,
-          "turnover_yi": 3.02
-        },
-        "zhongjun": {
-          "name": "中际旭创",
-          "code": "300308",
-          "tag": "两市第一成交198亿 · 逆势翻红定海神针",
-          "price": 416.75,
-          "pct": 0.77,
-          "turnover_yi": 197.9
-        },
-        "crossing_dragon": {
-          "name": "荣联科技",
-          "code": "002642",
-          "tag": "前期10天7板 · 退潮日逆势翻红穿越活口",
-          "price": 14.22,
-          "pct": 1.5,
-          "turnover_yi": 45.11
-        }
-      },
-      "catalyst": "海南推出算力券补贴 + OpenAI设立中国大陆子公司 + DeepSeek上市传闻 + 1月初CES 2027重磅聚焦AI与量子计算。",
-      "verdict_reason": "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），正处强分歧节点；若放量反包修复，将与大消费构成跨年双主线。（今日动态监测：板块相对沪指超额 -2.94%，追踪龙头池涨停 2 只，核心成交 559.0 亿，关联 S/A 级新闻 17 条）",
-      "action_guide": "轻仓观察中际旭创/寒武纪等百亿中军与东信和平活口表现，等待放量弱转强信号再加仓，不在杀跌惯性中抄底。",
-      "risk_warning": "老周期高标退潮释放风险，切忌接老龙头飞刀。",
-      "divergence_log": [
-        {
-          "date": "12-03",
-          "event": "算力与信创高潮，单日超20股涨停"
-        },
-        {
-          "date": "12-10",
-          "event": "早盘冲高后资金向消费分流，出现高位分化"
-        },
-        {
-          "date": "12-11",
-          "event": "科创50跌2.82%，但中际旭创逆势收红、东信和平3连板保留火种"
-        }
-      ]
-    },
-    {
-      "code": "high_dividend",
-      "name": "高股息与银行红利（国有大行 / 央企红利）",
-      "daily_change": 0.11,
-      "turnover_bn": 96.8,
-      "turnover_share": 5.6,
-      "limit_up_count": 2,
-      "max_board_height": "趋势慢牛（无连板）",
-      "active_days": 11,
-      "divergence_recoveries": 2,
-      "anti_divergence_score": 18.0,
-      "capital_capacity_score": 20.0,
-      "echelon_rotation_score": 8.6,
-      "index_resonance_score": 10.9,
-      "logic_ceiling_score": 11.1,
-      "total_score": 68.6,
+      "code": "pt02GN2395",
+      "name": "服务消费（概念）",
+      "raw_name": "服务消费",
+      "board_type": "概念",
+      "daily_change": 2.59,
+      "change_d5": 8.37,
+      "change_d20": 1.94,
+      "turnover_bn": 87.1,
+      "turnover_share": 0.51,
+      "zgb": "25/28",
+      "zljlr_yi": 3.95,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "悦心健康 首板",
+      "anti_divergence_score": 17.0,
+      "capital_capacity_score": 21.6,
+      "echelon_rotation_score": 13.4,
+      "index_resonance_score": 11.5,
+      "logic_ceiling_score": 10.1,
+      "total_score": 73.6,
       "verdict": "WATCH_CANDIDATE",
       "verdict_label": "潜在主线 / 分歧观察",
-      "stage": "防守趋势线 · 中期分红兑付",
+      "stage": "主升加速 · 板块普涨",
       "leaders": {
         "core_dragon": {
-          "name": "长江电力",
-          "code": "600900",
-          "tag": "红利资产趋势领涨标杆",
-          "price": 30.64,
-          "pct": 1.12,
-          "turnover_yi": 47.71
+          "name": "悦心健康",
+          "code": "002162",
+          "price": 3.81,
+          "pct": 10.12,
+          "turnover_yi": 0.99,
+          "tag": "1连板 · 1天1板 · 首封09:30:00"
         },
         "catchup_dragon": {
-          "name": "建设银行",
-          "code": "601939",
-          "tag": "12月半年度分红派息补涨",
-          "price": 0.0,
-          "pct": 0.0,
-          "turnover_yi": 0.0
-        },
-        "zhongjun": {
-          "name": "工商银行",
-          "code": "601398",
-          "tag": "国有大行护盘核心中军",
-          "price": 8.93,
-          "pct": 0.11,
-          "turnover_yi": 33.93
-        },
-        "crossing_dragon": {
-          "name": "无短线连板穿越龙",
+          "name": "暂无明确低位补涨",
           "code": "--",
-          "tag": "防守型配置板块，以机构趋势为主",
           "price": 0,
           "pct": 0,
-          "turnover_yi": 0
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "服务消费板块容量",
+          "code": "pt02GN2395",
+          "price": 0,
+          "pct": 2.59,
+          "turnover_yi": 87.1,
+          "tag": "板块成交87.1亿 · 5日主力+10.4亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "12月A股银行迎中期分红集中兑付高峰 + 会议重提26个“稳”。",
-      "verdict_reason": "逆势抗跌性与机构容量极佳，但短线弹性与连板梯队弱，属于机构趋势防守线而非短线进攻主线。（今日动态监测：板块相对沪指超额 +0.76%，追踪龙头池涨停 0 只，核心成交 81.6 亿，关联 S/A 级新闻 3 条）",
-      "action_guide": "适合作为震荡市防守底仓，不宜用短线打板追高思路参与。",
-      "risk_warning": "市场风险偏好全面回升时易成为被抽血对象。",
+      "catalyst": "24h 关联 S/A 级催化 4 条（如：滴滴出海提质增效 巴西外卖覆盖超150城…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.59%（相对沪指 +3.24%），5日累计 +8.37%、20日 +1.94%；板块成交 87.1 亿（占两市 0.51%），上涨家数 25/28，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
       "divergence_log": [
         {
-          "date": "12-09",
-          "event": "会议定调稳增长，红利止跌企稳"
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +1.94%，主力净流 +7.7 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +8.37%，主力净流 +10.4 亿"
         },
         {
           "date": "12-11",
-          "event": "科技大跌日银行ETF与长江电力逆势翻红托底指数"
+          "event": "当日 +2.59%，涨股比 25/28，涨停 1 只，炸板 0 只，成交 87.1 亿"
         }
       ]
     },
     {
-      "code": "biopharma",
-      "name": "医药与创新药（BD出海 / 生物制药）",
-      "daily_change": 0.3,
-      "turnover_bn": 74.5,
-      "turnover_share": 4.3,
-      "limit_up_count": 5,
-      "max_board_height": "3板（港股映射强劲）",
-      "active_days": 4,
-      "divergence_recoveries": 1,
-      "anti_divergence_score": 13.6,
-      "capital_capacity_score": 13.5,
-      "echelon_rotation_score": 11.1,
-      "index_resonance_score": 9.5,
-      "logic_ceiling_score": 11.5,
-      "total_score": 59.2,
-      "verdict": "WATCH_CANDIDATE",
-      "verdict_label": "潜在主线 / 分歧观察",
-      "stage": "事件催化发酵 · 待放量",
-      "leaders": {
-        "core_dragon": {
-          "name": "宝济药业-B（港股通映射）",
-          "code": "港股催化",
-          "tag": "单日盘中暴涨超40%带动A股回流",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0
-        },
-        "catchup_dragon": {
-          "name": "信立泰",
-          "code": "002294",
-          "tag": "创新药低位逆势补涨",
-          "price": 0.0,
-          "pct": 0.0,
-          "turnover_yi": 0.0
-        },
-        "zhongjun": {
-          "name": "恒瑞医药",
-          "code": "600276",
-          "tag": "A股创新药核心容量中军",
-          "price": 48.65,
-          "pct": -0.27,
-          "turnover_yi": 16.63
-        },
-        "crossing_dragon": {
-          "name": "暂未跑出穿越龙",
-          "code": "--",
-          "tag": "成交占比偏低，观察放量持续性",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0
-        }
-      },
-      "catalyst": "港股通生物制药重大合作公告引发暴涨示范效应，叠加年底防御属性，资金试探性回流医药。",
-      "verdict_reason": "位置低赔率合理且逆势走强，但成交占比偏低，尚未出现大规模涨停潮和连续抗分歧走势。（今日动态监测：板块相对沪指超额 +0.95%，追踪龙头池涨停 0 只，核心成交 16.6 亿，关联 S/A 级新闻 0 条）",
-      "action_guide": "轻仓观察成交额能否突破千亿；无量按低位轮动处理。",
-      "risk_warning": "历史套牢盘偏重，缩量易退化为一日游防御反弹。",
-      "divergence_log": [
-        {
-          "date": "12-11",
-          "event": "受港股生物药暴涨带动，医疗ETF逆势飘红"
-        }
-      ]
-    },
-    {
-      "code": "auto_robotics",
-      "name": "智能汽车与人形机器人（具身智能）",
-      "daily_change": 0.08,
-      "turnover_bn": 82.1,
-      "turnover_share": 4.8,
+      "code": "pt01801161",
+      "name": "电力（行业）",
+      "raw_name": "电力",
+      "board_type": "行业",
+      "daily_change": 0.91,
+      "change_d5": 0.57,
+      "change_d20": -0.58,
+      "turnover_bn": 359.7,
+      "turnover_share": 2.1,
+      "zgb": "92/109",
+      "zljlr_yi": 17.69,
       "limit_up_count": 4,
-      "max_board_height": "2-3板",
-      "active_days": 3,
-      "divergence_recoveries": 0,
-      "anti_divergence_score": 10.9,
-      "capital_capacity_score": 13.0,
-      "echelon_rotation_score": 9.1,
-      "index_resonance_score": 8.4,
-      "logic_ceiling_score": 11.4,
-      "total_score": 52.8,
-      "verdict": "FAKE_MAINLINE",
-      "verdict_label": "伪主线 / 轮动支线",
-      "stage": "轮动支线 · 等待CES催化",
+      "broken_count": 1,
+      "limit_down_count": 0,
+      "max_board_height": "华电辽能 首板",
+      "anti_divergence_score": 9.4,
+      "capital_capacity_score": 24.7,
+      "echelon_rotation_score": 19.6,
+      "index_resonance_score": 10.6,
+      "logic_ceiling_score": 7.7,
+      "total_score": 72.0,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "轮动分化 · 控仓观察",
       "leaders": {
         "core_dragon": {
-          "name": "缺连续高标龙头",
-          "code": "--",
-          "tag": "以零散首板轮动为主",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0
+          "name": "华电辽能",
+          "code": "600396",
+          "price": 9.21,
+          "pct": 10.04,
+          "turnover_yi": 8.42,
+          "tag": "1连板 · 1天1板 · 首封09:56:41"
         },
         "catchup_dragon": {
-          "name": "三花智控",
-          "code": "002050",
-          "tag": "人形机器人执行器核心弹性标",
-          "price": 0.0,
-          "pct": 0.0,
-          "turnover_yi": 0.0
+          "name": "大连热电",
+          "code": "600719",
+          "price": 6.16,
+          "pct": 10.0,
+          "turnover_yi": 0.47,
+          "tag": "1连板 · 1天1板 · 首封09:33:41"
         },
         "zhongjun": {
-          "name": "比亚迪",
-          "code": "002594",
-          "tag": "整车与智驾核心容量中军",
-          "price": 73.36,
-          "pct": 0.92,
-          "turnover_yi": 24.21
+          "name": "电力板块容量",
+          "code": "pt01801161",
+          "price": 0,
+          "pct": 0.91,
+          "turnover_yi": 359.7,
+          "tag": "板块成交359.7亿 · 5日主力+8.8亿"
         },
         "crossing_dragon": {
-          "name": "无穿越龙",
+          "name": "暂无反包穿越活口",
           "code": "--",
-          "tag": "轮动支线尚未形成跨周期合力",
           "price": 0,
           "pct": 0,
-          "turnover_yi": 0
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "港股汽车股走强 + 1月初CES 2027具身智能与智驾展品预期。",
-      "verdict_reason": "缺少连续3天以上主动领涨和抗分歧反包记录，梯队高度不足，当前归类为【伪主线 / 轮动支线】。（今日动态监测：板块相对沪指超额 +0.73%，追踪龙头池涨停 0 只，核心成交 24.2 亿，关联 S/A 级新闻 2 条）",
-      "action_guide": "按轮动支线处理，严禁追高接力；仅适合围绕1月初CES预期逢低潜伏核心标的。",
-      "risk_warning": "盘中脉冲次日溢价率偏低，追高极易吃面。",
+      "catalyst": "24h 关联 S/A 级催化 2 条（如：安心支付被央行注销支付牌照…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +0.91%（相对沪指 +1.56%），5日累计 +0.57%、20日 -0.58%；板块成交 359.7 亿（占两市 2.1%），上涨家数 92/109，实盘涨停 4 只；炸板 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
       "divergence_log": [
         {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 -0.58%，主力净流 -36.7 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +0.57%，主力净流 +8.8 亿"
+        },
+        {
           "date": "12-11",
-          "event": "午后随创业板深V小幅翻红，但未见大资金持续抢筹"
+          "event": "当日 +0.91%，涨股比 92/109，涨停 4 只，炸板 1 只，成交 359.7 亿"
         }
       ]
     },
     {
-      "code": "gold_commodities",
-      "name": "黄金与贵金属（避险资源）",
-      "daily_change": -3.06,
-      "turnover_bn": 61.3,
-      "turnover_share": 3.6,
-      "limit_up_count": 0,
-      "max_board_height": "无涨停",
-      "active_days": 2,
-      "divergence_recoveries": 0,
-      "anti_divergence_score": 5.1,
-      "capital_capacity_score": 10.5,
-      "echelon_rotation_score": 4.1,
-      "index_resonance_score": 4.3,
-      "logic_ceiling_score": 8.9,
-      "total_score": 32.9,
-      "verdict": "FAKE_MAINLINE",
-      "verdict_label": "伪主线 / 轮动支线",
-      "stage": "强分歧回调 · 观察承接",
+      "code": "pt02020007",
+      "name": "乳业（概念）",
+      "raw_name": "乳业",
+      "board_type": "概念",
+      "daily_change": 2.79,
+      "change_d5": 9.13,
+      "change_d20": 3.29,
+      "turnover_bn": 131.2,
+      "turnover_share": 0.77,
+      "zgb": "32/35",
+      "zljlr_yi": 4.83,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "天山生物 首板",
+      "anti_divergence_score": 17.9,
+      "capital_capacity_score": 21.5,
+      "echelon_rotation_score": 13.4,
+      "index_resonance_score": 12.0,
+      "logic_ceiling_score": 6.8,
+      "total_score": 71.6,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
       "leaders": {
         "core_dragon": {
-          "name": "无涨停龙头",
-          "code": "--",
-          "tag": "板块普跌无活口",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0
+          "name": "天山生物",
+          "code": "300313",
+          "price": 11.4,
+          "pct": 20.0,
+          "turnover_yi": 2.84,
+          "tag": "1连板 · 1天1板 · 首封10:08:21"
         },
         "catchup_dragon": {
-          "name": "无补涨",
+          "name": "暂无明确低位补涨",
           "code": "--",
-          "tag": "避险资源同步承压",
           "price": 0,
           "pct": 0,
-          "turnover_yi": 0
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
         },
         "zhongjun": {
-          "name": "紫金矿业",
-          "code": "601899",
-          "tag": "有色黄金核心权重中军",
-          "price": 0.0,
-          "pct": 0.0,
-          "turnover_yi": 0.0
+          "name": "乳业板块容量",
+          "code": "pt02020007",
+          "price": 0,
+          "pct": 2.79,
+          "turnover_yi": 131.2,
+          "tag": "板块成交131.2亿 · 5日主力+6.7亿"
         },
         "crossing_dragon": {
-          "name": "无穿越龙",
+          "name": "暂无反包穿越活口",
           "code": "--",
-          "tag": "受美联储鹰派利率压制",
           "price": 0,
           "pct": 0,
-          "turnover_yi": 0
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "美联储偏鹰利率信号推升美元，压制国际金价与A股贵金属板块。",
-      "verdict_reason": "既无抗分歧承接又无涨停梯队，资金净流出明显，属于典型的【伪主线 / 回避方向】。（今日动态监测：板块相对沪指超额 -2.41%，追踪龙头池涨停 0 只，核心成交 0.0 亿，关联 S/A 级新闻 2 条）",
-      "action_guide": "严禁逆势抄底接飞刀，等待1月美国非农及CPI明确利率拐点。",
-      "risk_warning": "美债收益率高位反复，短期波动率放大。",
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.79%（相对沪指 +3.44%），5日累计 +9.13%、20日 +3.29%；板块成交 131.2 亿（占两市 0.77%），上涨家数 32/35，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
       "divergence_log": [
         {
-          "date": "12-10",
-          "event": "美联储偏鹰信号发酵，外盘贵金属承压"
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +3.29%，主力净流 -7.0 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +9.13%，主力净流 +6.7 亿"
         },
         {
           "date": "12-11",
-          "event": "A股黄金ETF重挫3.06%，全天无有效反抽"
+          "event": "当日 +2.79%，涨股比 32/35，涨停 1 只，炸板 0 只，成交 131.2 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt02021419",
+      "name": "预制菜（概念）",
+      "raw_name": "预制菜",
+      "board_type": "概念",
+      "daily_change": 2.01,
+      "change_d5": 7.71,
+      "change_d20": -0.45,
+      "turnover_bn": 303.0,
+      "turnover_share": 1.77,
+      "zgb": "85/100",
+      "zljlr_yi": 5.94,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "好当家 22天11板",
+      "anti_divergence_score": 15.7,
+      "capital_capacity_score": 22.1,
+      "echelon_rotation_score": 16.0,
+      "index_resonance_score": 11.8,
+      "logic_ceiling_score": 5.9,
+      "total_score": 71.5,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "好当家",
+          "code": "600467",
+          "price": 3.82,
+          "pct": 10.09,
+          "turnover_yi": 15.47,
+          "tag": "1连板 · 22天11板 · 首封13:44:06"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "预制菜板块容量",
+          "code": "pt02021419",
+          "price": 0,
+          "pct": 2.01,
+          "turnover_yi": 303.0,
+          "tag": "板块成交303.0亿 · 5日主力-7.3亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.01%（相对沪指 +2.66%），5日累计 +7.71%、20日 -0.45%；板块成交 303.0 亿（占两市 1.77%），上涨家数 85/100，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 -0.45%，主力净流 -28.0 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +7.71%，主力净流 -7.3 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +2.01%，涨股比 85/100，涨停 1 只，炸板 0 只，成交 303.0 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt02GN2276",
+      "name": "微软合作伙伴（概念）",
+      "raw_name": "微软合作伙伴",
+      "board_type": "概念",
+      "daily_change": 2.58,
+      "change_d5": 9.45,
+      "change_d20": 14.08,
+      "turnover_bn": 61.6,
+      "turnover_share": 0.36,
+      "zgb": "4/6",
+      "zljlr_yi": 5.77,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "浙大网新 2天2板",
+      "anti_divergence_score": 21.6,
+      "capital_capacity_score": 18.0,
+      "echelon_rotation_score": 11.6,
+      "index_resonance_score": 10.3,
+      "logic_ceiling_score": 9.5,
+      "total_score": 71.0,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "震荡走强 · 换手上行",
+      "leaders": {
+        "core_dragon": {
+          "name": "浙大网新",
+          "code": "600797",
+          "price": 8.13,
+          "pct": 10.01,
+          "turnover_yi": 11.34,
+          "tag": "2连板 · 2天2板 · 首封09:49:13"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "微软合作伙伴板块容量",
+          "code": "pt02GN2276",
+          "price": 0,
+          "pct": 2.58,
+          "turnover_yi": 61.6,
+          "tag": "板块成交61.6亿 · 5日主力+11.7亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +2.58%（相对沪指 +3.23%），5日累计 +9.45%、20日 +14.08%；板块成交 61.6 亿（占两市 0.36%），上涨家数 4/6，实盘涨停 1 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +14.08%，主力净流 +9.1 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +9.45%，主力净流 +11.7 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +2.58%，涨股比 4/6，涨停 1 只，炸板 0 只，成交 61.6 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801093",
+      "name": "汽车零部件（行业）",
+      "raw_name": "汽车零部件",
+      "board_type": "行业",
+      "daily_change": 0.5,
+      "change_d5": 3.12,
+      "change_d20": -4.67,
+      "turnover_bn": 437.2,
+      "turnover_share": 2.56,
+      "zgb": "178/244",
+      "zljlr_yi": 6.65,
+      "limit_up_count": 2,
+      "broken_count": 2,
+      "limit_down_count": 0,
+      "max_board_height": "富奥股份 2天2板",
+      "anti_divergence_score": 11.4,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 16.0,
+      "index_resonance_score": 9.4,
+      "logic_ceiling_score": 7.5,
+      "total_score": 69.3,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "震荡走强 · 换手上行",
+      "leaders": {
+        "core_dragon": {
+          "name": "富奥股份",
+          "code": "000030",
+          "price": 4.08,
+          "pct": 9.97,
+          "turnover_yi": 1.82,
+          "tag": "2连板 · 2天2板 · 首封09:30:00"
+        },
+        "catchup_dragon": {
+          "name": "福达股份",
+          "code": "603166",
+          "price": 13.34,
+          "pct": 9.98,
+          "turnover_yi": 7.6,
+          "tag": "2连板 · 2天2板 · 首封13:35:17"
+        },
+        "zhongjun": {
+          "name": "汽车零部件板块容量",
+          "code": "pt01801093",
+          "price": 0,
+          "pct": 0.5,
+          "turnover_yi": 437.2,
+          "tag": "板块成交437.2亿 · 5日主力+19.4亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 3 条（如：原力灵机范浩强：2027年最缺的不是现金和出货量，是技术本身…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +0.50%（相对沪指 +1.15%），5日累计 +3.12%、20日 -4.67%；板块成交 437.2 亿（占两市 2.56%），上涨家数 178/244，实盘涨停 2 只；炸板 2 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 -4.67%，主力净流 -5.3 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +3.12%，主力净流 +19.4 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 +0.50%，涨股比 178/244，涨停 2 只，炸板 2 只，成交 437.2 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801103",
+      "name": "IT服务Ⅱ（行业）",
+      "raw_name": "IT服务Ⅱ",
+      "board_type": "行业",
+      "daily_change": -2.94,
+      "change_d5": -1.74,
+      "change_d20": 4.32,
+      "turnover_bn": 810.6,
+      "turnover_share": 4.74,
+      "zgb": "33/123",
+      "zljlr_yi": -32.79,
+      "limit_up_count": 3,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "浙大网新 2天2板",
+      "anti_divergence_score": 10.2,
+      "capital_capacity_score": 22.5,
+      "echelon_rotation_score": 14.8,
+      "index_resonance_score": 4.0,
+      "logic_ceiling_score": 12.6,
+      "total_score": 64.1,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线 / 分歧观察",
+      "stage": "大容量强分歧 · 观察次日反包",
+      "leaders": {
+        "core_dragon": {
+          "name": "浙大网新",
+          "code": "600797",
+          "price": 8.13,
+          "pct": 10.01,
+          "turnover_yi": 11.34,
+          "tag": "2连板 · 2天2板 · 首封09:49:13"
+        },
+        "catchup_dragon": {
+          "name": "信雅达",
+          "code": "600571",
+          "price": 11.94,
+          "pct": 10.05,
+          "turnover_yi": 4.26,
+          "tag": "1连板 · 1天1板 · 首封09:31:07"
+        },
+        "zhongjun": {
+          "name": "IT服务Ⅱ板块容量",
+          "code": "pt01801103",
+          "price": 0,
+          "pct": -2.94,
+          "turnover_yi": 810.6,
+          "tag": "板块成交810.6亿 · 5日主力-86.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 17 条（如：OpenAI unveils GPT-6.3 Astra as it seeks to …）",
+      "verdict_reason": "自动量化判定：当日涨幅 -2.94%（相对沪指 -2.29%），5日累计 -1.74%、20日 +4.32%；板块成交 810.6 亿（占两市 4.74%），上涨家数 33/123，实盘涨停 3 只。",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +4.32%，主力净流 -84.1 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 -1.74%，主力净流 -86.6 亿"
+        },
+        {
+          "date": "12-11",
+          "event": "当日 -2.94%，涨股比 33/123，涨停 3 只，炸板 0 只，成交 810.6 亿"
         }
       ]
     }
   ],
   "dragon_stocks": [
     {
-      "symbol": "sz000721",
       "code": "000721",
       "name": "西安饮食",
       "role": "core_dragon",
       "role_label": "主线核心龙头",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "8天6板 · 一字加速",
-      "logic": "大消费绝对高度标杆与全市场最高情绪锚，连续抗住早盘指数下杀并一字封死。",
-      "strategy": "作为大消费情绪风向标观察；一字加速阶段不盲目顶板，盯紧首次爆量分歧换手承接或用来指导板块内补涨。",
-      "risk": "高标加速后一旦放量断板容易引发大消费后排剧烈分歧。",
+      "sector_name": "酒店餐饮",
+      "board_tag": "5连板 · 8天6板",
       "price": 9.14,
       "pct": 9.99,
-      "turnover_yi": 1.37
+      "turnover_yi": 1.37,
+      "fund_yi": 3.72,
+      "ltsz_yi": 46.8,
+      "hs": 2.9,
+      "fbt": "09:25:00",
+      "lbc": 5,
+      "days_ct": "8天6板",
+      "logic": "全市场最高身位总龙头（5连板 / 8天6板），所属【酒店餐饮】，首封 09:25:00，收盘封单 3.72 亿，换手率 2.9%。",
+      "strategy": "作为当日全市场与主线情绪总开关；一字缩量阶段不盲顶，重点观察首次爆量分歧换手承接，或作为锚定信号指导低位补涨。",
+      "risk": "高位连板获利盘丰厚且临近异动监管区间，若次日放量滞涨断板易引发板块分歧。"
     },
     {
-      "symbol": "sz002017",
       "code": "002017",
       "name": "东信和平",
       "role": "core_dragon",
       "role_label": "主线核心龙头",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与量子科技",
-      "board_tag": "7天4板 · 3连板",
-      "logic": "科技芯片普跌背景下逆势晋级 3 连板的量子科技+算力安全领涨核心，与长虹美菱形成双核带动。",
-      "strategy": "科技线情绪修复风向标；若次日维持高换手强承接，将带动算力与量子细分回流。",
-      "risk": "若科创50继续弱势下探，谨防高位科技活口补跌。",
+      "sector_name": "通信设备",
+      "board_tag": "3连板 · 7天4板",
       "price": 17.38,
       "pct": 10.0,
-      "turnover_yi": 13.39
+      "turnover_yi": 13.39,
+      "fund_yi": 1.58,
+      "ltsz_yi": 100.8,
+      "hs": 13.5,
+      "fbt": "09:40:51",
+      "lbc": 3,
+      "days_ct": "7天4板",
+      "logic": "全市场前排核心高标（3连板 / 7天4板），所属【通信设备】，首封 09:40:51，收盘封单 1.58 亿，换手率 13.5%。",
+      "strategy": "充分换手走出的前排高标，次日盯紧集合竞价承接与弱转强确认，严守跌破关键均线止损纪律。",
+      "risk": "高位连板获利盘丰厚且临近异动监管区间，若次日放量滞涨断板易引发板块分歧。"
     },
     {
-      "symbol": "sz000521",
-      "code": "000521",
-      "name": "长虹美菱",
-      "role": "crossing_dragon",
-      "role_label": "穿越龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费 / 量子科技",
-      "board_tag": "6天5板 · 反包涨停",
-      "logic": "兼具“家电消费+量子科技”双主线基因，在老周期高位股退潮日反包涨停，完美穿越科技分歧与消费主升双周期。",
-      "strategy": "典型跨周期穿越龙，适合在盘中强分歧回踩均线时观察承接，博弈换手晋级或二波趋势。",
-      "risk": "6天5板已积累较多获利盘，切忌次日无量大幅高开接力。",
-      "price": 7.0,
-      "pct": 10.06,
-      "turnover_yi": 17.58
+      "code": "000888",
+      "name": "峨眉山Ａ",
+      "role": "core_dragon",
+      "role_label": "主线核心龙头",
+      "sector_name": "旅游及景",
+      "board_tag": "3连板 · 首封09:25:00",
+      "price": 14.42,
+      "pct": 9.99,
+      "turnover_yi": 2.53,
+      "fund_yi": 2.26,
+      "ltsz_yi": 76.0,
+      "hs": 3.3,
+      "fbt": "09:25:00",
+      "lbc": 3,
+      "days_ct": "3天3板",
+      "logic": "全市场前排核心高标（3连板 / 3天3板），所属【旅游及景】，首封 09:25:00，收盘封单 2.26 亿，换手率 3.3%。",
+      "strategy": "作为当日全市场与主线情绪总开关；一字缩量阶段不盲顶，重点观察首次爆量分歧换手承接，或作为锚定信号指导低位补涨。",
+      "risk": "高位连板获利盘丰厚且临近异动监管区间，若次日放量滞涨断板易引发板块分歧。"
     },
     {
-      "symbol": "sh600467",
+      "code": "603370",
+      "name": "华新精科",
+      "role": "core_dragon",
+      "role_label": "主线核心龙头",
+      "sector_name": "电机Ⅱ",
+      "board_tag": "3连板 · 首封09:30:03",
+      "price": 30.23,
+      "pct": 10.01,
+      "turnover_yi": 3.19,
+      "fund_yi": 0.61,
+      "ltsz_yi": 25.5,
+      "hs": 12.5,
+      "fbt": "09:30:03",
+      "lbc": 3,
+      "days_ct": "3天3板",
+      "logic": "全市场前排核心高标（3连板 / 3天3板），所属【电机Ⅱ】，首封 09:30:03，收盘封单 0.61 亿，换手率 12.5%。",
+      "strategy": "充分换手走出的前排高标，次日盯紧集合竞价承接与弱转强确认，严守跌破关键均线止损纪律。",
+      "risk": "高位连板获利盘丰厚且临近异动监管区间，若次日放量滞涨断板易引发板块分歧。"
+    },
+    {
       "code": "600467",
       "name": "好当家",
       "role": "crossing_dragon",
       "role_label": "穿越龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "4天3板 · 跨月穿越",
-      "logic": "从11月底水产人气周期（11天7板）回调充分换手后，在12月大消费主线再度走出4天3板，成交15亿+具备大资金容纳度。",
-      "strategy": "老周期人气辨识度极高，属于“分歧转一致”的经典穿越品种；观察放量换手后的承接力度。",
-      "risk": "同属前期水产线的东方海洋已出现跳水跌停，需警惕板块内高切低联动风险。",
+      "sector_name": "渔业",
+      "board_tag": "1连板 · 22天11板",
       "price": 3.82,
       "pct": 10.09,
-      "turnover_yi": 15.47
+      "turnover_yi": 15.47,
+      "fund_yi": 0.51,
+      "ltsz_yi": 55.8,
+      "hs": 28.9,
+      "fbt": "13:44:06",
+      "lbc": 1,
+      "days_ct": "22天11板",
+      "logic": "实盘自动识别跨日反包穿越龙：22天内斩获 11 个涨停（经历分歧断板不死、今日再度涨停反包），所属【渔业】，成交 15.47 亿、封单 0.51 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
     },
     {
-      "symbol": "sz002642",
-      "code": "002642",
-      "name": "荣联科技",
+      "code": "000521",
+      "name": "长虹美菱",
       "role": "crossing_dragon",
       "role_label": "穿越龙",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与国产芯片",
-      "board_tag": "前期10天7板 · 逆势翻红",
-      "logic": "上轮算力周期高标，在捷荣技术跌停、华胜天成大跌9%的退潮日里依然逆势收红+1.5%且维持45亿成交，展现强筹码韧性。",
-      "strategy": "作为算力老周期修复活口观察，只有当科技主线整体放量回流时才具备二波反抽价值。",
-      "risk": "处于前期筹码密集区，若科技板块继续缩量调整则易随大势回落。",
-      "price": 14.22,
-      "pct": 1.5,
-      "turnover_yi": 45.11
+      "sector_name": "白色家电",
+      "board_tag": "1连板 · 6天5板",
+      "price": 7.0,
+      "pct": 10.06,
+      "turnover_yi": 17.58,
+      "fund_yi": 1.16,
+      "ltsz_yi": 61.3,
+      "hs": 30.1,
+      "fbt": "13:20:42",
+      "lbc": 1,
+      "days_ct": "6天5板",
+      "logic": "实盘自动识别跨日反包穿越龙：6天内斩获 5 个涨停（经历分歧断板不死、今日再度涨停反包），所属【白色家电】，成交 17.58 亿、封单 1.16 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
     },
     {
-      "symbol": "sz000888",
-      "code": "000888",
-      "name": "峨眉山A",
-      "role": "catchup_dragon",
-      "role_label": "补涨龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "3连板 · 旅游补涨龙",
-      "logic": "在西安饮食一字买不到之后，资金围绕元旦春节冰雪文旅逻辑打造的最强3连板身位补涨龙。",
-      "strategy": "紧跟西安饮食情绪锚；若西安饮食继续强势，峨眉山A具备低位换手接力空间，优先分歧换手买点。",
-      "risk": "3进4为连板分水岭，若前排总龙头炸板则中位补涨最先承压。",
-      "price": 14.42,
+      "code": "000525",
+      "name": "红太阳",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_name": "农化制品",
+      "board_tag": "1连板 · 9天5板",
+      "price": 6.15,
+      "pct": 10.02,
+      "turnover_yi": 13.43,
+      "fund_yi": 0.52,
+      "ltsz_yi": 68.4,
+      "hs": 20.3,
+      "fbt": "09:47:03",
+      "lbc": 1,
+      "days_ct": "9天5板",
+      "logic": "实盘自动识别跨日反包穿越龙：9天内斩获 5 个涨停（经历分歧断板不死、今日再度涨停反包），所属【农化制品】，成交 13.43 亿、封单 0.52 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
+    },
+    {
+      "code": "603112",
+      "name": "华翔股份",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_name": "家电零部",
+      "board_tag": "1连板 · 5天3板",
+      "price": 21.79,
       "pct": 9.99,
-      "turnover_yi": 2.53
+      "turnover_yi": 8.86,
+      "fund_yi": 0.91,
+      "ltsz_yi": 116.5,
+      "hs": 7.9,
+      "fbt": "11:14:23",
+      "lbc": 1,
+      "days_ct": "5天3板",
+      "logic": "实盘自动识别跨日反包穿越龙：5天内斩获 3 个涨停（经历分歧断板不死、今日再度涨停反包），所属【家电零部】，成交 8.86 亿、封单 0.91 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
     },
     {
-      "symbol": "sh605179",
+      "code": "002696",
+      "name": "百洋股份",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_name": "饲料",
+      "board_tag": "2连板 · 4天3板",
+      "price": 7.77,
+      "pct": 10.06,
+      "turnover_yi": 4.1,
+      "fund_yi": 0.92,
+      "ltsz_yi": 26.0,
+      "hs": 16.1,
+      "fbt": "09:45:15",
+      "lbc": 2,
+      "days_ct": "4天3板",
+      "logic": "实盘自动识别跨日反包穿越龙：4天内斩获 3 个涨停（经历分歧断板不死、今日再度涨停反包），所属【饲料】，成交 4.1 亿、封单 0.92 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
+    },
+    {
       "code": "605179",
       "name": "一鸣食品",
-      "role": "catchup_dragon",
-      "role_label": "补涨龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "4天3板 · 食品乳业补涨",
-      "logic": "乳业+新零售细分人气补涨龙，承接大消费内部由餐饮向食品零售扩散的高低切资金。",
-      "strategy": "盯紧早盘竞价强度与同身位（南宁百货、百洋股份）PK结果，去弱留强。",
-      "risk": "同身位4天3板标的偏多，容易出现淘汰赛分化。",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_name": "饮料乳品",
+      "board_tag": "2连板 · 4天3板",
       "price": 23.71,
       "pct": 10.02,
-      "turnover_yi": 4.04
+      "turnover_yi": 4.04,
+      "fund_yi": 0.58,
+      "ltsz_yi": 95.1,
+      "hs": 4.3,
+      "fbt": "09:31:30",
+      "lbc": 2,
+      "days_ct": "4天3板",
+      "logic": "实盘自动识别跨日反包穿越龙：4天内斩获 3 个涨停（经历分歧断板不死、今日再度涨停反包），所属【饮料乳品】，成交 4.04 亿、封单 0.58 亿，具备老周期资金记忆与筹码韧性。",
+      "strategy": "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。",
+      "risk": "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
     },
     {
-      "symbol": "sh600712",
-      "code": "600712",
-      "name": "南宁百货",
+      "code": "000030",
+      "name": "富奥股份",
       "role": "catchup_dragon",
       "role_label": "补涨龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "4天3板 · 商超百货补涨",
-      "logic": "低价商超百货辨识度老面孔，叠加扩内需零售催化走出4天3板，筹码结构轻盈。",
-      "strategy": "低价+零售情绪补涨定位，只做弱转强确认，不追盘中无承接脉冲。",
-      "risk": "纯情绪补涨属性偏重，一旦零售分支退潮回撤速度快。",
-      "price": 5.12,
-      "pct": 10.11,
-      "turnover_yi": 3.54
+      "sector_name": "汽车零部",
+      "board_tag": "2连板 · 首封09:30:00",
+      "price": 4.08,
+      "pct": 9.97,
+      "turnover_yi": 1.82,
+      "fund_yi": 3.01,
+      "ltsz_yi": 68.2,
+      "hs": 2.7,
+      "fbt": "09:30:00",
+      "lbc": 2,
+      "days_ct": "2天2板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【汽车零部】，首封 09:30:00、封单 3.01 亿、成交 1.82 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
     },
     {
-      "symbol": "sz000978",
       "code": "000978",
       "name": "桂林旅游",
       "role": "catchup_dragon",
       "role_label": "补涨龙",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "2连板 · 低位文旅接力",
-      "logic": "旅游细分低位2连板补涨，成交近10亿换手充分，承接峨眉山A身位下方的低吸与接力资金。",
-      "strategy": "低位身位优势明显，适合板块分歧日观察能否逆势弱转强晋级3板。",
-      "risk": "属于后排梯队，需前排旅游龙头继续打开空间。",
+      "sector_name": "旅游及景",
+      "board_tag": "2连板 · 首封09:30:12",
       "price": 7.47,
       "pct": 10.01,
-      "turnover_yi": 9.46
+      "turnover_yi": 9.46,
+      "fund_yi": 0.21,
+      "ltsz_yi": 35.0,
+      "hs": 27.5,
+      "fbt": "09:30:12",
+      "lbc": 2,
+      "days_ct": "2天2板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【旅游及景】，首封 09:30:12、封单 0.21 亿、成交 9.46 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
     },
     {
-      "symbol": "sh600658",
-      "code": "600658",
-      "name": "电子城",
+      "code": "000530",
+      "name": "冰山冷热",
       "role": "catchup_dragon",
       "role_label": "补涨龙",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与量子科技",
-      "board_tag": "2连板 · 量子科技低位补涨",
-      "logic": "低价+量子科技/算力园区低位2连板补涨，在东信和平与长虹美菱打出高度后承担低位补涨角色。",
-      "strategy": "观察是否与东信和平形成梯队联动，仅限轻仓试错。",
-      "risk": "若量子科技分支一日游熄火，低位2板次日易无溢价。",
-      "price": 4.0,
-      "pct": 9.89,
-      "turnover_yi": 3.02
+      "sector_name": "通用设备",
+      "board_tag": "2连板 · 首封09:37:57",
+      "price": 12.89,
+      "pct": 9.98,
+      "turnover_yi": 13.82,
+      "fund_yi": 2.11,
+      "ltsz_yi": 77.4,
+      "hs": 18.1,
+      "fbt": "09:37:57",
+      "lbc": 2,
+      "days_ct": "2天2板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【通用设备】，首封 09:37:57、封单 2.11 亿、成交 13.82 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
     },
     {
-      "symbol": "sz002268",
-      "code": "002268",
-      "name": "电科网安",
+      "code": "000812",
+      "name": "陕西金叶",
       "role": "catchup_dragon",
       "role_label": "补涨龙",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与量子科技",
-      "board_tag": "放量趋势新高 · 31亿成交",
-      "logic": "央企网安+量子密码趋势补涨标的，在科创大跌日放量逆势走强并创阶段新高。",
-      "strategy": "偏趋势容量型补涨，适合沿5日线分歧低吸而非追高打板。",
-      "risk": "上方存在历史套牢区，量能萎缩时易回踩均线。",
-      "price": 24.58,
-      "pct": 5.04,
-      "turnover_yi": 31.88
+      "sector_name": "包装印刷",
+      "board_tag": "2连板 · 首封09:47:21",
+      "price": 4.07,
+      "pct": 10.0,
+      "turnover_yi": 4.0,
+      "fund_yi": 0.85,
+      "ltsz_yi": 30.8,
+      "hs": 13.3,
+      "fbt": "09:47:21",
+      "lbc": 2,
+      "days_ct": "2天2板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【包装印刷】，首封 09:47:21、封单 0.85 亿、成交 4.0 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
     },
     {
-      "symbol": "sh600519",
-      "code": "600519",
-      "name": "贵州茅台",
+      "code": "600797",
+      "name": "浙大网新",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_name": "IT服务Ⅱ",
+      "board_tag": "2连板 · 首封09:49:13",
+      "price": 8.13,
+      "pct": 10.01,
+      "turnover_yi": 11.34,
+      "fund_yi": 1.46,
+      "ltsz_yi": 83.5,
+      "hs": 14.2,
+      "fbt": "09:49:13",
+      "lbc": 2,
+      "days_ct": "2天2板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【IT服务Ⅱ】，首封 09:49:13、封单 1.46 亿、成交 11.34 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
+    },
+    {
+      "code": "600712",
+      "name": "南宁百货",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_name": "一般零售",
+      "board_tag": "2连板 · 4天3板",
+      "price": 5.12,
+      "pct": 10.11,
+      "turnover_yi": 3.54,
+      "fund_yi": 0.69,
+      "ltsz_yi": 27.6,
+      "hs": 13.3,
+      "fbt": "10:36:53",
+      "lbc": 2,
+      "days_ct": "4天3板",
+      "logic": "低位身位补涨先锋（2连板，低于总龙头身位），所属【一般零售】，首封 10:36:53、封单 0.69 亿、成交 3.54 亿，承接高位龙头买不到时的高低切资金。",
+      "strategy": "只在总龙头继续强势期间做同身位 PK 最强的一只，快进快出不格局；总龙头一旦走弱需优先兑现。",
+      "risk": "中低位同身位淘汰赛残酷，一旦总龙头断板，补涨股容错率低于总龙头。"
+    },
+    {
+      "code": "688169",
+      "name": "石头科技",
       "role": "zhongjun",
       "role_label": "容量中军",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "创半年新高 · 76亿成交",
-      "logic": "大消费核心定海神针与机构锚，午后放量拉升触及半年新高，确立了大消费不是小票自娱自乐而是机构+游资共振真主线。",
-      "strategy": "作为大消费主线健康度晴雨表（中军不倒、主线不灭）；大资金可做趋势回踩配置。",
-      "risk": "权重体量大，短线爆发力不如小票龙头，重在稳健趋势。",
-      "price": 1542.0,
-      "pct": 1.08,
-      "turnover_yi": 76.31
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+15.0%",
+      "price": 171.2,
+      "pct": 4.72,
+      "turnover_yi": 33.09,
+      "fund_yi": 0.0,
+      "ltsz_yi": 444.4,
+      "hs": 7.56,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日+32.5%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 33.09 亿、流通市值 444.4 亿，当日 +4.72%、5日 +15.01%、20日 +32.53%，主力净流 -9.00 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
     },
     {
-      "symbol": "sh600693",
-      "code": "600693",
-      "name": "东百集团",
+      "code": "688729",
+      "name": "屹唐股份",
       "role": "zhongjun",
       "role_label": "容量中军",
-      "sector_code": "consumption",
-      "sector_name": "大消费",
-      "board_tag": "放量趋势大涨 · 11.8亿",
-      "logic": "百货零售活跃容量标的，与永辉超市共同承载游资大资金在零售分支的趋势博弈。",
-      "strategy": "适合大消费盘中分歧时做趋势低吸，流动性优于一字小盘连板。",
-      "risk": "盘中脉冲波动较大，严禁拉高追涨。",
-      "price": 8.89,
-      "pct": 6.21,
-      "turnover_yi": 11.84
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+18.7%",
+      "price": 28.84,
+      "pct": 1.94,
+      "turnover_yi": 65.34,
+      "fund_yi": 0.0,
+      "ltsz_yi": 504.2,
+      "hs": 13.07,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日+26.7%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 65.34 亿、流通市值 504.2 亿，当日 +1.94%、5日 +18.68%、20日 +26.66%，主力净流 +20.10 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
     },
     {
-      "symbol": "sz300308",
+      "code": "002242",
+      "name": "九阳股份",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+5.8%",
+      "price": 37.67,
+      "pct": 6.71,
+      "turnover_yi": 37.11,
+      "fund_yi": 0.0,
+      "ltsz_yi": 287.0,
+      "hs": 13.24,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日+40.8%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 37.11 亿、流通市值 287.0 亿，当日 +6.71%、5日 +5.81%、20日 +40.82%，主力净流 -2.99 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
+    },
+    {
+      "code": "688795",
+      "name": "摩尔线程-U",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+27.0%",
+      "price": 346.1,
+      "pct": 1.12,
+      "turnover_yi": 58.17,
+      "fund_yi": 0.0,
+      "ltsz_yi": 837.2,
+      "hs": 7.05,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日-7.0%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 58.17 亿、流通市值 837.2 亿，当日 +1.12%、5日 +26.98%、20日 -6.96%，主力净流 +5.83 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
+    },
+    {
+      "code": "300750",
+      "name": "宁德时代",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+0.6%",
+      "price": 206.34,
+      "pct": 2.09,
+      "turnover_yi": 112.33,
+      "fund_yi": 0.0,
+      "ltsz_yi": 8791.4,
+      "hs": 1.29,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日-13.2%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 112.33 亿、流通市值 8791.4 亿，当日 +2.09%、5日 +0.64%、20日 -13.19%，主力净流 +8.39 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
+    },
+    {
       "code": "300308",
       "name": "中际旭创",
       "role": "zhongjun",
       "role_label": "容量中军",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与国产芯片",
-      "board_tag": "两市成交第一 · 197.9亿",
-      "logic": "AI算力硬件总中军，在科创50跌2.82%的强分歧日逆势收红+0.77%，单日成交逼近200亿，大机构承接极强。",
-      "strategy": "科技主线能否修复的核心锚；若中际旭创放量站稳均线，将直接带动CPO与AI硬件回流。",
-      "risk": "受海外纳指及英伟达产业链情绪传导明显，需紧盯外盘动态。",
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日-5.3%",
       "price": 416.75,
       "pct": 0.77,
-      "turnover_yi": 197.9
+      "turnover_yi": 197.9,
+      "fund_yi": 0.0,
+      "ltsz_yi": 4602.1,
+      "hs": 4.44,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日-10.6%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 197.9 亿、流通市值 4602.1 亿，当日 +0.77%、5日 -5.28%、20日 -10.61%，主力净流 +11.35 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
     },
     {
-      "symbol": "sz300502",
-      "code": "300502",
-      "name": "新易盛",
+      "code": "300666",
+      "name": "江丰电子",
       "role": "zhongjun",
       "role_label": "容量中军",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与国产芯片",
-      "board_tag": "光模块双雄 · 159.6亿",
-      "logic": "与中际旭创并列的两市百亿成交光模块中军，弹性高于中际，是机构与量化主战场。",
-      "strategy": "科技分歧缩量回踩支撑位时观察承接，与中际旭创共振走强时赔率最佳。",
-      "risk": "日内振幅大，追高易吃日内大面。",
-      "price": 180.0,
-      "pct": -1.92,
-      "turnover_yi": 159.58
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+7.0%",
+      "price": 243.0,
+      "pct": 2.66,
+      "turnover_yi": 41.04,
+      "fund_yi": 0.0,
+      "ltsz_yi": 538.1,
+      "hs": 7.79,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日+16.2%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 41.04 亿、流通市值 538.1 亿，当日 +2.66%、5日 +7.05%、20日 +16.25%，主力净流 +1.63 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
     },
     {
-      "symbol": "sh688256",
-      "code": "688256",
-      "name": "寒武纪",
+      "code": "688072",
+      "name": "拓荆科技",
       "role": "zhongjun",
       "role_label": "容量中军",
-      "sector_code": "ai_compute_chip",
-      "sector_name": "AI算力与国产芯片",
-      "board_tag": "国产芯片锚 · 108.1亿",
-      "logic": "国产AI算力芯片标志性百亿容量中军，直接代表科创50与自主可控方向的大资金态度。",
-      "strategy": "观察能否在千元关口上方缩量企稳并带领国产半导体完成强分歧反包。",
-      "risk": "高估值科创权重，对美债利率与市场风险偏好高度敏感。",
-      "price": 1001.55,
-      "pct": -1.75,
-      "turnover_yi": 108.08
-    },
-    {
-      "symbol": "sh600900",
-      "code": "600900",
-      "name": "长江电力",
-      "role": "zhongjun",
-      "role_label": "容量中军",
-      "sector_code": "high_dividend",
-      "sector_name": "高股息与银行红利",
-      "board_tag": "逆势走强 · 47.7亿",
-      "logic": "红利资产压舱石，大盘震荡日逆势涨超1%，体现年末险资与长线资金的稳健防御配置。",
-      "strategy": "适合作为防守底仓平滑回撤，不作短线高频博弈。",
-      "risk": "题材行情全面主升时容易横盘或被抽血。",
-      "price": 30.64,
-      "pct": 1.12,
-      "turnover_yi": 47.71
-    },
-    {
-      "symbol": "sh601398",
-      "code": "601398",
-      "name": "工商银行",
-      "role": "zhongjun",
-      "role_label": "容量中军",
-      "sector_code": "high_dividend",
-      "sector_name": "高股息与银行红利",
-      "board_tag": "中期分红锚 · 33.9亿",
-      "logic": "国有大行中期分红兑付标杆，与建设银行共同发挥指数稳定器作用。",
-      "strategy": "指数护盘风向标，适合低波配置而非短线打板。",
-      "risk": "短线弹性有限。",
-      "price": 8.93,
-      "pct": 0.11,
-      "turnover_yi": 33.93
-    },
-    {
-      "symbol": "sh600276",
-      "code": "600276",
-      "name": "恒瑞医药",
-      "role": "zhongjun",
-      "role_label": "容量中军",
-      "sector_code": "biopharma",
-      "sector_name": "医药与创新药",
-      "board_tag": "创新药中军 · 16.6亿",
-      "logic": "A股创新药出海与研发龙头中军，用于检验港股生物药暴涨能否向A股大资金传导。",
-      "strategy": "观察成交额能否放大至30亿以上确认资金回流医药。",
-      "risk": "板块整体量能尚弱，谨防一日游防御轮动。",
-      "price": 48.65,
-      "pct": -0.27,
-      "turnover_yi": 16.63
-    },
-    {
-      "symbol": "sz002594",
-      "code": "002594",
-      "name": "比亚迪",
-      "role": "zhongjun",
-      "role_label": "容量中军",
-      "sector_code": "auto_robotics",
-      "sector_name": "智能汽车与人形机器人",
-      "board_tag": "智驾汽车中军 · 24.2亿",
-      "logic": "整车与智驾产业链定盘星，对应港股汽车走强与1月CES智驾催化。",
-      "strategy": "当前板块属轮动支线，宜等待CES前潜伏窗口而非追高。",
-      "risk": "板块缺少持续连板高度配合。",
-      "price": 73.36,
-      "pct": 0.92,
-      "turnover_yi": 24.21
+      "sector_name": "全A成交前60核心",
+      "board_tag": "逆势领涨中军 · 5日+11.9%",
+      "price": 657.0,
+      "pct": 0.29,
+      "turnover_yi": 57.51,
+      "fund_yi": 0.0,
+      "ltsz_yi": 1867.1,
+      "hs": 3.14,
+      "fbt": "--",
+      "lbc": 0,
+      "days_ct": "20日+33.1%",
+      "logic": "全A成交额榜前60自动筛选大容量中军：单日成交 57.51 亿、流通市值 1867.1 亿，当日 +0.29%、5日 +11.93%、20日 +33.13%，主力净流 -1.64 亿。",
+      "strategy": "大资金主战场，流动性充足且容错高于小票连板；适合沿5日/10日均线分歧低吸趋势持有。",
+      "risk": "权重体量大、短线连板爆发力不如小盘龙头；若大盘持续缩量需防趋势破位。"
     }
   ],
+  "market_boards": {
+    "industry_top": [
+      {
+        "code": "pt01801113",
+        "name": "小家电",
+        "board_type": "行业",
+        "zdf": 4.87,
+        "zdf_d5": 11.65,
+        "zdf_d20": 22.14,
+        "turnover_yi": 109.9,
+        "ltsz_yi": 2460.4,
+        "hsl": 3.67,
+        "zljlr_yi": -9.24,
+        "zljlr_d5_yi": -14.58,
+        "zljlr_d20_yi": -45.16,
+        "zgb": "20/20",
+        "up_ratio": 1.0,
+        "stock_count": 20,
+        "leader_name": "欧圣电气",
+        "leader_code": "301187",
+        "leader_pct": 11.86,
+        "leader_price": 16.79
+      },
+      {
+        "code": "pt01801114",
+        "name": "厨卫电器",
+        "board_type": "行业",
+        "zdf": 4.69,
+        "zdf_d5": 5.83,
+        "zdf_d20": -9.89,
+        "turnover_yi": 15.5,
+        "ltsz_yi": 430.6,
+        "hsl": 3.44,
+        "zljlr_yi": 0.26,
+        "zljlr_d5_yi": -2.57,
+        "zljlr_d20_yi": -4.58,
+        "zgb": "9/9",
+        "up_ratio": 1.0,
+        "stock_count": 9,
+        "leader_name": "老板电器",
+        "leader_code": "002508",
+        "leader_pct": 7.6,
+        "leader_price": 16.14
+      },
+      {
+        "code": "pt01801015",
+        "name": "渔业",
+        "board_type": "行业",
+        "zdf": 3.87,
+        "zdf_d5": 7.64,
+        "zdf_d20": 14.42,
+        "turnover_yi": 27.9,
+        "ltsz_yi": 196.2,
+        "hsl": 15.87,
+        "zljlr_yi": 1.64,
+        "zljlr_d5_yi": 4.56,
+        "zljlr_d20_yi": 4.32,
+        "zgb": "5/6",
+        "up_ratio": 0.833,
+        "stock_count": 6,
+        "leader_name": "好当家",
+        "leader_code": "600467",
+        "leader_pct": 10.09,
+        "leader_price": 3.82
+      },
+      {
+        "code": "pt01801993",
+        "name": "旅游及景区",
+        "board_type": "行业",
+        "zdf": 2.98,
+        "zdf_d5": 16.5,
+        "zdf_d20": 6.09,
+        "turnover_yi": 83.9,
+        "ltsz_yi": 1113.0,
+        "hsl": 7.2,
+        "zljlr_yi": -1.35,
+        "zljlr_d5_yi": 6.6,
+        "zljlr_d20_yi": -1.53,
+        "zgb": "22/25",
+        "up_ratio": 0.88,
+        "stock_count": 25,
+        "leader_name": "曲江文旅",
+        "leader_code": "600706",
+        "leader_pct": 10.04,
+        "leader_price": 7.56
+      },
+      {
+        "code": "pt01801991",
+        "name": "航空机场",
+        "board_type": "行业",
+        "zdf": 2.27,
+        "zdf_d5": 5.02,
+        "zdf_d20": 1.66,
+        "turnover_yi": 44.7,
+        "ltsz_yi": 4409.8,
+        "hsl": 0.89,
+        "zljlr_yi": 3.44,
+        "zljlr_d5_yi": 3.76,
+        "zljlr_d20_yi": 3.17,
+        "zgb": "11/12",
+        "up_ratio": 0.917,
+        "stock_count": 12,
+        "leader_name": "吉祥航空",
+        "leader_code": "603885",
+        "leader_pct": 4.58,
+        "leader_price": 10.73
+      },
+      {
+        "code": "pt01801219",
+        "name": "酒店餐饮",
+        "board_type": "行业",
+        "zdf": 2.27,
+        "zdf_d5": 15.93,
+        "zdf_d20": 14.57,
+        "turnover_yi": 22.4,
+        "ltsz_yi": 597.0,
+        "hsl": 4.49,
+        "zljlr_yi": 1.0,
+        "zljlr_d5_yi": 4.21,
+        "zljlr_d20_yi": 5.12,
+        "zgb": "8/9",
+        "up_ratio": 0.889,
+        "stock_count": 9,
+        "leader_name": "西安饮食",
+        "leader_code": "000721",
+        "leader_pct": 9.99,
+        "leader_price": 9.14
+      },
+      {
+        "code": "pt01801881",
+        "name": "摩托车及其他",
+        "board_type": "行业",
+        "zdf": 2.13,
+        "zdf_d5": 4.41,
+        "zdf_d20": -1.01,
+        "turnover_yi": 26.4,
+        "ltsz_yi": 1685.2,
+        "hsl": 1.16,
+        "zljlr_yi": -0.07,
+        "zljlr_d5_yi": -1.86,
+        "zljlr_d20_yi": -6.79,
+        "zgb": "14/16",
+        "up_ratio": 0.875,
+        "stock_count": 16,
+        "leader_name": "ST中路",
+        "leader_code": "600818",
+        "leader_pct": 10.06,
+        "leader_price": 6.89
+      },
+      {
+        "code": "pt01801766",
+        "name": "影视院线",
+        "board_type": "行业",
+        "zdf": 1.97,
+        "zdf_d5": 2.66,
+        "zdf_d20": -16.24,
+        "turnover_yi": 74.7,
+        "ltsz_yi": 1799.7,
+        "hsl": 4.19,
+        "zljlr_yi": 2.69,
+        "zljlr_d5_yi": 1.29,
+        "zljlr_d20_yi": -27.42,
+        "zgb": "17/19",
+        "up_ratio": 0.895,
+        "stock_count": 19,
+        "leader_name": "横店影视",
+        "leader_code": "603103",
+        "leader_pct": 10.02,
+        "leader_price": 18.55
+      },
+      {
+        "code": "pt01801203",
+        "name": "一般零售",
+        "board_type": "行业",
+        "zdf": 1.89,
+        "zdf_d5": 5.82,
+        "zdf_d20": -0.92,
+        "turnover_yi": 159.6,
+        "ltsz_yi": 4245.9,
+        "hsl": 3.56,
+        "zljlr_yi": 5.28,
+        "zljlr_d5_yi": 6.99,
+        "zljlr_d20_yi": -3.11,
+        "zgb": "51/60",
+        "up_ratio": 0.85,
+        "stock_count": 60,
+        "leader_name": "南宁百货",
+        "leader_code": "600712",
+        "leader_pct": 10.11,
+        "leader_price": 5.12
+      },
+      {
+        "code": "pt01801145",
+        "name": "文娱用品",
+        "board_type": "行业",
+        "zdf": 1.75,
+        "zdf_d5": 5.31,
+        "zdf_d20": 0.34,
+        "turnover_yi": 21.1,
+        "ltsz_yi": 797.0,
+        "hsl": 2.49,
+        "zljlr_yi": 0.24,
+        "zljlr_d5_yi": -0.1,
+        "zljlr_d20_yi": 3.25,
+        "zgb": "17/20",
+        "up_ratio": 0.85,
+        "stock_count": 20,
+        "leader_name": "康力源",
+        "leader_code": "301287",
+        "leader_pct": 20.01,
+        "leader_price": 44.15
+      },
+      {
+        "code": "pt01801128",
+        "name": "休闲食品",
+        "board_type": "行业",
+        "zdf": 1.75,
+        "zdf_d5": 9.0,
+        "zdf_d20": 5.24,
+        "turnover_yi": 44.1,
+        "ltsz_yi": 1085.7,
+        "hsl": 4.53,
+        "zljlr_yi": 0.77,
+        "zljlr_d5_yi": -0.24,
+        "zljlr_d20_yi": -3.63,
+        "zgb": "17/22",
+        "up_ratio": 0.773,
+        "stock_count": 22,
+        "leader_name": "青岛食品",
+        "leader_code": "001219",
+        "leader_pct": 10.03,
+        "leader_price": 17.11
+      },
+      {
+        "code": "pt01801143",
+        "name": "造纸",
+        "board_type": "行业",
+        "zdf": 1.7,
+        "zdf_d5": 5.62,
+        "zdf_d20": -0.76,
+        "turnover_yi": 31.9,
+        "ltsz_yi": 1290.3,
+        "hsl": 2.81,
+        "zljlr_yi": 0.85,
+        "zljlr_d5_yi": -0.11,
+        "zljlr_d20_yi": -7.52,
+        "zgb": "21/23",
+        "up_ratio": 0.913,
+        "stock_count": 23,
+        "leader_name": "恒丰纸业",
+        "leader_code": "600356",
+        "leader_pct": 9.99,
+        "leader_price": 12.22
+      },
+      {
+        "code": "pt01801131",
+        "name": "纺织制造",
+        "board_type": "行业",
+        "zdf": 1.67,
+        "zdf_d5": 2.98,
+        "zdf_d20": -3.42,
+        "turnover_yi": 36.7,
+        "ltsz_yi": 1769.3,
+        "hsl": 2.77,
+        "zljlr_yi": 0.55,
+        "zljlr_d5_yi": -3.48,
+        "zljlr_d20_yi": -6.57,
+        "zgb": "27/32",
+        "up_ratio": 0.844,
+        "stock_count": 32,
+        "leader_name": "百隆东方",
+        "leader_code": "601339",
+        "leader_pct": 7.87,
+        "leader_price": 7.81
+      },
+      {
+        "code": "pt01801016",
+        "name": "种植业",
+        "board_type": "行业",
+        "zdf": 1.64,
+        "zdf_d5": 3.99,
+        "zdf_d20": 0.69,
+        "turnover_yi": 53.4,
+        "ltsz_yi": 1296.2,
+        "hsl": 4.26,
+        "zljlr_yi": 0.19,
+        "zljlr_d5_yi": -3.86,
+        "zljlr_d20_yi": -6.77,
+        "zgb": "18/19",
+        "up_ratio": 0.947,
+        "stock_count": 19,
+        "leader_name": "新农开发",
+        "leader_code": "600359",
+        "leader_pct": 3.39,
+        "leader_price": 5.79
+      },
+      {
+        "code": "pt01801994",
+        "name": "教育",
+        "board_type": "行业",
+        "zdf": 1.61,
+        "zdf_d5": 3.99,
+        "zdf_d20": -2.39,
+        "turnover_yi": 26.6,
+        "ltsz_yi": 738.5,
+        "hsl": 3.52,
+        "zljlr_yi": 1.78,
+        "zljlr_d5_yi": 3.31,
+        "zljlr_d20_yi": -0.23,
+        "zgb": "14/17",
+        "up_ratio": 0.824,
+        "stock_count": 17,
+        "leader_name": "*ST开元",
+        "leader_code": "300338",
+        "leader_pct": 20.0,
+        "leader_price": 1.44
+      }
+    ],
+    "concept_top": [
+      {
+        "code": "pt02GN2362",
+        "name": "Manus概念",
+        "board_type": "概念",
+        "zdf": 4.93,
+        "zdf_d5": 6.53,
+        "zdf_d20": 0.72,
+        "turnover_yi": 25.2,
+        "ltsz_yi": 311.0,
+        "hsl": 3.97,
+        "zljlr_yi": 3.11,
+        "zljlr_d5_yi": 3.36,
+        "zljlr_d20_yi": 2.62,
+        "zgb": "2/4",
+        "up_ratio": 0.5,
+        "stock_count": 4,
+        "leader_name": "每日互动",
+        "leader_code": "300766",
+        "leader_pct": 20.0,
+        "leader_price": 24.24
+      },
+      {
+        "code": "pt02280005",
+        "name": "西安自贸区",
+        "board_type": "概念",
+        "zdf": 3.59,
+        "zdf_d5": 15.55,
+        "zdf_d20": 2.43,
+        "turnover_yi": 14.1,
+        "ltsz_yi": 426.4,
+        "hsl": 3.32,
+        "zljlr_yi": 1.58,
+        "zljlr_d5_yi": 3.6,
+        "zljlr_d20_yi": 3.65,
+        "zgb": "6/7",
+        "up_ratio": 0.857,
+        "stock_count": 7,
+        "leader_name": "曲江文旅",
+        "leader_code": "600706",
+        "leader_pct": 10.04,
+        "leader_price": 7.56
+      },
+      {
+        "code": "pt02020007",
+        "name": "乳业",
+        "board_type": "概念",
+        "zdf": 2.79,
+        "zdf_d5": 9.13,
+        "zdf_d20": 3.29,
+        "turnover_yi": 131.2,
+        "ltsz_yi": 5169.8,
+        "hsl": 3.3,
+        "zljlr_yi": 4.83,
+        "zljlr_d5_yi": 6.66,
+        "zljlr_d20_yi": -7.0,
+        "zgb": "32/35",
+        "up_ratio": 0.914,
+        "stock_count": 35,
+        "leader_name": "天山生物",
+        "leader_code": "300313",
+        "leader_pct": 20.0,
+        "leader_price": 11.4
+      },
+      {
+        "code": "pt02GN2026",
+        "name": "主题公园",
+        "board_type": "概念",
+        "zdf": 2.75,
+        "zdf_d5": 11.29,
+        "zdf_d20": -3.93,
+        "turnover_yi": 24.8,
+        "ltsz_yi": 411.8,
+        "hsl": 2.47,
+        "zljlr_yi": 0.83,
+        "zljlr_d5_yi": 2.04,
+        "zljlr_d20_yi": -1.81,
+        "zgb": "6/9",
+        "up_ratio": 0.667,
+        "stock_count": 9,
+        "leader_name": "曲江文旅",
+        "leader_code": "600706",
+        "leader_pct": 10.04,
+        "leader_price": 7.56
+      },
+      {
+        "code": "pt02GN2315",
+        "name": "一汽系",
+        "board_type": "概念",
+        "zdf": 2.68,
+        "zdf_d5": 5.52,
+        "zdf_d20": -0.89,
+        "turnover_yi": 5.1,
+        "ltsz_yi": 449.4,
+        "hsl": 1.05,
+        "zljlr_yi": 0.03,
+        "zljlr_d5_yi": 0.47,
+        "zljlr_d20_yi": -0.33,
+        "zgb": "4/5",
+        "up_ratio": 0.8,
+        "stock_count": 5,
+        "leader_name": "富奥股份",
+        "leader_code": "000030",
+        "leader_pct": 9.97,
+        "leader_price": 4.08
+      },
+      {
+        "code": "pt02071377",
+        "name": "免税店概念",
+        "board_type": "概念",
+        "zdf": 2.64,
+        "zdf_d5": 8.06,
+        "zdf_d20": -1.95,
+        "turnover_yi": 107.9,
+        "ltsz_yi": 6025.1,
+        "hsl": 2.24,
+        "zljlr_yi": 2.68,
+        "zljlr_d5_yi": 7.93,
+        "zljlr_d20_yi": -5.87,
+        "zgb": "21/29",
+        "up_ratio": 0.724,
+        "stock_count": 29,
+        "leader_name": "南宁百货",
+        "leader_code": "600712",
+        "leader_pct": 10.11,
+        "leader_price": 5.12
+      },
+      {
+        "code": "pt02GN2399",
+        "name": "防护服",
+        "board_type": "概念",
+        "zdf": 2.59,
+        "zdf_d5": 0.67,
+        "zdf_d20": -3.1,
+        "turnover_yi": 7.7,
+        "ltsz_yi": 292.6,
+        "hsl": 0.83,
+        "zljlr_yi": 0.42,
+        "zljlr_d5_yi": 1.33,
+        "zljlr_d20_yi": -3.53,
+        "zgb": "3/5",
+        "up_ratio": 0.6,
+        "stock_count": 5,
+        "leader_name": "景业智能",
+        "leader_code": "688290",
+        "leader_pct": 10.9,
+        "leader_price": 56.26
+      },
+      {
+        "code": "pt02GN2395",
+        "name": "服务消费",
+        "board_type": "概念",
+        "zdf": 2.59,
+        "zdf_d5": 8.37,
+        "zdf_d20": 1.94,
+        "turnover_yi": 87.1,
+        "ltsz_yi": 5195.7,
+        "hsl": 1.8,
+        "zljlr_yi": 3.95,
+        "zljlr_d5_yi": 10.42,
+        "zljlr_d20_yi": 7.66,
+        "zgb": "25/28",
+        "up_ratio": 0.893,
+        "stock_count": 28,
+        "leader_name": "悦心健康",
+        "leader_code": "002162",
+        "leader_pct": 10.12,
+        "leader_price": 3.81
+      },
+      {
+        "code": "pt02GN2276",
+        "name": "微软合作伙伴",
+        "board_type": "概念",
+        "zdf": 2.58,
+        "zdf_d5": 9.45,
+        "zdf_d20": 14.08,
+        "turnover_yi": 61.6,
+        "ltsz_yi": 935.1,
+        "hsl": 8.05,
+        "zljlr_yi": 5.77,
+        "zljlr_d5_yi": 11.69,
+        "zljlr_d20_yi": 9.08,
+        "zgb": "4/6",
+        "up_ratio": 0.667,
+        "stock_count": 6,
+        "leader_name": "浙大网新",
+        "leader_code": "600797",
+        "leader_pct": 10.01,
+        "leader_price": 8.13
+      },
+      {
+        "code": "pt02071405",
+        "name": "社区团购",
+        "board_type": "概念",
+        "zdf": 2.58,
+        "zdf_d5": 9.8,
+        "zdf_d20": 1.89,
+        "turnover_yi": 118.5,
+        "ltsz_yi": 3778.2,
+        "hsl": 3.73,
+        "zljlr_yi": 3.44,
+        "zljlr_d5_yi": 5.57,
+        "zljlr_d20_yi": -1.66,
+        "zgb": "35/41",
+        "up_ratio": 0.854,
+        "stock_count": 41,
+        "leader_name": "一鸣食品",
+        "leader_code": "605179",
+        "leader_pct": 10.02,
+        "leader_price": 23.71
+      },
+      {
+        "code": "pt02GN2365",
+        "name": "口含烟",
+        "board_type": "概念",
+        "zdf": 2.45,
+        "zdf_d5": 6.52,
+        "zdf_d20": 0.48,
+        "turnover_yi": 8.7,
+        "ltsz_yi": 336.8,
+        "hsl": 2.87,
+        "zljlr_yi": -0.23,
+        "zljlr_d5_yi": 0.0,
+        "zljlr_d20_yi": -2.53,
+        "zgb": "5/6",
+        "up_ratio": 0.833,
+        "stock_count": 6,
+        "leader_name": "小崧股份",
+        "leader_code": "002723",
+        "leader_pct": 8.31,
+        "leader_price": 7.3
+      },
+      {
+        "code": "pt02GN2368",
+        "name": "离境退税概念",
+        "board_type": "概念",
+        "zdf": 2.29,
+        "zdf_d5": 6.52,
+        "zdf_d20": -3.44,
+        "turnover_yi": 33.6,
+        "ltsz_yi": 1363.4,
+        "hsl": 3.2,
+        "zljlr_yi": -0.14,
+        "zljlr_d5_yi": -0.96,
+        "zljlr_d20_yi": -2.66,
+        "zgb": "9/11",
+        "up_ratio": 0.818,
+        "stock_count": 11,
+        "leader_name": "南宁百货",
+        "leader_code": "600712",
+        "leader_pct": 10.11,
+        "leader_price": 5.12
+      },
+      {
+        "code": "pt02GN2359",
+        "name": "蜜雪冰城概念",
+        "board_type": "概念",
+        "zdf": 2.2,
+        "zdf_d5": 4.55,
+        "zdf_d20": 0.51,
+        "turnover_yi": 29.8,
+        "ltsz_yi": 643.9,
+        "hsl": 4.08,
+        "zljlr_yi": 2.49,
+        "zljlr_d5_yi": 7.99,
+        "zljlr_d20_yi": 0.13,
+        "zgb": "13/14",
+        "up_ratio": 0.929,
+        "stock_count": 14,
+        "leader_name": "冰山冷热",
+        "leader_code": "000530",
+        "leader_pct": 9.98,
+        "leader_price": 12.89
+      },
+      {
+        "code": "pt02GN2279",
+        "name": "希音合作商",
+        "board_type": "概念",
+        "zdf": 2.13,
+        "zdf_d5": 6.79,
+        "zdf_d20": -2.67,
+        "turnover_yi": 23.1,
+        "ltsz_yi": 421.2,
+        "hsl": 6.91,
+        "zljlr_yi": 0.3,
+        "zljlr_d5_yi": 0.9,
+        "zljlr_d20_yi": -8.04,
+        "zgb": "4/5",
+        "up_ratio": 0.8,
+        "stock_count": 5,
+        "leader_name": "东百集团",
+        "leader_code": "600693",
+        "leader_pct": 6.21,
+        "leader_price": 8.89
+      },
+      {
+        "code": "pt02GN2170",
+        "name": "昨日首板",
+        "board_type": "概念",
+        "zdf": 2.01,
+        "zdf_d5": 12.8,
+        "zdf_d20": 43.44,
+        "turnover_yi": 327.2,
+        "ltsz_yi": 2286.8,
+        "hsl": 13.35,
+        "zljlr_yi": -4.75,
+        "zljlr_d5_yi": -8.63,
+        "zljlr_d20_yi": 100.15,
+        "zgb": "22/37",
+        "up_ratio": 0.595,
+        "stock_count": 37,
+        "leader_name": "望变电气",
+        "leader_code": "603191",
+        "leader_pct": 10.02,
+        "leader_price": 12.3
+      }
+    ]
+  },
+  "market_pools": {
+    "zt": [
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "price": 9.14,
+        "pct": 9.99,
+        "lbc": 5,
+        "days": 8,
+        "ct": 6,
+        "hybk": "酒店餐饮",
+        "amount_yi": 1.37,
+        "fund_yi": 3.72,
+        "hs": 2.9,
+        "fbt": "09:25:00",
+        "zbc": 0
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "price": 17.38,
+        "pct": 10.0,
+        "lbc": 3,
+        "days": 7,
+        "ct": 4,
+        "hybk": "通信设备",
+        "amount_yi": 13.39,
+        "fund_yi": 1.58,
+        "hs": 13.5,
+        "fbt": "09:40:51",
+        "zbc": 1
+      },
+      {
+        "code": "000888",
+        "name": "峨眉山Ａ",
+        "price": 14.42,
+        "pct": 9.99,
+        "lbc": 3,
+        "days": 3,
+        "ct": 3,
+        "hybk": "旅游及景",
+        "amount_yi": 2.53,
+        "fund_yi": 2.26,
+        "hs": 3.3,
+        "fbt": "09:25:00",
+        "zbc": 0
+      },
+      {
+        "code": "603370",
+        "name": "华新精科",
+        "price": 30.23,
+        "pct": 10.01,
+        "lbc": 3,
+        "days": 3,
+        "ct": 3,
+        "hybk": "电机Ⅱ",
+        "amount_yi": 3.19,
+        "fund_yi": 0.61,
+        "hs": 12.5,
+        "fbt": "09:30:03",
+        "zbc": 2
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "price": 23.71,
+        "pct": 10.02,
+        "lbc": 2,
+        "days": 4,
+        "ct": 3,
+        "hybk": "饮料乳品",
+        "amount_yi": 4.04,
+        "fund_yi": 0.58,
+        "hs": 4.3,
+        "fbt": "09:31:30",
+        "zbc": 1
+      },
+      {
+        "code": "002696",
+        "name": "百洋股份",
+        "price": 7.77,
+        "pct": 10.06,
+        "lbc": 2,
+        "days": 4,
+        "ct": 3,
+        "hybk": "饲料",
+        "amount_yi": 4.1,
+        "fund_yi": 0.92,
+        "hs": 16.1,
+        "fbt": "09:45:15",
+        "zbc": 0
+      },
+      {
+        "code": "600712",
+        "name": "南宁百货",
+        "price": 5.12,
+        "pct": 10.11,
+        "lbc": 2,
+        "days": 4,
+        "ct": 3,
+        "hybk": "一般零售",
+        "amount_yi": 3.54,
+        "fund_yi": 0.69,
+        "hs": 13.3,
+        "fbt": "10:36:53",
+        "zbc": 0
+      },
+      {
+        "code": "000030",
+        "name": "富奥股份",
+        "price": 4.08,
+        "pct": 9.97,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "汽车零部",
+        "amount_yi": 1.82,
+        "fund_yi": 3.01,
+        "hs": 2.7,
+        "fbt": "09:30:00",
+        "zbc": 0
+      },
+      {
+        "code": "000978",
+        "name": "桂林旅游",
+        "price": 7.47,
+        "pct": 10.01,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "旅游及景",
+        "amount_yi": 9.46,
+        "fund_yi": 0.21,
+        "hs": 27.5,
+        "fbt": "09:30:12",
+        "zbc": 5
+      },
+      {
+        "code": "000530",
+        "name": "冰山冷热",
+        "price": 12.89,
+        "pct": 9.98,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "通用设备",
+        "amount_yi": 13.82,
+        "fund_yi": 2.11,
+        "hs": 18.1,
+        "fbt": "09:37:57",
+        "zbc": 0
+      },
+      {
+        "code": "000812",
+        "name": "陕西金叶",
+        "price": 4.07,
+        "pct": 10.0,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "包装印刷",
+        "amount_yi": 4.0,
+        "fund_yi": 0.85,
+        "hs": 13.3,
+        "fbt": "09:47:21",
+        "zbc": 0
+      },
+      {
+        "code": "600797",
+        "name": "浙大网新",
+        "price": 8.13,
+        "pct": 10.01,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "IT服务Ⅱ",
+        "amount_yi": 11.34,
+        "fund_yi": 1.46,
+        "hs": 14.2,
+        "fbt": "09:49:13",
+        "zbc": 0
+      },
+      {
+        "code": "600658",
+        "name": "电子城",
+        "price": 4.0,
+        "pct": 9.89,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "房地产开",
+        "amount_yi": 3.02,
+        "fund_yi": 0.27,
+        "hs": 7.3,
+        "fbt": "13:12:26",
+        "zbc": 0
+      },
+      {
+        "code": "603191",
+        "name": "望变电气",
+        "price": 12.3,
+        "pct": 10.02,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "电网设备",
+        "amount_yi": 4.63,
+        "fund_yi": 0.5,
+        "hs": 11.9,
+        "fbt": "13:15:43",
+        "zbc": 0
+      },
+      {
+        "code": "603166",
+        "name": "福达股份",
+        "price": 13.34,
+        "pct": 9.98,
+        "lbc": 2,
+        "days": 2,
+        "ct": 2,
+        "hybk": "汽车零部",
+        "amount_yi": 7.6,
+        "fund_yi": 0.41,
+        "hs": 9.5,
+        "fbt": "13:35:17",
+        "zbc": 0
+      },
+      {
+        "code": "600467",
+        "name": "好当家",
+        "price": 3.82,
+        "pct": 10.09,
+        "lbc": 1,
+        "days": 22,
+        "ct": 11,
+        "hybk": "渔业",
+        "amount_yi": 15.47,
+        "fund_yi": 0.51,
+        "hs": 28.9,
+        "fbt": "13:44:06",
+        "zbc": 0
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "price": 6.15,
+        "pct": 10.02,
+        "lbc": 1,
+        "days": 9,
+        "ct": 5,
+        "hybk": "农化制品",
+        "amount_yi": 13.43,
+        "fund_yi": 0.52,
+        "hs": 20.3,
+        "fbt": "09:47:03",
+        "zbc": 2
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 7.0,
+        "pct": 10.06,
+        "lbc": 1,
+        "days": 6,
+        "ct": 5,
+        "hybk": "白色家电",
+        "amount_yi": 17.58,
+        "fund_yi": 1.16,
+        "hs": 30.1,
+        "fbt": "13:20:42",
+        "zbc": 0
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "price": 21.79,
+        "pct": 9.99,
+        "lbc": 1,
+        "days": 5,
+        "ct": 3,
+        "hybk": "家电零部",
+        "amount_yi": 8.86,
+        "fund_yi": 0.91,
+        "hs": 7.9,
+        "fbt": "11:14:23",
+        "zbc": 0
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "price": 9.55,
+        "pct": 10.02,
+        "lbc": 1,
+        "days": 4,
+        "ct": 2,
+        "hybk": "消费电子",
+        "amount_yi": 4.8,
+        "fund_yi": 0.4,
+        "hs": 9.4,
+        "fbt": "14:39:09",
+        "zbc": 1
+      },
+      {
+        "code": "003032",
+        "name": "传智教育",
+        "price": 9.67,
+        "pct": 10.01,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "教育",
+        "amount_yi": 1.01,
+        "fund_yi": 1.02,
+        "hs": 3.7,
+        "fbt": "09:25:00",
+        "zbc": 0
+      },
+      {
+        "code": "002162",
+        "name": "悦心健康",
+        "price": 3.81,
+        "pct": 10.12,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "家居用品",
+        "amount_yi": 0.99,
+        "fund_yi": 0.45,
+        "hs": 2.8,
+        "fbt": "09:30:00",
+        "zbc": 0
+      },
+      {
+        "code": "002432",
+        "name": "九安医疗",
+        "price": 55.01,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "医疗器械",
+        "amount_yi": 18.11,
+        "fund_yi": 3.47,
+        "hs": 7.1,
+        "fbt": "09:30:54",
+        "zbc": 1
+      },
+      {
+        "code": "600571",
+        "name": "信雅达",
+        "price": 11.94,
+        "pct": 10.05,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "IT服务Ⅱ",
+        "amount_yi": 4.26,
+        "fund_yi": 0.66,
+        "hs": 7.9,
+        "fbt": "09:31:07",
+        "zbc": 1
+      },
+      {
+        "code": "003039",
+        "name": "顺控发展",
+        "price": 11.99,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "环境治理",
+        "amount_yi": 0.74,
+        "fund_yi": 0.49,
+        "hs": 1.0,
+        "fbt": "09:32:03",
+        "zbc": 0
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 12.22,
+        "pct": 9.99,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "造纸",
+        "amount_yi": 2.15,
+        "fund_yi": 0.44,
+        "hs": 5.9,
+        "fbt": "09:32:47",
+        "zbc": 1
+      },
+      {
+        "code": "600149",
+        "name": "廊坊发展",
+        "price": 4.31,
+        "pct": 9.95,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "电力",
+        "amount_yi": 0.53,
+        "fund_yi": 0.27,
+        "hs": 3.3,
+        "fbt": "09:33:34",
+        "zbc": 0
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "price": 6.16,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "电力",
+        "amount_yi": 0.47,
+        "fund_yi": 0.51,
+        "hs": 1.9,
+        "fbt": "09:33:41",
+        "zbc": 0
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "price": 10.32,
+        "pct": 10.02,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "化学原料",
+        "amount_yi": 3.2,
+        "fund_yi": 0.88,
+        "hs": 4.8,
+        "fbt": "09:35:39",
+        "zbc": 2
+      },
+      {
+        "code": "600682",
+        "name": "南京新百",
+        "price": 5.25,
+        "pct": 10.06,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "综合Ⅱ",
+        "amount_yi": 1.56,
+        "fund_yi": 0.34,
+        "hs": 2.6,
+        "fbt": "09:35:58",
+        "zbc": 0
+      },
+      {
+        "code": "600127",
+        "name": "金健米业",
+        "price": 9.57,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "农产品加",
+        "amount_yi": 12.85,
+        "fund_yi": 2.51,
+        "hs": 21.4,
+        "fbt": "09:39:39",
+        "zbc": 0
+      },
+      {
+        "code": "000759",
+        "name": "中百集团",
+        "price": 5.85,
+        "pct": 9.96,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "一般零售",
+        "amount_yi": 7.11,
+        "fund_yi": 0.77,
+        "hs": 18.8,
+        "fbt": "09:40:18",
+        "zbc": 0
+      },
+      {
+        "code": "000409",
+        "name": "云鼎科技",
+        "price": 10.12,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "IT服务Ⅱ",
+        "amount_yi": 8.56,
+        "fund_yi": 0.3,
+        "hs": 14.6,
+        "fbt": "09:40:24",
+        "zbc": 4
+      },
+      {
+        "code": "605011",
+        "name": "杭州热电",
+        "price": 15.96,
+        "pct": 9.99,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "电力",
+        "amount_yi": 2.12,
+        "fund_yi": 0.49,
+        "hs": 3.4,
+        "fbt": "09:44:36",
+        "zbc": 1
+      },
+      {
+        "code": "001338",
+        "name": "永顺泰",
+        "price": 9.1,
+        "pct": 10.04,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "农产品加",
+        "amount_yi": 1.85,
+        "fund_yi": 0.47,
+        "hs": 4.1,
+        "fbt": "09:45:51",
+        "zbc": 1
+      },
+      {
+        "code": "600126",
+        "name": "杭钢股份",
+        "price": 5.92,
+        "pct": 10.04,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "普钢",
+        "amount_yi": 7.38,
+        "fund_yi": 1.06,
+        "hs": 3.8,
+        "fbt": "09:48:34",
+        "zbc": 0
+      },
+      {
+        "code": "002623",
+        "name": "亚玛顿",
+        "price": 20.34,
+        "pct": 10.01,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "光伏设备",
+        "amount_yi": 3.69,
+        "fund_yi": 0.38,
+        "hs": 9.7,
+        "fbt": "09:53:51",
+        "zbc": 2
+      },
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "price": 9.21,
+        "pct": 10.04,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "电力",
+        "amount_yi": 8.42,
+        "fund_yi": 1.0,
+        "hs": 6.4,
+        "fbt": "09:56:41",
+        "zbc": 0
+      },
+      {
+        "code": "300313",
+        "name": "天山生物",
+        "price": 11.4,
+        "pct": 20.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "养殖业",
+        "amount_yi": 2.84,
+        "fund_yi": 0.52,
+        "hs": 13.5,
+        "fbt": "10:08:21",
+        "zbc": 0
+      },
+      {
+        "code": "301287",
+        "name": "康力源",
+        "price": 44.15,
+        "pct": 20.01,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "文娱用品",
+        "amount_yi": 1.95,
+        "fund_yi": 0.16,
+        "hs": 27.3,
+        "fbt": "10:16:48",
+        "zbc": 3
+      },
+      {
+        "code": "001219",
+        "name": "青岛食品",
+        "price": 17.11,
+        "pct": 10.03,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "休闲食品",
+        "amount_yi": 4.76,
+        "fund_yi": 1.04,
+        "hs": 15.2,
+        "fbt": "10:21:21",
+        "zbc": 0
+      },
+      {
+        "code": "001230",
+        "name": "劲旅环境",
+        "price": 14.74,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "环境治理",
+        "amount_yi": 0.75,
+        "fund_yi": 0.17,
+        "hs": 4.7,
+        "fbt": "10:25:30",
+        "zbc": 0
+      },
+      {
+        "code": "603103",
+        "name": "横店影视",
+        "price": 18.55,
+        "pct": 10.02,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "影视院线",
+        "amount_yi": 3.12,
+        "fund_yi": 0.51,
+        "hs": 2.8,
+        "fbt": "10:30:23",
+        "zbc": 0
+      },
+      {
+        "code": "601086",
+        "name": "国芳集团",
+        "price": 11.35,
+        "pct": 9.98,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "一般零售",
+        "amount_yi": 9.27,
+        "fund_yi": 0.95,
+        "hs": 12.6,
+        "fbt": "10:36:45",
+        "zbc": 1
+      },
+      {
+        "code": "002191",
+        "name": "劲嘉股份",
+        "price": 3.39,
+        "pct": 10.06,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "包装印刷",
+        "amount_yi": 2.41,
+        "fund_yi": 0.28,
+        "hs": 5.2,
+        "fbt": "10:57:33",
+        "zbc": 0
+      },
+      {
+        "code": "605378",
+        "name": "野马电池",
+        "price": 17.04,
+        "pct": 10.01,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "电池",
+        "amount_yi": 3.12,
+        "fund_yi": 0.44,
+        "hs": 7.2,
+        "fbt": "11:18:49",
+        "zbc": 0
+      },
+      {
+        "code": "300766",
+        "name": "每日互动",
+        "price": 24.24,
+        "pct": 20.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "软件开发",
+        "amount_yi": 18.44,
+        "fund_yi": 0.88,
+        "hs": 22.7,
+        "fbt": "13:14:42",
+        "zbc": 0
+      },
+      {
+        "code": "603091",
+        "name": "众鑫股份",
+        "price": 43.71,
+        "pct": 9.99,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "包装印刷",
+        "amount_yi": 0.87,
+        "fund_yi": 0.31,
+        "hs": 4.6,
+        "fbt": "13:25:46",
+        "zbc": 0
+      },
+      {
+        "code": "603755",
+        "name": "日辰股份",
+        "price": 25.32,
+        "pct": 9.99,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "调味发酵",
+        "amount_yi": 0.67,
+        "fund_yi": 0.38,
+        "hs": 2.8,
+        "fbt": "13:38:30",
+        "zbc": 0
+      },
+      {
+        "code": "605258",
+        "name": "协和电子",
+        "price": 39.37,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "元件",
+        "amount_yi": 2.97,
+        "fund_yi": 0.75,
+        "hs": 8.8,
+        "fbt": "13:48:38",
+        "zbc": 0
+      },
+      {
+        "code": "603991",
+        "name": "领先股份",
+        "price": 125.09,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "半导体",
+        "amount_yi": 8.06,
+        "fund_yi": 1.29,
+        "hs": 7.7,
+        "fbt": "13:55:34",
+        "zbc": 0
+      },
+      {
+        "code": "603696",
+        "name": "安记食品",
+        "price": 13.06,
+        "pct": 10.03,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "调味发酵",
+        "amount_yi": 4.05,
+        "fund_yi": 0.28,
+        "hs": 13.9,
+        "fbt": "14:06:58",
+        "zbc": 1
+      },
+      {
+        "code": "600706",
+        "name": "曲江文旅",
+        "price": 7.56,
+        "pct": 10.04,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "旅游及景",
+        "amount_yi": 3.55,
+        "fund_yi": 0.22,
+        "hs": 19.7,
+        "fbt": "14:25:57",
+        "zbc": 0
+      },
+      {
+        "code": "002599",
+        "name": "盛通股份",
+        "price": 5.72,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "包装印刷",
+        "amount_yi": 1.79,
+        "fund_yi": 0.26,
+        "hs": 7.9,
+        "fbt": "14:30:09",
+        "zbc": 0
+      },
+      {
+        "code": "688798",
+        "name": "艾为电子",
+        "price": 66.0,
+        "pct": 20.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "半导体",
+        "amount_yi": 7.41,
+        "fund_yi": 0.48,
+        "hs": 9.0,
+        "fbt": "14:31:01",
+        "zbc": 1
+      },
+      {
+        "code": "002099",
+        "name": "海翔药业",
+        "price": 6.6,
+        "pct": 10.0,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "化学制药",
+        "amount_yi": 2.66,
+        "fund_yi": 0.38,
+        "hs": 2.6,
+        "fbt": "14:32:27",
+        "zbc": 0
+      },
+      {
+        "code": "001221",
+        "name": "悍高集团",
+        "price": 42.86,
+        "pct": 10.01,
+        "lbc": 1,
+        "days": 1,
+        "ct": 1,
+        "hybk": "家居用品",
+        "amount_yi": 4.43,
+        "fund_yi": 0.09,
+        "hs": 14.0,
+        "fbt": "14:54:27",
+        "zbc": 0
+      }
+    ],
+    "zb": [
+      {
+        "code": "002786",
+        "name": "银宝山新",
+        "price": 7.89,
+        "pct": 1.94,
+        "hybk": "专用设备",
+        "amount_yi": 8.87,
+        "zbc": 1,
+        "fbt": "09:30:18"
+      },
+      {
+        "code": "600748",
+        "name": "上实发展",
+        "price": 3.27,
+        "pct": 3.15,
+        "hybk": "房地产开",
+        "amount_yi": 0.93,
+        "zbc": 1,
+        "fbt": "09:30:33"
+      },
+      {
+        "code": "003037",
+        "name": "三和管桩",
+        "price": 4.98,
+        "pct": 4.84,
+        "hybk": "水泥",
+        "amount_yi": 1.16,
+        "zbc": 2,
+        "fbt": "09:33:15"
+      },
+      {
+        "code": "001258",
+        "name": "立新能源",
+        "price": 8.43,
+        "pct": 5.51,
+        "hybk": "电力",
+        "amount_yi": 7.94,
+        "zbc": 1,
+        "fbt": "09:34:30"
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "price": 9.75,
+        "pct": 4.28,
+        "hybk": "工程机械",
+        "amount_yi": 49.32,
+        "zbc": 3,
+        "fbt": "09:35:18"
+      },
+      {
+        "code": "600749",
+        "name": "西藏旅游",
+        "price": 13.62,
+        "pct": 5.5,
+        "hybk": "旅游及景",
+        "amount_yi": 6.36,
+        "zbc": 2,
+        "fbt": "09:37:33"
+      },
+      {
+        "code": "002930",
+        "name": "宏川智慧",
+        "price": 8.04,
+        "pct": 4.15,
+        "hybk": "物流",
+        "amount_yi": 3.02,
+        "zbc": 1,
+        "fbt": "09:48:27"
+      },
+      {
+        "code": "002862",
+        "name": "实丰文化",
+        "price": 11.85,
+        "pct": 3.13,
+        "hybk": "文娱用品",
+        "amount_yi": 1.54,
+        "zbc": 1,
+        "fbt": "10:11:57"
+      },
+      {
+        "code": "002769",
+        "name": "普路通",
+        "price": 5.45,
+        "pct": 4.81,
+        "hybk": "物流",
+        "amount_yi": 1.29,
+        "zbc": 1,
+        "fbt": "10:23:54"
+      },
+      {
+        "code": "001299",
+        "name": "美能能源",
+        "price": 8.44,
+        "pct": 5.11,
+        "hybk": "燃气Ⅱ",
+        "amount_yi": 1.01,
+        "zbc": 1,
+        "fbt": "10:28:06"
+      },
+      {
+        "code": "600272",
+        "name": "开开实业",
+        "price": 12.47,
+        "pct": 6.22,
+        "hybk": "医药商业",
+        "amount_yi": 3.74,
+        "zbc": 1,
+        "fbt": "10:29:26"
+      },
+      {
+        "code": "603580",
+        "name": "艾艾精工",
+        "price": 63.0,
+        "pct": 8.15,
+        "hybk": "塑料",
+        "amount_yi": 3.21,
+        "zbc": 1,
+        "fbt": "10:42:02"
+      },
+      {
+        "code": "603379",
+        "name": "三美股份",
+        "price": 47.3,
+        "pct": 4.79,
+        "hybk": "化学制品",
+        "amount_yi": 6.92,
+        "zbc": 1,
+        "fbt": "13:01:04"
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "price": 30.44,
+        "pct": 4.25,
+        "hybk": "汽车零部",
+        "amount_yi": 26.62,
+        "zbc": 4,
+        "fbt": "13:37:15"
+      },
+      {
+        "code": "603040",
+        "name": "新坐标",
+        "price": 49.0,
+        "pct": 3.95,
+        "hybk": "汽车零部",
+        "amount_yi": 6.51,
+        "zbc": 2,
+        "fbt": "13:37:33"
+      }
+    ],
+    "dt": [
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "price": 5.98,
+        "pct": -9.94,
+        "hybk": "农产品加",
+        "amount_yi": 44.68,
+        "days": 1
+      },
+      {
+        "code": "002855",
+        "name": "捷荣技术",
+        "price": 12.91,
+        "pct": -9.97,
+        "hybk": "消费电子",
+        "amount_yi": 3.01,
+        "days": 1
+      },
+      {
+        "code": "002272",
+        "name": "川润股份",
+        "price": 12.56,
+        "pct": -9.96,
+        "hybk": "通用设备",
+        "amount_yi": 8.0,
+        "days": 1
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "price": 24.86,
+        "pct": -9.99,
+        "hybk": "塑料",
+        "amount_yi": 0.73,
+        "days": 2
+      },
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "price": 28.81,
+        "pct": -10.0,
+        "hybk": "软件开发",
+        "amount_yi": 72.72,
+        "days": 1
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "price": 7.88,
+        "pct": -9.94,
+        "hybk": "黑色家电",
+        "amount_yi": 52.55,
+        "days": 1
+      }
+    ]
+  },
   "news": [
     {
       "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
@@ -758,13 +3307,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
@@ -772,14 +3321,14 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
@@ -787,14 +3336,14 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "OpenAI sets up first mainland China subsidiary",
@@ -802,39 +3351,39 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "安心支付被央行注销支付牌照",
       "summary": "12月11日，央行官网信息显示，北京安心支付有限公司（简称安心支付）支付牌照已于日前被正式注销，成为年内第13家被注销牌照的支付机构。天眼查显示，安心支付实际控制人为民生置业有限公司，后者由中国民生银行股份有限公司工会委员会100%持股。（中国基金报）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214386",
       "published_at": "2026-12-12T17:39:19+08:00",
       "importance": "S",
       "related_sectors": [
-        "高股息与银行红利",
+        "高股息与红利",
         "宏观与利率汇率"
       ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
       "title": "鲁比奥将离职以准备下届大选？美国务院：毫无根据的猜测",
       "summary": "12月11日，国务院负责全球公共事务的助理国务卿迪伦·约翰逊（Dylan Johnson）称，这一说法是“毫无根据的猜测”。国务院另一名官员表示，鲁比奥明年初的出访行程并没有因为对2028年大选的考量而改期。此前，《环球时报》援引美国广播公司（ABC News）10日的报道称，多名消息人士称，鲁比奥正为在2027年头几个月可能离开特朗普政府做准备，以启动总统竞选。（澎湃新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214375",
       "published_at": "2026-12-12T14:08:00+08:00",
       "importance": "S",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
@@ -848,10 +3397,10 @@
       "published_at": "2026-12-12T14:02:52+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
@@ -862,54 +3411,11 @@
       "published_at": "2026-12-12T04:26:08+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
-    },
-    {
-      "title": "全国金融系统工作会议在京召开，央行党委传达学习中央经济工作会议精神",
-      "summary": "部署明年金融重点工作，央行同步强调保持流动性合理充裕与服务实体经济。",
-      "source": "财联社",
-      "region": "domestic",
-      "url": "https://www.cls.cn/detail/2560360",
-      "published_at": "2026-12-11T20:15:00+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
-    },
-    {
-      "title": "中央经济工作会议在京举行：部署2027年经济工作，扩大内需与就业优先摆在突出位置",
-      "summary": "12月9日至10日中央经济工作会议定调2027年继续实施积极有为的宏观政策，全文提及26个“稳”与36个“新”，为跨年大消费与新质生产力主线定下政策基调。",
-      "source": "新华社 / 证券时报",
-      "region": "domestic",
-      "url": "https://www.cls.cn/detail/2559371",
-      "published_at": "2026-12-11T08:30:00+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "大消费",
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
-    },
-    {
-      "title": "Federal Reserve Dec FOMC Recap: Officials Signal Hawkish Rate Path Ahead of Jan 27 Meeting",
-      "summary": "美联储12月会议后多位官员释放偏鹰信号，市场重新定价2027年1月26-27日FOMC利率路径，美元走强压制贵金属。",
-      "source": "Federal Reserve / Global Finance",
-      "region": "overseas",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "published_at": "2026-12-11T06:20:00+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或事件扰动，警惕受压方向低开惯性下杀"
     },
     {
       "title": "Exclusive-Bridgewater China stumbles, investor letters show, as ’all-weather’ strategy tested",
@@ -917,13 +3423,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "中信证券：短剧对游戏影响几何？",
@@ -937,22 +3443,22 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "中信证券：对美股科技股持谨慎的观点",
       "summary": "中信证券表示，对美股科技股持谨慎的观点。黄仁勋2026年11月12日离任、11月23日回归以及12月份的听证会标志美股科技股的定价逻辑由产业基本面转向“产业发展+国际政治博弈的”双重影响。从对英伟达的影响来看，合规约束、创始人权威、产业信任、CEO精力分配四重因素使得AI产业发展的不确定性逐渐增强。同时全球AI Capex ROI、投资持续性等仍面临持续的挑战，不排除科技巨头在2026年四季度财报中主动下修2027年Capex指引的可能",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214377",
       "published_at": "2026-12-12T15:01:51+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "原力灵机范浩强：2027年最缺的不是现金和出货量，是技术本身",
@@ -963,11 +3469,11 @@
       "published_at": "2026-12-12T14:35:03+08:00",
       "importance": "A",
       "related_sectors": [
-        "高股息与银行红利",
-        "人形机器人与智能驾驶"
+        "高股息与红利",
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
@@ -978,24 +3484,10 @@
       "published_at": "2026-12-12T14:00:01+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "12月A股银行板块迎中期分红集中兑付高峰，高股息与红利资产逆势收红",
-      "summary": "工行、农行派发中期分红后，建行、交行相继披露半年度派息实施公告，险资及年末配置盘持续托底高股息资产。",
-      "source": "中国基金报",
-      "region": "domestic",
-      "url": "https://www.chnfund.com/article/AR1b7c4b20-05fc-f0cb-b788-3a257b3cc745",
-      "published_at": "2026-12-12T07:40:00+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "高股息与银行红利"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -1006,10 +3498,10 @@
       "published_at": "2026-12-12T06:29:18+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -1020,10 +3512,10 @@
       "published_at": "2026-12-12T05:49:15+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
@@ -1037,7 +3529,7 @@
         "港股与中概互联"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -1048,10 +3540,10 @@
       "published_at": "2026-12-11T23:29:07+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -1064,8 +3556,8 @@
       "related_sectors": [
         "大宗商品与能源"
       ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或事件扰动，警惕受压方向低开惯性下杀"
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -1076,10 +3568,10 @@
       "published_at": "2026-12-11T19:15:53+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "What Past CEO Scandals Say About Nvidia’s Future",
@@ -1090,10 +3582,10 @@
       "published_at": "2026-12-11T18:30:00+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week",
@@ -1108,22 +3600,7 @@
         "港股与中概互联"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "A股12月11日复盘：两市成交1.71万亿放量469亿，大消费逆势走强、西安饮食8天6板",
-      "summary": "早盘科创50与芯片产业链全天低迷跌2.82%，大消费逆势爆发，贵州茅台午后触及半年新高，创业板指早盘跌超3%后深V回升。",
-      "source": "东方财富 / 财联社",
-      "region": "domestic",
-      "url": "https://finance.eastmoney.com/a/202612113953557179.html",
-      "published_at": "2026-12-11T16:45:00+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "大消费",
-        "AI算力与国产芯片"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "盘面放量逆势走强，政策催化与资金承接形成正向共振"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "AI Selloff Creates Opportunity in Uranium Stocks",
@@ -1134,10 +3611,10 @@
       "published_at": "2026-12-10T18:30:00+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
@@ -1148,10 +3625,10 @@
       "published_at": "2026-12-09T09:00:00+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Without Tesla, SpaceX Is on Its Own Dime",
@@ -1162,11 +3639,96 @@
       "published_at": "2026-12-08T02:13:00+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与国产芯片",
-        "人形机器人与智能驾驶"
+        "AI算力与科技",
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "滴滴出海提质增效 巴西外卖覆盖超150城",
+      "summary": "11月27日，滴滴在其官网发布第三季度业绩报告。滴滴国际业务持续提质增效，保持稳健增长，GTV同比增长55.9%。出行业务持续发挥生态锚点作用，连续三个季度实现盈利。巴西外卖服务已覆盖超过150个城市，进一步丰富了当地用户的日常生活服务选择。 作为国内较早“走出去”的互联网企业之一，滴滴国际业务已覆盖拉美、亚太和非洲的14个国家和地区，服务用户总数超过1亿。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3206975",
+      "published_at": "2026-11-27T17:18:01+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "李泽湘、红杉押注的AI体育硬件「英汉思动力」，再获国科投资超亿元融资",
+      "summary": "2026年11月24日，深圳市英汉思动力科技有限公司正式宣布完成超亿元人民币B轮融资，本轮投资方为国科投资。据企业披露，本轮资金主要用于感知、控制、动力等核心机器人技术的研发与迭代、产能升级扩容，推进体育科技的市场化落地，并进一步加码海外渠道建设，搭建稳定的海外经销与用户服务体系。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3204722",
+      "published_at": "2026-11-24T14:06:32+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "汽车与机器人",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "黑五订单洪峰承压，菜鸟英国三日达日均单量暴涨300%",
+      "summary": "菜鸟最新数据显示，11月英国三日达线路订单规模显著上涨，日均单量较10月环比增长超300%。在行业普遍出现舱位紧张、清关放缓、末端积压的旺季常态下，菜鸟英国三日达依旧保持稳定送达。 今年8月，菜鸟正式上线全球三日达服务，实现中英线路72小时门到门送达。9月，英国三日达增加“晚必赔”服务——订单超出约定送达时效，平台将主动赔付。这项规则将原本的时效体验，转化为明确的服务标准，精准适配大促期间商家对履约确定性的需求。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3203874",
+      "published_at": "2026-11-23T10:07:05+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "三季度增速超30%，珀莱雅多品牌矩阵释能",
+      "summary": "天猫美妆“双11”开门红成交斩获四连冠，三季度业绩营收净利双提速，珀莱雅化妆品股份有限公司（以下简称“珀莱雅”）“多品牌、多品类”战略体现增长韧性。10月29日，珀莱雅披露2026年第三季度财务报告。报告显示，前三季度营收76.27亿元，同比增长7.46%，归母净利润12.56亿元，同比增长22.46%；其中，第三季度单季营收22.53亿元，同比增长29.76%。整体可见，珀莱雅的增速较上半年明显加快，前三季度营收增速近 30%。在行业",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3190402",
+      "published_at": "2026-10-29T19:06:36+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "老板电器三季度AI厨电营收占比升至27%，食神及小程序用户突破920万",
+      "summary": "10月27日，老板电器披露2026年三季报。比营收总量更值得看的是结构：三季度AI厨电在整体厨电销售中的营收占比升至27%，较上半年的24%继续提高。 用户侧同样在验证：食神APP及小程序累计服务用户超920万，三季度月均使用用户67万、同比增长63.4%；使用AI对话功能的用户占比达31%、约为年初的6.6倍，月均对话用户数同比增长127%。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3187723",
+      "published_at": "2026-10-27T20:47:35+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华为阔折叠6天销量环比提升近4成",
+      "summary": "在苹果首款折叠屏iPhone Duo正式预售后，10月16日至10月21日，华为Pura X Max销量环比增长38%。截至10月21日，华为阔折叠累计出货量突破321万台，华为阔直板累计出货量突破84万台。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183232",
+      "published_at": "2026-10-22T14:29:42+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
@@ -1174,13 +3736,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Security fears, then hostage-taking: Barrick’s dashed dream of mining riches in Pakistan",
@@ -1188,13 +3750,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "B",
       "related_sectors": [
         "大宗商品与能源"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
@@ -1202,13 +3764,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Can Eurozone equities regain their edge over UK and Swiss markets?",
@@ -1216,13 +3778,13 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Suspected cyberattack disrupts health insurance in nine U.S. states - WSJ",
@@ -1230,41 +3792,69 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T18:03:20+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "国家金融研究院吴晓求严正声明：停止传播不实误导内容",
+      "summary": "国家金融研究院吴晓求12月12日发布严正声明：近期，有微信公众号发布文章（标题：原人大副校长：老百姓口袋里都没钱了，还在搞刺激消费，这是有问题的！），该文所用标题耸人听闻，断章取义、歪曲我的本意。在此郑重澄清：相关标题表述我从未说过。该公众号及类似公众号未经本人授权，对相关内容进行不当加工演绎，误导广大读者，已经对本人名誉造成不良影响。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3214388",
+      "published_at": "2026-12-12T17:55:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
+      "summary": "12月10日至12日，宏胜饮料集团有限公司在浙江杭州湘湖会议中心召开2026年度总结大会，参会人员包括各中心总监、各部门部长、各区域经理及省级经理等。知情人士透露，宏胜在会上提出2027年销售目标为300多亿元，并同步了38个现代渠道新品的推进进度，宏胜计划使用“哈兜兜”“呦yo快线”等商标，但相关产品目前尚未进入市场，仍处于前期规划阶段。（一财）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3214387",
+      "published_at": "2026-12-12T17:41:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "“量子之父”潘建伟：2035年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
       "summary": "12月12日，中国科学院院士、中国科学技术大学常务副校长潘建伟在2026量子科技和产业大会上作《量子信息与量子网络的现状与展望》主旨报告。其中提到，尽早部署向抗量子计算的密码体系迁移，到2035年有望实现容错通用量子计算机，对现行公钥密码构成实质性威胁。提到近期热议的AI对信息安全的影响，潘建伟表示，人工智能的发展不仅正对现行密码体系构成实质性威胁，也正在动摇后量子密码（PQC）的理论基础。（上证报）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214385",
       "published_at": "2026-12-12T17:31:42+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
       "summary": "广珠（澳）高铁鹤洲至横琴段项目12月12日在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络，为琴澳一体化高质量发展注入新动能。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214384",
       "published_at": "2026-12-12T17:14:48+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
@@ -1278,7 +3868,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "OpenAI据报营收广泛落后于目标 正争取明年年初上市",
@@ -1292,35 +3882,35 @@
         "市场综合"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "多家追觅系公司股权遭冻结，追觅回应：属诉讼保全，不影响经营",
       "summary": "据天眼查信息显示，多家追觅系企业股权遭冻结。追觅方面对蓝鲸科技记者回应称，本次股权冻结是诉讼过程中对方申请的财产保全，属于正常司法程序，不等于资产处置，不会直接影响相关企业正常经营。公司正在积极应对诉讼，并依法推进股权冻结解除，后续相关进展将适时对外披露。（蓝鲸新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214383",
       "published_at": "2026-12-12T16:20:23+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "塞尔维亚首都郊区爆炸致人员死亡 700多人受伤",
       "summary": "塞尔维亚内务部官员12日说，首都贝尔格莱德郊区当天凌晨发生的爆炸事件已造成人员死亡，另有700多人受伤。 (新华社)",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214382",
       "published_at": "2026-12-12T16:14:27+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
@@ -1334,7 +3924,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "追觅回应旗下多家公司股权冻结：正常司法程序，不直接影响日常经营",
@@ -1345,24 +3935,24 @@
       "published_at": "2026-12-12T15:56:14+08:00",
       "importance": "B",
       "related_sectors": [
-        "人形机器人与智能驾驶"
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "四川电网首次对直流控制保护系统实施改造",
       "summary": "经过60天施工、16天调试和168小时试运行，±500千伏德阳换流站直流控制保护系统完成“进口换国产”改造，全站核心硬件实现自主可控。这也是四川电网首次对直流控制保护系统实施改造。 (中国新闻网)",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214381",
       "published_at": "2026-12-12T15:53:48+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "高股息与红利"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -1376,49 +3966,49 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "英国宣布紧急调查公民信息可能遭泄露事件",
       "summary": "英国政府12月11日宣布，将紧急调查本国公民信息可能遭泄露事件。前一天，一名独立网络安全专家指出尼日利亚等六国的移民及海关系统曾经存在漏洞，他还发布了自己获取的英国哈里王子夫妇等名人护照打码图片。英国首相伯纳姆11日告诉媒体记者，尽管公民信息或遭泄露事件发生在别国，但仍对英国国家安全产生影响，英国内政部将负责紧急调查工作。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214380",
       "published_at": "2026-12-12T15:30:42+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "农业农村部：抓实农业基础研究、关键核心技术攻关和技术集成推广",
       "summary": "农业农村部党组12月11日召开会议。会议强调，要深刻领会我国经济社会发展取得的新进展新成效，准确把握明年经济工作的总体要求和政策取向，深入谋划农业农村领域贯彻落实举措，全力以赴做好明年“三农”工作，为推动经济社会高质量发展提供有力支撑。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214379",
       "published_at": "2026-12-12T15:22:14+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "供应压力仍存，本周生猪均价继续下探",
       "summary": "据农业农村部监测，本周国内生猪价格呈现下滑走势，周均价环比下跌。据中国养猪网的数据，12月11日，生猪（外三元）价格为9.38元/公斤，与上周五（12月4日）的9.88元/公斤相比，下降5.1%。从一周均价来看，本周生猪均价为9.5元/公斤，与上周9.86元/公斤的均价相比，下降3.7%。卓创资讯预计未来一周全国行情或呈跌后微涨再微跌态势。未来一周生猪均价或环比下滑。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214378",
       "published_at": "2026-12-12T15:08:05+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "耶希埃尔·莱特辞职",
@@ -1432,7 +4022,7 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "比尔盖茨：没有和马斯克不和",
@@ -1443,10 +4033,10 @@
       "published_at": "2026-12-12T14:33:42+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "比尔盖茨：黄仁勋并非无可替代",
@@ -1457,10 +4047,10 @@
       "published_at": "2026-12-12T14:31:35+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "比尔盖茨：美议员对AI使用程度“比想象中还低”",
@@ -1471,10 +4061,10 @@
       "published_at": "2026-12-12T14:30:58+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "全文|比尔盖茨最新访谈：除了父母，从巴菲特身上学的东西最多",
@@ -1485,24 +4075,24 @@
       "published_at": "2026-12-12T14:30:13+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全",
       "summary": "Anthropic早期投资方扬·塔林批AI实验室重利轻安全。（英国金融时报）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214376",
       "published_at": "2026-12-12T14:26:51+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "宏观与利率汇率"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "英国首相伯纳姆的十年规划被当下多重危机掩盖",
@@ -1516,7 +4106,7 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Anthropic遭早期投资者指责：将利润置于安全之上",
@@ -1527,94 +4117,38 @@
       "published_at": "2026-12-12T14:12:38+08:00",
       "importance": "B",
       "related_sectors": [
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "沙特主导联军称拦截并摧毁两架胡塞武装无人机",
       "summary": "当地时间12月12日，沙特阿拉伯主导的多国联军发言人图尔基·马利基发表声明称，沙特防空系统当天拦截并摧毁了两架由也门胡塞武装发射的无人机。声明称，这两架无人机分别飞向沙特首都利雅得所在地区及沙特西部地区。当天早些时候，多国联军还宣布，沙特防空系统拦截并摧毁了两枚飞向利雅得的弹道导弹。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214374",
       "published_at": "2026-12-12T13:33:13+08:00",
       "importance": "B",
       "related_sectors": [
-        "人形机器人与智能驾驶"
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "伊朗革命卫队称俘获美军3架“红龙”无人机",
       "summary": "伊朗伊斯兰革命卫队11日发表声明称，其地面部队在伊朗南部领空成功控制美军3架“红龙”型单向攻击无人机。声明称，伊方通过“精准、智能”的行动俘获上述无人机。任何侵犯伊朗领空的行为均触及伊方“红线”，伊方有权作出回应。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
       "url": "https://wallstreetcn.com/livenews/3214373",
       "published_at": "2026-12-12T13:32:01+08:00",
       "importance": "B",
       "related_sectors": [
-        "人形机器人与智能驾驶"
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "天弘基金经理马龙升任副总，周晓明卸任副总",
-      "summary": "12月12日，天弘基金公告，总经理助理、知名基金经理马龙升任公司副总经理，这也意味着马龙加入天弘基金不到两年时间，就完成了从总经理助理到副总的关键一跃。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214372",
-      "published_at": "2026-12-12T13:21:48+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "雅保被传考虑出售中国四座锂精炼厂，雅保中国区总裁回应：对传言不作评论",
-      "summary": "近日，市场有消息称，美国雅保公司考虑出售其在中国的四座锂精炼厂。12月12日，雅保公司中国区总裁兼对外事务全球副总裁徐旸回应，对传言不作评论。（界面新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214371",
-      "published_at": "2026-12-12T13:18:07+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "马来西亚东海岸铁路一期工程正式开通",
-      "summary": "当地时间12月12日，马来西亚东海岸铁路（马东铁）的一期工程，哥打巴鲁至鹅唛段正式投入商业运营‌。马来西亚总理安瓦尔出席开通庆典并致辞。由中企承建的东海岸铁路是马来西亚历史上第一条采用标准轨距的电气化客货共线铁路，铁路起点为马来西亚吉兰丹州的哥打巴鲁，终点为雪兰莪州的巴生港，全长665公里，预计将于2027年底实现全线通车。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214370",
-      "published_at": "2026-12-12T13:17:04+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美国贸易代表办公室：就墨西哥制造业领域结构性产能过剩及生产问题，作出第301条款调查的裁定",
-      "summary": "美国贸易代表办公室：就墨西哥制造业领域结构性产能过剩及生产问题，作出第301条款调查的裁定。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214369",
-      "published_at": "2026-12-12T13:03:06+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "马斯克现身曼哈顿法庭 争夺小儿子监护权",
@@ -1628,7 +4162,7 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "六国边境系统被攻破，多国政要、名流信息泄漏",
@@ -1642,7 +4176,7 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "多家追觅系公司股权被冻结",
@@ -1653,10 +4187,10 @@
       "published_at": "2026-12-12T12:20:34+08:00",
       "importance": "B",
       "related_sectors": [
-        "人形机器人与智能驾驶"
+        "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "微短剧专项治理新规落地，平台内容推荐发生了什么变化？",
@@ -1670,7 +4204,7 @@
         "市场综合"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Senate passes funding bill, averting government shutdown with hours to spare",
@@ -1684,7 +4218,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
@@ -1698,7 +4232,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
@@ -1712,7 +4246,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
@@ -1726,7 +4260,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Stocks Stabilize After Big Drop",
@@ -1740,7 +4274,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
@@ -1754,7 +4288,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
@@ -1768,22 +4302,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "AI大模型催化频出：市场热议DeepSeek拟于2027年初推进上市进程，港股MiniMax周涨近50%",
-      "summary": "国产大模型商业化与资本化预期升温，港股AI龙头领涨；1月初CES 2027将提供新一轮科技催化窗口。",
-      "source": "东方财富 / 财联社",
-      "region": "domestic",
-      "url": "https://www.cls.cn/detail/2559836",
-      "published_at": "2026-12-11T23:52:00+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "AI算力与国产芯片",
-        "港股与中概互联"
-      ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
@@ -1797,7 +4316,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
@@ -1811,7 +4330,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "NHS contract with Palantir to cost three times original estimate",
@@ -1825,7 +4344,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
@@ -1839,7 +4358,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "The CEO Is a Total Dork. That’s Good.",
@@ -1853,7 +4372,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "UK economy stalls in October but overall growth robust",
@@ -1867,7 +4386,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -1881,7 +4400,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Why packaging is becoming collectable",
@@ -1895,7 +4414,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
@@ -1909,7 +4428,7 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
@@ -1923,7 +4442,7 @@
         "大消费"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
       "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
@@ -1937,7 +4456,91 @@
         "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "滴滴打通万象会会员 享受购物停车等折扣权益",
+      "summary": "近日，滴滴与华润万象生活旗下商业会员平台「万象会MIXCLUB」达成合作，滴滴V6至V8会员可在滴滴App领取万象会银卡、金卡、白金卡体验卡，享受万象星权益、停车优惠、生日礼遇、购物折扣、沙龙活动、客户经理服务等多项专属礼遇。万象会会员亦可领取滴滴V5至V7礼遇卡，享受90天专属出行权益。 此次合作是滴滴会员体系首次落地商业购物中心场景。此前，滴滴已与海底捞、万豪旅享家、希尔顿、凤凰知音、长隆度假区等达成权益合作。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209350",
+      "published_at": "2026-12-02T18:48:03+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "岚图梦想家拿下30万以上插混MPV保值率第一",
+      "summary": "中国汽车流通协会与精真估发布2026年11月保值率数据：30万起售插电混动MPV市场，岚图梦想家位列第一。继销量、口碑、质量”三冠王”后，再添保值率冠军，加冕高端MPV”四冠王”。 新能源保值率长期是行业痛点，此次登顶意味着竞争正从新车配置与购车权益，延伸到使用体验、市场认可与再交易价值的全生命周期价值。上市四年、超20万用户，每卖出3台高端MPV就有1台是梦想家：2026年10月销量5177辆，居高端MPV销量冠军；2024–2025",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209145",
+      "published_at": "2026-12-02T12:48:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "AIGLE在北京展示秋冬系列产品，在华门店近200家",
+      "summary": "近日，法国户外品牌AIGLE在北京的限时快闪活动中集中展示2026秋冬棉羽、滑雪系列及胶靴等产品，覆盖日常穿着、旅行和滑雪等场景，品牌代言人马龙出席活动。据品牌披露，AIGLE目前业务覆盖24个国家和地区，在中国设有近200家门店。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3200412",
+      "published_at": "2026-11-16T12:30:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "微信香港钱包入选香港金管局智能体金融专家小组，持续探索AI智能体支付",
+      "summary": "11月2日，香港金融管理局宣布推出SAGE项目，并成立智能体金融专家小组，微信香港钱包（WeChat Pay HK）入选成为小组成员。继今年8月两项人工智能创新案例入选香港金管局首期GenA.I.沙盒++后，微信香港钱包进一步参与香港智能体金融发展探索。 据悉，SAGE项目旨在推动智能体金融在香港的负责任发展及应用，聚焦应用场景探索、代理身份与授权核验、互通性标准，以及法律与监管框架四大方向，潜在应用涵盖代理式购物、日常支付、企业采购及",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3193055",
+      "published_at": "2026-11-03T12:07:11+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "EinsiaAI发布量化评测基准",
+      "summary": "EinsiaAI旗下团队近日发布量化交易评测基准Quant Arena，将GPT、Claude、DeepSeek等6家厂商的9款头部大模型置于A股真实数据中进行全链路回测。 测试表明，通用大模型虽能构建“小盘、低波、价值”等教科书式策略，且具备一定信号预测能力，但无法有效转化为实际收益，在头部选股与择时上存在显著短板；其策略迭代往往只能修正基础错误，难以挖掘超额Alpha。 值得注意的是，EinsiaAI自研的私有模型Kepler-1在",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183682",
+      "published_at": "2026-10-22T18:53:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
+    },
+    {
+      "title": "「喜茶·茶坊」2.0首店落地深圳，开卖现炸薯条",
+      "summary": "华尔街见闻10月19日获悉，喜茶全国首家「喜茶·茶坊」2.0门店在深圳中心书城正式开业，这是喜茶时隔三年再次开出茶坊新店。 新店推出「鲜作茶食」系列，含鲜切带皮薯条与盐酥脱骨鸡腿肉，配柠打茉王酱、烧椒皮蛋酱、红酸汤酱等5款门店自研蘸酱；同期上线4款茶坊限定「茶冰淇淋」，以九窨茉王、闽东丹红、山青乌龙等经典茶底为灵感。 据悉，今年以来，除「喜茶·茶坊」全国首家2.0门店落地深圳中心书城店外，喜茶还在上海丰盛里落地喜茶lab 2.0门店，烘",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3180857",
+      "published_at": "2026-10-19T11:53:12+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     }
   ],
   "calendar": [
@@ -1951,11 +4554,11 @@
       "window_type": "落地验证",
       "related_sectors": [
         "大消费",
-        "高股息与银行红利",
+        "高股息与红利",
         "宏观与利率汇率"
       ],
       "summary": "国家统计局公布11月国民经济月度运行数据，重点验证扩大内需政策前期的社零消费增速与制造业韧性。",
-      "game_strategy": "若社零增速超预期，将直接强化大消费真主线的第二波加速；若不及预期，防短线借利空洗盘后的政策加码博弈。"
+      "game_strategy": "若社零增速超预期，将直接强化大消费主线加速；若不及预期，防短线借利空洗盘后的政策加码博弈。"
     },
     {
       "event_date": "2026-12-15",
@@ -1968,7 +4571,7 @@
       "related_sectors": [
         "宏观与利率汇率",
         "大宗商品与能源",
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "summary": "美联储12月会议刚结束后的首个核心通胀读数，检验美国上游通胀黏性及1月利率预期。",
       "game_strategy": "高于预期利空美债/黄金与高估值科技；温和回落则有利于次日A股科创芯片修复反弹。"
@@ -1999,7 +4602,7 @@
       "window_type": "防波动低吸",
       "related_sectors": [
         "宏观与利率汇率",
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "summary": "日本央行货币政策会议叠加A股月度期指交割，亚太市场流动性与套息交易容易引发盘中急跌急拉。",
@@ -2014,7 +4617,7 @@
       "impact": "high",
       "window_type": "政策窗口",
       "related_sectors": [
-        "高股息与银行红利",
+        "高股息与红利",
         "大消费",
         "宏观与利率汇率"
       ],
@@ -2031,7 +4634,7 @@
       "window_type": "内资定价",
       "related_sectors": [
         "大消费",
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "summary": "美股、欧股、港股休市，外资与北向扰动消失，A股完全进入内资游资与国内机构定价时间。",
@@ -2046,8 +4649,8 @@
       "impact": "medium",
       "window_type": "业绩前瞻",
       "related_sectors": [
-        "高股息与银行红利",
-        "AI算力与国产芯片",
+        "高股息与红利",
+        "AI算力与科技",
         "大宗商品与能源"
       ],
       "summary": "验证上游工业制造与中游装备盈利修复斜率，为年底业绩预告行情提供前瞻线索。",
@@ -2063,8 +4666,8 @@
       "window_type": "跨年调仓",
       "related_sectors": [
         "大消费",
-        "高股息与银行红利",
-        "AI算力与国产芯片"
+        "高股息与红利",
+        "AI算力与科技"
       ],
       "summary": "年末最后交易日叠加12月PMI，公募基金年度排名结算收官，跨年资金为2027年“春季躁动”调仓换股。",
       "game_strategy": "警惕年末排名股尾盘兑现；重点留意机构调仓加码的新年主线雏形。"
@@ -2078,8 +4681,8 @@
       "impact": "high",
       "window_type": "提前潜伏",
       "related_sectors": [
-        "AI算力与国产芯片",
-        "人形机器人与智能驾驶"
+        "AI算力与科技",
+        "汽车与机器人"
       ],
       "summary": "全球芯片、AI硬件、端侧设备与具身智能巨头集中剧透2027旗舰新品。",
       "game_strategy": "典型“提前1-2周潜伏、媒体日/开幕日防兑现”科技大事件，节前科技分歧低吸赔率高于开幕后追高。"
@@ -2093,8 +4696,8 @@
       "impact": "high",
       "window_type": "兑现/爆品切换",
       "related_sectors": [
-        "AI算力与国产芯片",
-        "人形机器人与智能驾驶",
+        "AI算力与科技",
+        "汽车与机器人",
         "大消费"
       ],
       "summary": "CES 60周年特别设立 CES Foundry 专区，聚焦 AI 硬件落地、量子计算、AI眼镜与人形机器人。",
@@ -2111,7 +4714,7 @@
       "related_sectors": [
         "宏观与利率汇率",
         "大宗商品与能源",
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "summary": "2027年首份美国非农就业与失业率报告，直接决定市场对1月27日美联储FOMC利率决议的押注概率。",
       "game_strategy": "周五晚间公布，周四/周五A股高位科技与贵金属容易提前降波避险，周一看结果应对。"
@@ -2126,7 +4729,7 @@
       "window_type": "基本面验证",
       "related_sectors": [
         "大消费",
-        "高股息与银行红利",
+        "高股息与红利",
         "宏观与利率汇率"
       ],
       "summary": "检验年底消费旺季物价温和回升情况与社融信贷投放节奏。",
@@ -2157,10 +4760,10 @@
       "impact": "high",
       "window_type": "风格切换排雷",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "大消费",
         "医药与创新药",
-        "高股息与银行红利"
+        "高股息与红利"
       ],
       "summary": "1月中下旬进入年报预告排雷高发期，纯题材无业绩小票面临估值回归，资金切向业绩预增线。",
       "game_strategy": "短线风格关键切换点！1月中旬起必须规避亏损/商誉雷纯概念票，向有业绩增速验证的主线中军靠拢。"
@@ -2175,7 +4778,7 @@
       "window_type": "开年定调",
       "related_sectors": [
         "大消费",
-        "高股息与银行红利",
+        "高股息与红利",
         "宏观与利率汇率"
       ],
       "summary": "2027年首次LPR报价叠加全年GDP与12月国民经济运行数据发布，决定春季躁动行情的宏观斜率。",
@@ -2193,7 +4796,7 @@
         "宏观与利率汇率",
         "大宗商品与能源",
         "港股与中概互联",
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "summary": "美联储2027年开年首场议息会议及主席新闻发布会，市场聚焦其对全年利率路径的最新定调。",
       "game_strategy": "会议前3个交易日全球权益市场通常缩量观望，决议靴子落地后往往迎来春节前红包行情窗口。"
@@ -2207,11 +4810,11 @@
       "impact": "high",
       "window_type": "排雷结束",
       "related_sectors": [
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "大消费",
         "医药与创新药"
       ],
-      "summary": "沪深主板/中小创年报业绩预告强制披露截止，业绩雷集中出清完毕，短线资金风险偏好往往显著回升。",
+      "summary": "年报业绩预告强制披露截止，业绩雷集中出清完毕，短线资金风险偏好往往显著回升。",
       "game_strategy": "1月31日业绩雷彻底落地后，往往是春节前后题材股与科技成长股情绪回暖的重要拐点。"
     },
     {
@@ -2240,7 +4843,7 @@
       "window_type": "假期催化",
       "related_sectors": [
         "大消费",
-        "AI算力与国产芯片",
+        "AI算力与科技",
         "港股与中概互联"
       ],
       "summary": "春节旅游人次、免税零售、电影票房以及假期海外AI/美股科技大事件将直接决定节后首周A股开盘主线。",
@@ -2257,23 +4860,43 @@
       "related_sectors": [
         "宏观与利率汇率",
         "大宗商品与能源",
-        "AI算力与国产芯片"
+        "AI算力与科技"
       ],
       "summary": "1月年度权重调整后的首份美国CPI报告，决定3月FOMC利率预期方向。",
       "game_strategy": "关注核心服务通胀环比变化，决定节后成长股估值扩张空间。"
     }
   ],
   "source_stats": {
-    "华尔街见闻·A股": {
+    "全市场涨停/炸板/跌停池": {
       "ok": true,
-      "count": 18,
+      "count": 78,
       "region": "domestic"
     },
-    "华尔街见闻·科技": {
+    "全市场行业与概念涨幅榜": {
+      "ok": true,
+      "count": 55,
+      "region": "domestic"
+    },
+    "全A成交额百亿中军榜": {
+      "ok": true,
+      "count": 60,
+      "region": "domestic"
+    },
+    "腾讯A股实时指数": {
+      "ok": true,
+      "count": 4,
+      "region": "domestic"
+    },
+    "华尔街见闻·A股": {
       "ok": false,
       "count": 0,
       "region": "domestic",
       "error": "The read operation timed out"
+    },
+    "华尔街见闻·科技": {
+      "ok": true,
+      "count": 12,
+      "region": "domestic"
     },
     "新浪财经滚动": {
       "ok": true,
@@ -2304,14 +4927,31 @@
       "ok": true,
       "count": 10,
       "region": "overseas"
-    },
-    "腾讯A股实时行情": {
-      "ok": true,
-      "count": 31,
-      "region": "domestic"
     }
   },
   "update_history": [
+    {
+      "time_cst": "2026-12-12 18:02:56 CST",
+      "trade_date": "2026-12-11",
+      "sources_ok": "11/12",
+      "zt_zb_dt": "57涨停 / 15炸 / 6跌停",
+      "news_count": 88,
+      "s_news_count": 8,
+      "turnover_trillion": 1.71,
+      "top_mainline": "旅游及景区 (81.1分)",
+      "cycle_phase": "分歧震荡期（聚焦主线）"
+    },
+    {
+      "time_cst": "2026-12-12 17:59:51 CST",
+      "trade_date": "2026-12-11",
+      "sources_ok": "11/12",
+      "zt_zb_dt": "57涨停 / 15炸 / 6跌停",
+      "news_count": 88,
+      "s_news_count": 8,
+      "turnover_trillion": 1.71,
+      "top_mainline": "旅游及景区 (72.2分)",
+      "cycle_phase": "无主线混沌期"
+    },
     {
       "time_cst": "2026-12-12 17:41:15 CST",
       "sources_ok": "8/9",
@@ -2329,11 +4969,11 @@
     },
     {
       "time": "12:00 CST",
-      "label": "午间监测 · 早盘分歧承接与资金异动"
+      "label": "午间监测 · 实时涨停池、炸板率与领涨板块"
     },
     {
       "time": "16:30 CST",
-      "label": "盘后复盘 · 五维真伪主线与龙头行情更新"
+      "label": "盘后复盘 · 全市场自动重算真伪主线与四大龙头梯队"
     },
     {
       "time": "22:30 CST",

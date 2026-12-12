@@ -1,10 +1,11 @@
-/* 主线雷达 · GitHub Pages Frontend Controller */
+/* 主线雷达 v2.0 · Full-Market Auto-Discovery Frontend Controller */
 
 const state = {
   data: null,
   selectedCode: null,
   verdictFilter: 'all',
   dragonFilters: { role: 'all', sector: 'all', q: '' },
+  poolTab: 'zt',
   newsFilters: { region: 'all', level: 'all', sector: 'all', q: '' },
   calFilters: { region: 'all', impact: 'all' },
 };
@@ -72,11 +73,23 @@ async function loadLiveData(showFeedback = false) {
     if (!state.selectedCode && state.data.sectors?.length) {
       state.selectedCode = state.data.sectors[0].code;
     }
+    populateDragonSectorOptions();
     renderAll();
-    if (showFeedback) showToast(`已刷新数据（更新于 ${state.data.updated_at_cst}）`);
+    if (showFeedback) showToast(`已刷新全市场数据（更新于 ${state.data.updated_at_cst}）`);
   } catch (err) {
     showToast(`数据加载失败：${err.message}`);
   }
+}
+
+function populateDragonSectorOptions() {
+  const sel = $('dragonSectorSelect');
+  const dragons = state.data?.dragon_stocks || [];
+  const uniqueSectors = [...new Set(dragons.map((d) => d.sector_name).filter(Boolean))];
+  const prev = sel.value || 'all';
+  sel.innerHTML = `<option value="all">全部行业/板块 (${dragons.length})</option>` +
+    uniqueSectors.map((s) => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
+  sel.value = uniqueSectors.includes(prev) ? prev : 'all';
+  state.dragonFilters.sector = sel.value;
 }
 
 function renderAll() {
@@ -84,25 +97,26 @@ function renderAll() {
   if (!d) return;
 
   $('updatedAtDisplay').textContent = d.updated_at_cst || '--';
+  $('tradeDateLabel').textContent = `数据交易日 ${d.trade_date || '--'} · 更新`;
   const snap = d.snapshot;
   if (snap) {
-    $('idxSh').textContent = snap.sh_index.toFixed(2);
+    $('idxSh').textContent = Number(snap.sh_index).toFixed(2);
     $('chgSh').textContent = fmtPct(snap.sh_change);
     $('chgSh').className = `tape-chg mono ${pctClass(snap.sh_change)}`;
-    $('idxSz').textContent = snap.sz_index.toFixed(2);
+    $('idxSz').textContent = Number(snap.sz_index).toFixed(2);
     $('chgSz').textContent = fmtPct(snap.sz_change);
     $('chgSz').className = `tape-chg mono ${pctClass(snap.sz_change)}`;
-    $('idxCyb').textContent = snap.cyb_index.toFixed(2);
+    $('idxCyb').textContent = Number(snap.cyb_index).toFixed(2);
     $('chgCyb').textContent = fmtPct(snap.cyb_change);
     $('chgCyb').className = `tape-chg mono ${pctClass(snap.cyb_change)}`;
-    $('idxKc50').textContent = snap.kc50_index.toFixed(2);
+    $('idxKc50').textContent = Number(snap.kc50_index).toFixed(2);
     $('chgKc50').textContent = fmtPct(snap.kc50_change);
     $('chgKc50').className = `tape-chg mono ${pctClass(snap.kc50_change)}`;
 
-    $('turnoverVal').textContent = `${snap.total_turnover_trillion.toFixed(2)} 万亿`;
-    $('turnoverDelta').textContent = `${snap.turnover_delta_bn >= 0 ? '放量+' : '缩量'}${snap.turnover_delta_bn}亿`;
-    $('limitUpVal').textContent = `${snap.limit_up_count} 家`;
-    $('brokenRateVal').textContent = `炸板率 ${snap.broken_board_rate}%`;
+    $('turnoverVal').textContent = `${Number(snap.total_turnover_trillion).toFixed(2)} 万亿`;
+    $('tradeDateVal').textContent = d.trade_date || '--';
+    $('limitUpVal').textContent = `${snap.limit_up_count} 涨停 / ${snap.limit_down_count || 0} 跌停`;
+    $('brokenRateVal').textContent = `炸板 ${snap.broken_count || 0} 家 (${snap.broken_board_rate}%)`;
     $('highestBoardVal').textContent = snap.highest_board;
     $('cyclePhaseVal').textContent = snap.cycle_phase;
     $('posCapVal').textContent = `建议≤${snap.max_position_pct}%`;
@@ -112,8 +126,15 @@ function renderAll() {
 
   const sectors = d.sectors || [];
   const dragons = d.dragon_stocks || [];
+  const pools = d.market_pools || { zt: [], zb: [], dt: [] };
+
   $('cntMainlines').textContent = sectors.length;
   $('cntDragons').textContent = dragons.length;
+  $('cntZtPool').textContent = pools.zt.length;
+  $('poolCntZt').textContent = pools.zt.length;
+  $('poolCntZb').textContent = pools.zb.length;
+  $('poolCntDt').textContent = pools.dt.length;
+
   $('sumTrue').textContent = sectors.filter((s) => s.verdict === 'TRUE_MAINLINE').length;
   $('sumWatch').textContent = sectors.filter((s) => s.verdict === 'WATCH_CANDIDATE').length;
   $('sumFake').textContent = sectors.filter((s) => s.verdict === 'FAKE_MAINLINE').length;
@@ -128,6 +149,7 @@ function renderAll() {
   renderSectorCards();
   renderSectorDetail();
   renderDragonMatrix();
+  renderMarketBoardsAndPools();
   renderNewsList();
   renderCalendar();
   renderCrawlerMonitor();
@@ -154,14 +176,14 @@ function renderSectorCards() {
       { k: '容量中军', v: sec.capital_capacity_score, m: 25 },
       { k: '梯队高切', v: sec.echelon_rotation_score, m: 20 },
       { k: '大盘共振', v: sec.index_resonance_score, m: 15 },
-      { k: '逻辑空间', v: sec.logic_ceiling_score, m: 15 },
+      { k: '逻辑热度', v: sec.logic_ceiling_score, m: 15 },
     ];
     return `
       <article class="sector-card ${sec.code === state.selectedCode ? 'selected' : ''}" data-code="${escapeHtml(sec.code)}">
         <div class="sector-card-top">
           <div>
             <h3 class="sector-name">${escapeHtml(sec.name)}</h3>
-            <div class="sector-stage">${escapeHtml(sec.stage)} · 活跃 ${sec.active_days} 日 · 分歧修复 ${sec.divergence_recoveries} 次</div>
+            <div class="sector-stage">${escapeHtml(sec.stage)} · 5日 <span class="mono ${pctClass(sec.change_d5)}">${fmtPct(sec.change_d5)}</span> · 涨股比 <span class="mono">${escapeHtml(sec.zgb || '--')}</span></div>
           </div>
           <div class="score-box">
             <span class="score-num mono" style="color:${vm.color}">${sec.total_score.toFixed(1)}</span>
@@ -169,10 +191,10 @@ function renderSectorCards() {
           </div>
         </div>
         <div class="sector-metrics">
-          <div class="metric-cell"><span>最新涨跌幅</span><strong class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</strong></div>
+          <div class="metric-cell"><span>当日涨跌</span><strong class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</strong></div>
           <div class="metric-cell"><span>成交额 / 占比</span><strong class="mono">${sec.turnover_bn}亿 (${sec.turnover_share}%)</strong></div>
-          <div class="metric-cell"><span>涨停家数</span><strong class="mono">${sec.limit_up_count} 家</strong></div>
-          <div class="metric-cell"><span>高度标杆</span><strong>${escapeHtml(sec.max_board_height)}</strong></div>
+          <div class="metric-cell"><span>实盘涨停</span><strong class="mono">${sec.limit_up_count} 家</strong></div>
+          <div class="metric-cell"><span>领涨标杆</span><strong>${escapeHtml(sec.max_board_height)}</strong></div>
         </div>
         <div class="mini-bars">
           ${dims.map((d) => `
@@ -228,7 +250,7 @@ function renderSectorDetail() {
     { label: '资金容量与中军共振', short: '容量中军', score: sec.capital_capacity_score, max: 25 },
     { label: '梯队完整与高低切', short: '梯队高切', score: sec.echelon_rotation_score, max: 20 },
     { label: '大盘共振与虹吸效应', short: '大盘共振', score: sec.index_resonance_score, max: 15 },
-    { label: '逻辑天花板与证伪周期', short: '逻辑天花板', score: sec.logic_ceiling_score, max: 15 },
+    { label: '逻辑天花板与催化热度', short: '逻辑热度', score: sec.logic_ceiling_score, max: 15 },
   ];
   const leaders = sec.leaders || {};
   const leaderEntries = [
@@ -242,7 +264,7 @@ function renderSectorDetail() {
     <div class="detail-header">
       <div>
         <h3>${escapeHtml(sec.name)}</h3>
-        <div class="sector-stage">${escapeHtml(sec.stage)} · 最新涨跌 <span class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</span></div>
+        <div class="sector-stage">${escapeHtml(sec.stage)} · 当日 <span class="mono ${pctClass(sec.daily_change)}">${fmtPct(sec.daily_change)}</span> · 5日 <span class="mono ${pctClass(sec.change_d5)}">${fmtPct(sec.change_d5)}</span> · 20日 <span class="mono ${pctClass(sec.change_d20)}">${fmtPct(sec.change_d20)}</span></div>
       </div>
       <div class="score-box">
         <span class="score-num mono" style="color:${vm.color}">${sec.total_score.toFixed(1)}<small style="font-size:12px;color:var(--ink-muted)">/100</small></span>
@@ -261,8 +283,8 @@ function renderSectorDetail() {
     </div>
     <div class="detail-section">
       <div class="section-head" style="margin-bottom:8px;">
-        <h4 style="margin:0;">四维龙头梯队（核心龙头 / 补涨龙 / 中军 / 穿越龙）</h4>
-        <button id="btnJumpDragons" class="btn btn-ghost btn-sm" type="button">查看全部龙头股 →</button>
+        <h4 style="margin:0;">自动识别四维龙头梯队</h4>
+        <button id="btnJumpDragons" class="btn btn-ghost btn-sm" type="button">查看全市场龙头矩阵 →</button>
       </div>
       <div class="leaders-grid">
         ${leaderEntries.map(({ role, cls, obj }) => `
@@ -271,23 +293,23 @@ function renderSectorDetail() {
             <div class="leader-name" style="margin-top:5px;">${escapeHtml(obj.name)} <span class="mono text-muted" style="font-size:11px">${escapeHtml(obj.code || '')}</span></div>
             ${obj.price > 0 ? `
               <div class="leader-quote-row mono">
-                <strong>¥${obj.price.toFixed(2)}</strong>
+                <strong>¥${Number(obj.price).toFixed(2)}</strong>
                 <span class="${pctClass(obj.pct)}"><strong>${fmtPct(obj.pct)}</strong></span>
-                <span class="text-muted">${obj.turnover_yi}亿</span>
+                <span class="text-muted">${obj.turnover_yi > 0 ? `${obj.turnover_yi}亿` : ''}</span>
               </div>` : ''}
             <div class="leader-tag" style="margin-top:3px;">${escapeHtml(obj.tag || '')}</div>
           </div>`).join('')}
       </div>
     </div>
     <div class="detail-section">
-      <h4>催化逻辑与自动研判依据</h4>
-      <p class="verdict-note"><strong>核心催化：</strong>${escapeHtml(sec.catalyst)}</p>
-      <p class="verdict-note"><strong>判定结论：</strong>${escapeHtml(sec.verdict_reason)}</p>
+      <h4>催化逻辑与全市场量化判定依据</h4>
+      <p class="verdict-note"><strong>新闻催化：</strong>${escapeHtml(sec.catalyst)}</p>
+      <p class="verdict-note"><strong>量化依据：</strong>${escapeHtml(sec.verdict_reason)}</p>
       <div class="action-box"><strong>操作预案：</strong>${escapeHtml(sec.action_guide)}</div>
       <div class="risk-box"><strong>风险警示：</strong>${escapeHtml(sec.risk_warning)}</div>
     </div>
     <div class="detail-section">
-      <h4>近期分歧与修复检验轨迹</h4>
+      <h4>多周期资金与盘面轨迹</h4>
       <ul class="div-log">
         ${(sec.divergence_log || []).map((it) => `<li><span class="div-date mono">${escapeHtml(it.date)}</span><span>${escapeHtml(it.event)}</span></li>`).join('')}
       </ul>
@@ -297,8 +319,9 @@ function renderSectorDetail() {
   const jumpBtn = $('btnJumpDragons');
   if (jumpBtn) {
     jumpBtn.addEventListener('click', () => {
-      state.dragonFilters.sector = sec.code === 'gold_commodities' ? 'all' : sec.code;
-      $('dragonSectorSelect').value = state.dragonFilters.sector;
+      state.dragonFilters.role = 'all';
+      state.dragonFilters.sector = 'all';
+      $('dragonSectorSelect').value = 'all';
       renderDragonMatrix();
       switchTab('dragons');
     });
@@ -309,7 +332,7 @@ function renderDragonMatrix() {
   const { role, sector, q } = state.dragonFilters;
   const items = (state.data?.dragon_stocks || []).filter((st) => {
     if (role !== 'all' && st.role !== role) return false;
-    if (sector !== 'all' && st.sector_code !== sector) return false;
+    if (sector !== 'all' && st.sector_name !== sector) return false;
     if (q) {
       const hay = `${st.name} ${st.code} ${st.sector_name} ${st.board_tag} ${st.logic}`.toLowerCase();
       if (!hay.includes(q.toLowerCase())) return false;
@@ -335,19 +358,77 @@ function renderDragonMatrix() {
             <span class="tag-pill ${roleTagClass(st.role)}">${escapeHtml(st.role_label)}</span>
             <span class="tag-pill tag-neutral">${escapeHtml(st.sector_name)}</span>
             <span class="tag-pill tag-neutral">${escapeHtml(st.board_tag)}</span>
+            ${st.fund_yi > 0 ? `<span class="tag-pill tag-neutral mono">封单 ${st.fund_yi}亿</span>` : ''}
           </div>
         </div>
         <div class="dragon-quote">
-          <div class="dragon-price mono">${st.price > 0 ? `¥${st.price.toFixed(2)}` : '--'}</div>
+          <div class="dragon-price mono">${st.price > 0 ? `¥${Number(st.price).toFixed(2)}` : '--'}</div>
           <div class="dragon-pct mono ${pctClass(st.pct)}">${fmtPct(st.pct)}</div>
-          <div class="dragon-turn mono">成交 ${st.turnover_yi} 亿</div>
+          <div class="dragon-turn mono">成交 ${st.turnover_yi}亿 · 换手 ${st.hs}%</div>
         </div>
       </div>
-      <p class="dragon-logic"><strong>角色定位：</strong>${escapeHtml(st.logic)}</p>
+      <p class="dragon-logic"><strong>自动识别依据：</strong>${escapeHtml(st.logic)}</p>
       <div class="action-box" style="margin:0;"><strong>短线应对：</strong>${escapeHtml(st.strategy)}</div>
       <div class="risk-box"><strong>风险警示：</strong>${escapeHtml(st.risk)}</div>
     </article>
   `).join('');
+}
+
+function renderMarketBoardsAndPools() {
+  const boards = state.data?.market_boards || { industry_top: [], concept_top: [] };
+  const renderRows = (arr) => arr.map((b) => `
+    <tr>
+      <td><strong>${escapeHtml(b.name)}</strong></td>
+      <td class="mono ${pctClass(b.zdf)}"><strong>${fmtPct(b.zdf)}</strong></td>
+      <td class="mono ${pctClass(b.zdf_d5)}">${fmtPct(b.zdf_d5)}</td>
+      <td class="mono ${pctClass(b.zdf_d20)}">${fmtPct(b.zdf_d20)}</td>
+      <td class="mono">${b.turnover_yi}</td>
+      <td class="mono">${escapeHtml(b.zgb)}</td>
+      <td>${escapeHtml(b.leader_name)} <span class="mono ${pctClass(b.leader_pct)}">${fmtPct(b.leader_pct)}</span></td>
+    </tr>`).join('');
+
+  $('hyRankBody').innerHTML = renderRows(boards.industry_top || []);
+  $('gnRankBody').innerHTML = renderRows(boards.concept_top || []);
+
+  const pools = state.data?.market_pools || { zt: [], zb: [], dt: [] };
+  const head = $('poolTableHead');
+  const body = $('poolTableBody');
+
+  if (state.poolTab === 'zt') {
+    head.innerHTML = `<tr><th>代码 / 名称</th><th>连板 / 几天几板</th><th>行业板块</th><th>现价 / 涨幅</th><th>首封时间</th><th>封单(亿)</th><th>成交(亿)</th><th>换手 / 炸板</th></tr>`;
+    body.innerHTML = (pools.zt || []).map((s) => `
+      <tr>
+        <td><strong>${escapeHtml(s.name)}</strong> <span class="mono text-muted">${escapeHtml(s.code)}</span></td>
+        <td><span class="tag-pill ${s.lbc >= 3 ? 'tag-up' : (s.days > s.ct && s.ct >= 3 ? 'tag-crossing' : 'tag-neutral')} mono">${s.lbc}连板 · ${s.days}天${s.ct}板</span></td>
+        <td>${escapeHtml(s.hybk)}</td>
+        <td class="mono">¥${s.price.toFixed(2)} <span class="text-up">${fmtPct(s.pct)}</span></td>
+        <td class="mono">${escapeHtml(s.fbt)}</td>
+        <td class="mono">${s.fund_yi}</td>
+        <td class="mono">${s.amount_yi}</td>
+        <td class="mono">${s.hs}% / ${s.zbc}次</td>
+      </tr>`).join('') || `<tr><td colspan="8" class="text-muted">暂无涨停数据</td></tr>`;
+  } else if (state.poolTab === 'zb') {
+    head.innerHTML = `<tr><th>代码 / 名称</th><th>行业板块</th><th>现价 / 涨幅</th><th>首封时间</th><th>炸板次数</th><th>成交(亿)</th></tr>`;
+    body.innerHTML = (pools.zb || []).map((s) => `
+      <tr>
+        <td><strong>${escapeHtml(s.name)}</strong> <span class="mono text-muted">${escapeHtml(s.code)}</span></td>
+        <td>${escapeHtml(s.hybk)}</td>
+        <td class="mono">¥${s.price.toFixed(2)} <span class="${pctClass(s.pct)}">${fmtPct(s.pct)}</span></td>
+        <td class="mono">${escapeHtml(s.fbt)}</td>
+        <td class="mono">${s.zbc} 次</td>
+        <td class="mono">${s.amount_yi}</td>
+      </tr>`).join('') || `<tr><td colspan="6" class="text-muted">暂无炸板数据</td></tr>`;
+  } else {
+    head.innerHTML = `<tr><th>代码 / 名称</th><th>行业板块</th><th>现价 / 跌幅</th><th>连续跌停天数</th><th>成交(亿)</th></tr>`;
+    body.innerHTML = (pools.dt || []).map((s) => `
+      <tr>
+        <td><strong>${escapeHtml(s.name)}</strong> <span class="mono text-muted">${escapeHtml(s.code)}</span></td>
+        <td>${escapeHtml(s.hybk)}</td>
+        <td class="mono">¥${s.price.toFixed(2)} <span class="text-down">${fmtPct(s.pct)}</span></td>
+        <td class="mono">${s.days} 天</td>
+        <td class="mono">${s.amount_yi}</td>
+      </tr>`).join('') || `<tr><td colspan="5" class="text-muted">当日无非ST跌停股</td></tr>`;
+  }
 }
 
 function updateSimulator() {
@@ -370,7 +451,7 @@ function updateSimulator() {
   } else if (total >= 75) {
     verdict = 'TRUE_MAINLINE'; label = '确认真主线';
     action = '围绕核心中军与辨识度龙头，在分歧回踩/弱转强时低吸承接，禁追高潮杂毛。';
-  } else if (total >= 55) {
+  } else if (total >= 58) {
     verdict = 'WATCH_CANDIDATE'; label = '潜在主线 / 分歧观察';
     action = '轻仓观察，等待放量与强分歧修复确认后再升级。';
   }
@@ -494,13 +575,14 @@ function renderCrawlerMonitor() {
     tbody.innerHTML = hist.length ? hist.map((h) => `
       <tr>
         <td class="mono">${escapeHtml(h.time_cst)}</td>
+        <td class="mono">${escapeHtml(h.trade_date || '--')}</td>
         <td><span class="tag-pill tag-up mono">${escapeHtml(h.sources_ok)}</span></td>
-        <td class="mono">${h.news_count} 条 / <strong>${h.s_news_count} S级</strong></td>
+        <td class="mono">${escapeHtml(h.zt_zb_dt || `${h.news_count}条`)}</td>
         <td class="mono">${Number(h.turnover_trillion || 0).toFixed(2)} 万亿</td>
         <td><strong>${escapeHtml(h.top_mainline)}</strong></td>
         <td>${escapeHtml(h.cycle_phase)}</td>
       </tr>
-    `).join('') : `<tr><td colspan="6" class="text-muted">暂无历史记录</td></tr>`;
+    `).join('') : `<tr><td colspan="7" class="text-muted">暂无历史记录</td></tr>`;
   }
 }
 
@@ -529,7 +611,6 @@ function bindEvents() {
     });
   });
 
-  // Dragon matrix filters
   $('dragonRoleFilter').querySelectorAll('.pill').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.dragonFilters.role = btn.dataset.role;
@@ -544,6 +625,14 @@ function bindEvents() {
   $('dragonSearchInput').addEventListener('input', (e) => {
     state.dragonFilters.q = e.target.value.trim();
     renderDragonMatrix();
+  });
+
+  $('poolTypeFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.poolTab = btn.dataset.pool;
+      $('poolTypeFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderMarketBoardsAndPools();
+    });
   });
 
   ['simD1', 'simD2', 'simD3', 'simD4', 'simD5'].forEach((id) => $(id).addEventListener('input', updateSimulator));

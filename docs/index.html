@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>主线雷达 · A股短线真伪主线研判与全球财经每日检索</title>
-  <meta name="description" content="A股短线情绪周期监测、五维真伪主线自动判定、国内外财经消息面与盘面反馈校验、未来30天重磅大事日历及每日定时自动检索。" />
+  <title>主线雷达 · A股全市场真伪主线研判与龙头自动识别</title>
+  <meta name="description" content="全市场实盘涨停池/炸板池/跌停池、行业与概念涨幅榜、自动识别主线核心龙头/补涨龙/穿越龙/容量中军、五维真伪主线判定与国内外每日财经自动检索。" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -13,13 +13,13 @@
       <div class="brand-block">
         <div class="brand-title-row">
           <h1 class="brand-title">主线雷达</h1>
-          <span class="brand-edition">A股短线研判终端</span>
+          <span class="brand-edition">全市场全自动换血版 v2.0</span>
         </div>
-        <p class="brand-subtitle">五维真伪主线自动判定 · 消息面与盘面反馈校验 · 未来30天大事前瞻 · 每日自动检索国内外财经</p>
+        <p class="brand-subtitle">全市场涨停池与板块涨幅榜 · 自动识别核心龙头/补涨/穿越/中军 · 国内外每日财经自动检索 · 未来大事日历</p>
       </div>
       <div class="masthead-actions">
         <div class="schedule-meta">
-          <span class="schedule-label">最近自动更新</span>
+          <span class="schedule-label" id="tradeDateLabel">最近自动更新</span>
           <strong class="mono" id="updatedAtDisplay">加载中...</strong>
         </div>
         <button id="btnReload" class="btn btn-primary" type="button">↻ 刷新最新数据</button>
@@ -55,15 +55,15 @@
       <div class="tape-item">
         <span class="tape-label">两市成交额</span>
         <span class="tape-val mono" id="turnoverVal">--</span>
-        <span class="tape-sub mono" id="turnoverDelta">--</span>
+        <span class="tape-sub mono" id="tradeDateVal">--</span>
       </div>
       <div class="tape-item">
-        <span class="tape-label">涨停 / 炸板率</span>
+        <span class="tape-label">实盘涨停 / 跌停</span>
         <span class="tape-val mono" id="limitUpVal">--</span>
         <span class="tape-sub mono" id="brokenRateVal">--</span>
       </div>
       <div class="tape-item">
-        <span class="tape-label">最高连板高度</span>
+        <span class="tape-label">全市场最高连板</span>
         <span class="tape-val" id="highestBoardVal">--</span>
       </div>
       <div class="tape-item tape-cycle">
@@ -84,14 +84,17 @@
       <button class="tab-btn" data-tab="dragons" type="button">
         核心龙头·补涨·中军·穿越龙 <span class="tab-count mono" id="cntDragons">0</span>
       </button>
+      <button class="tab-btn" data-tab="market" type="button">
+        涨停池 &amp; 板块涨幅榜 <span class="tab-count mono" id="cntZtPool">0</span>
+      </button>
       <button class="tab-btn" data-tab="news" type="button">
         国内外消息面 <span class="tab-count mono" id="cntNews">0</span>
       </button>
       <button class="tab-btn" data-tab="calendar" type="button">
-        未来一个月大事 <span class="tab-count mono" id="cntCalendar">0</span>
+        未来大事日历 <span class="tab-count mono" id="cntCalendar">0</span>
       </button>
       <button class="tab-btn" data-tab="crawler" type="button">
-        每日自动检索状态
+        自动更新监控
       </button>
     </div>
   </nav>
@@ -102,7 +105,7 @@
       <div class="discipline-banner">
         <div class="discipline-left">
           <span class="tag-pill tag-amber" id="cycleBadge">--</span>
-          <p class="discipline-text" id="disciplineTip">正在加载盘面情绪周期...</p>
+          <p class="discipline-text" id="disciplineTip">正在加载全市场情绪周期...</p>
         </div>
         <div class="summary-counters">
           <div class="mini-stat"><span class="mini-label">确认真主线</span><strong class="mono text-up" id="sumTrue">0</strong></div>
@@ -114,7 +117,7 @@
       <div class="mainline-layout">
         <div class="sector-list-col">
           <div class="section-head">
-            <h2>当前市场板块五维评分榜</h2>
+            <h2>全市场自动发现 · 五维主线评分榜</h2>
             <div class="filter-pills" id="verdictFilterGroup">
               <button class="pill active" data-verdict="all" type="button">全部</button>
               <button class="pill" data-verdict="TRUE_MAINLINE" type="button">真主线</button>
@@ -138,23 +141,23 @@
         <div class="sim-grid">
           <div class="sim-sliders">
             <div class="slider-row">
-              <div class="slider-meta"><label for="simD1">1. 抗分歧修复力 <span class="hint">分歧不死、炸板次日反包</span></label><span class="mono" id="valD1">20 / 25</span></div>
+              <div class="slider-meta"><label for="simD1">1. 抗分歧修复力 <span class="hint">5日/20日持续性 + 穿越反包</span></label><span class="mono" id="valD1">20 / 25</span></div>
               <input id="simD1" type="range" min="0" max="25" step="0.5" value="20" />
             </div>
             <div class="slider-row">
-              <div class="slider-meta"><label for="simD2">2. 资金容量与中军共振 <span class="hint">板块成交占比 + 机构大票趋势</span></label><span class="mono" id="valD2">19 / 25</span></div>
+              <div class="slider-meta"><label for="simD2">2. 资金容量与中军共振 <span class="hint">板块成交额 + 主力净流入</span></label><span class="mono" id="valD2">19 / 25</span></div>
               <input id="simD2" type="range" min="0" max="25" step="0.5" value="19" />
             </div>
             <div class="slider-row">
-              <div class="slider-meta"><label for="simD3">3. 梯队完整与高低切 <span class="hint">高标打高度 + 后排细分扩散</span></label><span class="mono" id="valD3">15 / 20</span></div>
+              <div class="slider-meta"><label for="simD3">3. 梯队完整与高低切 <span class="hint">涨停家数 + 涨股比 + 梯队分层</span></label><span class="mono" id="valD3">15 / 20</span></div>
               <input id="simD3" type="range" min="0" max="20" step="0.5" value="15" />
             </div>
             <div class="slider-row">
-              <div class="slider-meta"><label for="simD4">4. 大盘共振与虹吸效应 <span class="hint">逆势抗跌、顺势领涨抽血</span></label><span class="mono" id="valD4">11 / 15</span></div>
+              <div class="slider-meta"><label for="simD4">4. 大盘共振与虹吸效应 <span class="hint">相对沪指超额 + 成交占比</span></label><span class="mono" id="valD4">11 / 15</span></div>
               <input id="simD4" type="range" min="0" max="15" step="0.5" value="11" />
             </div>
             <div class="slider-row">
-              <div class="slider-meta"><label for="simD5">5. 逻辑天花板与证伪周期 <span class="hint">大级别政策/产业叙事空间</span></label><span class="mono" id="valD5">12 / 15</span></div>
+              <div class="slider-meta"><label for="simD5">5. 逻辑天花板与催化热度 <span class="hint">24h S/A级催化 + 20日资金认可</span></label><span class="mono" id="valD5">12 / 15</span></div>
               <input id="simD5" type="range" min="0" max="15" step="0.5" value="12" />
             </div>
           </div>
@@ -174,24 +177,24 @@
       </section>
     </section>
 
-    <!-- TAB 2: 核心龙头 / 补涨龙 / 中军 / 穿越龙 -->
+    <!-- TAB 2: 核心龙头 / 穿越龙 / 补涨龙 / 容量中军 -->
     <section id="panel-dragons" class="tab-panel">
       <div class="role-guide-grid">
         <div class="role-guide-card">
           <div class="role-guide-top"><span class="tag-pill tag-up">主线核心龙头</span><strong class="mono" id="cntRoleCore">0</strong></div>
-          <p>板块最高身位与情绪总锚，只做首次强分歧换手或用它判断全板块强弱。</p>
+          <p>全市场涨停池自动提取最高连板总龙头与前排高标，作为全板块情绪总开关。</p>
         </div>
         <div class="role-guide-card">
           <div class="role-guide-top"><span class="tag-pill tag-crossing">穿越龙</span><strong class="mono" id="cntRoleCross">0</strong></div>
-          <p>老周期退潮日抗跌反包、横跨新旧周期的超级活口，辨识度与弹性兼具。</p>
+          <p>自动识别“天数 &gt; 板数 ≥ 3”的跨日反包活口（经历分歧断板不死、重新封板）。</p>
         </div>
         <div class="role-guide-card">
           <div class="role-guide-top"><span class="tag-pill tag-amber">补涨龙</span><strong class="mono" id="cntRoleCatch">0</strong></div>
-          <p>总龙头一字买不到后承接高低切的低位新龙，看身位优势与同梯队 PK。</p>
+          <p>自动识别低于总龙头身位的 2~3 连板早封/大封单接力先锋，承接高低切资金。</p>
         </div>
         <div class="role-guide-card">
           <div class="role-guide-top"><span class="tag-pill tag-zhongjun">容量中军</span><strong class="mono" id="cntRoleZj">0</strong></div>
-          <p>机构与大资金进出主战场（几十亿~两百亿成交），中军不倒则主线不灭。</p>
+          <p>从全 A 成交额榜前 60 自动筛出“流通市值 ≥150亿 + 成交 ≥30亿”的机构主战场。</p>
         </div>
       </div>
 
@@ -206,25 +209,88 @@
           </div>
         </div>
         <div class="toolbar-group">
-          <select id="dragonSectorSelect" class="select-input" aria-label="按主线筛选">
-            <option value="all">全部主线板块</option>
-            <option value="consumption">大消费</option>
-            <option value="ai_compute_chip">AI算力与量子科技</option>
-            <option value="high_dividend">高股息与银行红利</option>
-            <option value="biopharma">医药与创新药</option>
-            <option value="auto_robotics">智能汽车与人形机器人</option>
+          <select id="dragonSectorSelect" class="select-input" aria-label="按行业筛选">
+            <option value="all">全部行业/板块</option>
           </select>
-          <input id="dragonSearchInput" class="search-input" type="search" placeholder="搜股票名、代码或逻辑..." />
+          <input id="dragonSearchInput" class="search-input" type="search" placeholder="搜股票名、代码、行业或连板..." />
         </div>
       </div>
 
       <div class="dragon-grid" id="dragonGrid"></div>
     </section>
 
-    <!-- TAB 2: 国内外消息面 -->
+    <!-- TAB 3: 全市场涨停池 & 板块涨幅榜 -->
+    <section id="panel-market" class="tab-panel">
+      <div class="crawler-grid">
+        <div class="card">
+          <div class="section-head">
+            <h2>全市场行业板块涨幅榜 Top 15</h2>
+            <span class="tag-pill tag-up">实盘实时</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>行业</th>
+                  <th>当日</th>
+                  <th>5日</th>
+                  <th>20日</th>
+                  <th>成交(亿)</th>
+                  <th>涨股比</th>
+                  <th>领涨股</th>
+                </tr>
+              </thead>
+              <tbody id="hyRankBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2>全市场概念题材涨幅榜 Top 15</h2>
+            <span class="tag-pill tag-amber">实盘实时</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>概念</th>
+                  <th>当日</th>
+                  <th>5日</th>
+                  <th>20日</th>
+                  <th>成交(亿)</th>
+                  <th>涨股比</th>
+                  <th>领涨股</th>
+                </tr>
+              </thead>
+              <tbody id="gnRankBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
+        <div class="section-head">
+          <h2>全市场实盘涨停 / 炸板 / 跌停池（每日全自动换血）</h2>
+          <div class="filter-pills" id="poolTypeFilter">
+            <button class="pill active" data-pool="zt" type="button">涨停池 (<span id="poolCntZt">0</span>)</button>
+            <button class="pill" data-pool="zb" type="button">炸板池 (<span id="poolCntZb">0</span>)</button>
+            <button class="pill" data-pool="dt" type="button">跌停警示 (<span id="poolCntDt">0</span>)</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead id="poolTableHead"></thead>
+            <tbody id="poolTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: 国内外消息面 -->
     <section id="panel-news" class="tab-panel">
       <div class="news-principle-bar">
-        <strong>消息面铁律：</strong>短线用消息拼的不是比量化快 1 秒，而是<strong>筛选 S/A 级明牌大催化 + 次日用盘面资金反馈做验证</strong>（好消息高开低走直接放弃）。
+        <strong>消息面铁律：</strong>短线用消息拼的不是比量化快 1 秒，而是<strong>筛选 S/A 级明牌大催化 + 次日用全市场涨停池与盘面资金反馈做验证</strong>。
       </div>
       <div class="toolbar">
         <div class="toolbar-group">
@@ -244,10 +310,10 @@
           <select id="newsSectorSelect" class="select-input" aria-label="按板块筛选">
             <option value="all">全部关联板块</option>
             <option value="大消费">大消费</option>
-            <option value="AI算力与国产芯片">AI算力与国产芯片</option>
-            <option value="高股息与银行红利">高股息与银行红利</option>
+            <option value="AI算力与科技">AI算力与科技</option>
+            <option value="高股息与红利">高股息与红利</option>
             <option value="医药与创新药">医药与创新药</option>
-            <option value="人形机器人与智能驾驶">人形机器人与智能驾驶</option>
+            <option value="汽车与机器人">汽车与机器人</option>
             <option value="宏观与利率汇率">宏观与利率汇率</option>
             <option value="大宗商品与能源">大宗商品与能源</option>
             <option value="港股与中概互联">港股与中概互联</option>
@@ -258,7 +324,7 @@
       <div class="news-list" id="newsList"></div>
     </section>
 
-    <!-- TAB 3: 未来一个月大事 -->
+    <!-- TAB 5: 未来大事日历 -->
     <section id="panel-calendar" class="tab-panel">
       <div class="toolbar">
         <div class="toolbar-group">
@@ -273,12 +339,12 @@
             <button class="pill" data-impact="medium" type="button">中影响事件</button>
           </div>
         </div>
-        <div class="cal-legend">倒计时实时按当日自动计算 · 覆盖未来 45 天关键博弈节点</div>
+        <div class="cal-legend">倒计时实时按当日自动计算 · 覆盖至 2027 年 2 月关键博弈节点</div>
       </div>
       <div class="calendar-timeline" id="calendarTimeline"></div>
     </section>
 
-    <!-- TAB 4: 每日自动检索状态 -->
+    <!-- TAB 6: 自动更新监控 -->
     <section id="panel-crawler" class="tab-panel">
       <div class="crawler-grid">
         <div class="card">
@@ -286,7 +352,7 @@
             <h2>云端每日自动检索时间表</h2>
             <span class="tag-pill tag-up">GitHub Actions 自动运行</span>
           </div>
-          <p class="section-sub">由 GitHub Actions 云端定时任务每天 4 个时段自动抓取国内外 9 大财经信源并更新网站数据，无需人工值守。</p>
+          <p class="section-sub">由 GitHub Actions 云端定时任务每天 4 个时段自动拉取全市场涨停池、行业/概念涨幅榜、成交额榜及国内外 8 大财经新闻源，自动重算真伪主线与四大龙头角色。</p>
           <div class="window-list" id="scheduleWindowsList"></div>
           <div style="margin-top:14px;">
             <a href="https://github.com/mayunlong329-sketch/zhuxian-radar/actions" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">打开 Actions 后台 / 手动立即运行 ↗</a>
@@ -294,7 +360,7 @@
         </div>
         <div class="card">
           <div class="section-head">
-            <h2>9 大国内外信源最新抓取状态</h2>
+            <h2>12 大国内外行情与资讯信源状态</h2>
           </div>
           <div class="source-grid" id="sourceHealthGrid"></div>
         </div>
@@ -310,8 +376,9 @@
             <thead>
               <tr>
                 <th>更新时间 (CST)</th>
+                <th>数据交易日</th>
                 <th>信源连通</th>
-                <th>抓取资讯 / S级</th>
+                <th>涨停 / 炸板 / 跌停</th>
                 <th>两市成交</th>
                 <th>当日第一主线</th>
                 <th>情绪周期</th>
@@ -326,8 +393,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>主线雷达 · A股短线真伪主线研判与全球财经自动检索</span>
-      <span>信源：华尔街见闻、新浪财经、腾讯行情、CNBC、WSJ、BBC、Investing.com · 仅供复盘研究，不构成投资建议</span>
+      <span>主线雷达 v2.0 · 全市场实盘涨停池、板块涨幅榜与四大龙头自动识别终端</span>
+      <span>信源：东方财富涨停池、腾讯板块/成交额/指数行情、华尔街见闻、新浪财经、CNBC、WSJ、BBC、Investing.com · 仅供复盘研究，不构成投资建议</span>
     </div>
   </footer>
 
