@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-12 17:05:34 CST",
+  "updated_at_cst": "2026-12-12 17:23:00 CST",
   "snapshot": {
     "sh_index": 3629.1,
     "sh_change": -0.65,
@@ -40,24 +40,41 @@
       "verdict_label": "确认真主线",
       "stage": "主升分歧换手 · 逆势领涨",
       "leaders": {
-        "dragon": {
+        "core_dragon": {
           "name": "西安饮食",
           "code": "000721",
-          "tag": "8天6板 · 最高情绪标杆"
+          "tag": "8天6板 · 绝对高度总龙头",
+          "price": 9.14,
+          "pct": 9.99,
+          "turnover_yi": 1.37
+        },
+        "catchup_dragon": {
+          "name": "峨眉山A",
+          "code": "000888",
+          "tag": "3连板（一鸣食品/南宁百货4天3板）",
+          "price": 14.42,
+          "pct": 9.99,
+          "turnover_yi": 2.53
         },
         "zhongjun": {
           "name": "贵州茅台",
           "code": "600519",
-          "tag": "午后拉升创半年新高 · 机构中军"
+          "tag": "创半年新高 · 机构容量中军",
+          "price": 1542.0,
+          "pct": 1.08,
+          "turnover_yi": 76.31
         },
-        "补涨": {
-          "name": "商超 / 零售 / 冰雪旅游",
-          "code": "细分扩散",
-          "tag": "元旦春节旺季高频高低切"
+        "crossing_dragon": {
+          "name": "长虹美菱",
+          "code": "000521",
+          "tag": "6天5板反包 · 消费+量子穿越龙（另有好当家）",
+          "price": 7.0,
+          "pct": 10.06,
+          "turnover_yi": 17.58
         }
       },
       "catalyst": "中央经济工作会议把“实施扩大内需战略”摆在首位 + 元旦春节消费旺季临近，机构与游资双向共振。",
-      "verdict_reason": "连续经历盘中分歧均能迅速反包修复；既有高标连板打高度，又有茅台等权重中军创阶段新高，五大维度全面达标。",
+      "verdict_reason": "连续经历盘中分歧均能迅速反包修复；既有西安饮食8天6板打高度，又有茅台等权重中军创阶段新高、峨眉山A/一鸣食品梯队补涨、长虹美菱/好当家跨周期穿越，五大维度全面达标。",
       "action_guide": "围绕板块核心中军与辨识度龙头，在分歧回踩/弱转强时低吸承接，严禁一致高潮追后排杂毛。",
       "risk_warning": "高标连板积累较大获利盘，谨防一致高潮后的剧烈分歧。",
       "divergence_log": [
@@ -71,18 +88,18 @@
         },
         {
           "date": "12-11",
-          "event": "芯片大跌拖累早盘，大消费逆势领涨完成二次抗分歧确认"
+          "event": "芯片大跌拖累早盘，大消费逆势领涨，峨眉山A/一鸣食品/好当家梯队全面开花"
         }
       ]
     },
     {
       "code": "ai_compute_chip",
-      "name": "AI算力与国产芯片（CPO / 端侧AI / 半导体）",
+      "name": "AI算力与国产芯片（CPO / 量子科技 / 半导体）",
       "daily_change": -3.59,
       "turnover_bn": 248.2,
       "turnover_share": 14.5,
       "limit_up_count": 6,
-      "max_board_height": "算力趋势核心",
+      "max_board_height": "东信和平 7天4板",
       "active_days": 14,
       "divergence_recoveries": 2,
       "anti_divergence_score": 15.0,
@@ -95,26 +112,43 @@
       "verdict_label": "确认真主线",
       "stage": "强分歧洗盘 · 观察修复",
       "leaders": {
-        "dragon": {
-          "name": "AI大模型 / 应用映射",
-          "code": "港股MiniMax/DeepSeek",
-          "tag": "事件催化密集"
+        "core_dragon": {
+          "name": "东信和平",
+          "code": "002017",
+          "tag": "7天4板/3连板 · 量子科技逆势活口龙头",
+          "price": 17.38,
+          "pct": 10.0,
+          "turnover_yi": 13.39
+        },
+        "catchup_dragon": {
+          "name": "电子城",
+          "code": "600658",
+          "tag": "2连板（电科网安放量创阶段新高）",
+          "price": 4.0,
+          "pct": 9.89,
+          "turnover_yi": 3.02
         },
         "zhongjun": {
-          "name": "科创芯片ETF / 光模块中军",
-          "code": "588200",
-          "tag": "两市成交占比14.5%第一赛道"
+          "name": "中际旭创",
+          "code": "300308",
+          "tag": "两市第一成交198亿 · 逆势翻红定海神针",
+          "price": 416.75,
+          "pct": 0.77,
+          "turnover_yi": 197.9
         },
-        "补涨": {
-          "name": "CES 2027 端侧AI / 量子计算",
-          "code": "提前潜伏",
-          "tag": "1月6日CES 60周年预期"
+        "crossing_dragon": {
+          "name": "荣联科技",
+          "code": "002642",
+          "tag": "前期10天7板 · 退潮日逆势翻红穿越活口",
+          "price": 14.22,
+          "pct": 1.5,
+          "turnover_yi": 45.11
         }
       },
       "catalyst": "海南推出算力券补贴 + OpenAI设立中国大陆子公司 + DeepSeek上市传闻 + 1月初CES 2027重磅聚焦AI与量子计算。",
-      "verdict_reason": "资金容量与逻辑天花板为全市场最高，但科创50跌2.82%正处强分歧节点；若1-2日内放量反包修复，将与大消费构成跨年双主线。",
-      "action_guide": "轻仓观察核心中军，等待放量止跌/弱转强信号再加仓，不在杀跌惯性中盲目抄底。",
-      "risk_warning": "美联储偏鹰压制全球高估值科技股，谨防缩量阴跌拖累情绪。",
+      "verdict_reason": "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），但科创50跌2.82%正处强分歧节点；若1-2日内放量反包修复，将与大消费构成跨年双主线。",
+      "action_guide": "轻仓观察中际旭创/寒武纪等百亿中军与东信和平活口表现，等待放量弱转强信号再加仓，不在杀跌惯性中抄底。",
+      "risk_warning": "老周期高标（捷荣技术、华胜天成等）正在退潮释放风险，切忌接老龙头飞刀。",
       "divergence_log": [
         {
           "date": "12-03",
@@ -126,7 +160,7 @@
         },
         {
           "date": "12-11",
-          "event": "科创50跌2.82%、芯片链低迷，进入关键抗分歧检验期"
+          "event": "科创50跌2.82%，但中际旭创逆势收红、东信和平3连板保留火种"
         }
       ]
     },
@@ -150,20 +184,37 @@
       "verdict_label": "潜在主线 / 分歧观察",
       "stage": "防守趋势线 · 中期分红兑付",
       "leaders": {
-        "dragon": {
-          "name": "国有四大行中期分红",
-          "code": "601398/601939",
-          "tag": "12月分红集中兑付高峰"
+        "core_dragon": {
+          "name": "长江电力",
+          "code": "600900",
+          "tag": "红利资产趋势领涨标杆",
+          "price": 30.64,
+          "pct": 1.12,
+          "turnover_yi": 47.71
+        },
+        "catchup_dragon": {
+          "name": "建设银行",
+          "code": "601939",
+          "tag": "12月半年度分红派息补涨",
+          "price": 0.0,
+          "pct": 0.0,
+          "turnover_yi": 0.0
         },
         "zhongjun": {
-          "name": "银行ETF / 红利ETF",
-          "code": "512800",
-          "tag": "成长股大跌日逆势收红"
+          "name": "工商银行",
+          "code": "601398",
+          "tag": "国有大行护盘核心中军",
+          "price": 8.93,
+          "pct": 0.11,
+          "turnover_yi": 33.93
         },
-        "补涨": {
-          "name": "水电 / 煤炭 / 公用事业",
-          "code": "低波防守",
-          "tag": "险资年末底仓配置"
+        "crossing_dragon": {
+          "name": "无短线连板穿越龙",
+          "code": "--",
+          "tag": "防守型配置板块，以机构趋势为主",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
         }
       },
       "catalyst": "12月A股银行迎中期分红集中兑付高峰 + 会议重提26个“稳”。",
@@ -177,7 +228,7 @@
         },
         {
           "date": "12-11",
-          "event": "科技大跌日银行ETF逆势翻红托底指数"
+          "event": "科技大跌日银行ETF与长江电力逆势翻红托底指数"
         }
       ]
     },
@@ -201,20 +252,37 @@
       "verdict_label": "潜在主线 / 分歧观察",
       "stage": "事件催化发酵 · 待放量",
       "leaders": {
-        "dragon": {
-          "name": "港股宝济药业-B映射",
-          "code": "港股通催化",
-          "tag": "盘中暴涨超40%示范效应"
+        "core_dragon": {
+          "name": "宝济药业-B（港股通映射）",
+          "code": "港股催化",
+          "tag": "单日盘中暴涨超40%带动A股回流",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
+        },
+        "catchup_dragon": {
+          "name": "信立泰",
+          "code": "002294",
+          "tag": "创新药低位逆势补涨",
+          "price": 0.0,
+          "pct": 0.0,
+          "turnover_yi": 0.0
         },
         "zhongjun": {
-          "name": "医疗ETF / 头部创新药",
-          "code": "512170",
-          "tag": "逆势收红+0.30%"
+          "name": "恒瑞医药",
+          "code": "600276",
+          "tag": "A股创新药核心容量中军",
+          "price": 48.65,
+          "pct": -0.27,
+          "turnover_yi": 16.63
         },
-        "补涨": {
-          "name": "CXO / 低位中药",
-          "code": "低位轮动",
-          "tag": "估值处于低位区间"
+        "crossing_dragon": {
+          "name": "暂未跑出穿越龙",
+          "code": "--",
+          "tag": "成交占比偏低，观察放量持续性",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
         }
       },
       "catalyst": "港股通生物制药重大合作公告引发暴涨示范效应，叠加年底防御属性，资金试探性回流医药。",
@@ -248,20 +316,37 @@
       "verdict_label": "伪主线 / 轮动支线",
       "stage": "轮动支线 · 等待CES催化",
       "leaders": {
-        "dragon": {
-          "name": "汽车零部件低位首板",
-          "code": "轮动为主",
-          "tag": "缺乏持续连板核心"
+        "core_dragon": {
+          "name": "缺连续高标龙头",
+          "code": "--",
+          "tag": "以零散首板轮动为主",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
+        },
+        "catchup_dragon": {
+          "name": "三花智控",
+          "code": "002050",
+          "tag": "人形机器人执行器核心弹性标",
+          "price": 0.0,
+          "pct": 0.0,
+          "turnover_yi": 0.0
         },
         "zhongjun": {
-          "name": "新能源车ETF / 机器人ETF",
-          "code": "515030",
-          "tag": "缩量横盘震荡"
+          "name": "比亚迪",
+          "code": "002594",
+          "tag": "整车与智驾核心容量中军",
+          "price": 73.36,
+          "pct": 0.92,
+          "turnover_yi": 24.21
         },
-        "补涨": {
-          "name": "丝杠 / 减速器 / 智驾",
-          "code": "脉冲轮动",
-          "tag": "受消息面驱动明显"
+        "crossing_dragon": {
+          "name": "无穿越龙",
+          "code": "--",
+          "tag": "轮动支线尚未形成跨周期合力",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
         }
       },
       "catalyst": "港股汽车股走强 + 1月初CES 2027具身智能与智驾展品预期。",
@@ -295,20 +380,37 @@
       "verdict_label": "伪主线 / 轮动支线",
       "stage": "情绪退潮 · 利率压制",
       "leaders": {
-        "dragon": {
-          "name": "无连板龙头",
+        "core_dragon": {
+          "name": "无涨停龙头",
           "code": "--",
-          "tag": "板块普跌无涨停"
+          "tag": "板块普跌无活口",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
+        },
+        "catchup_dragon": {
+          "name": "无补涨",
+          "code": "--",
+          "tag": "避险资源同步承压",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
         },
         "zhongjun": {
-          "name": "黄金ETF",
-          "code": "518880",
-          "tag": "单日重挫-3.06%"
+          "name": "紫金矿业",
+          "code": "601899",
+          "tag": "有色黄金核心权重中军",
+          "price": 0.0,
+          "pct": 0.0,
+          "turnover_yi": 0.0
         },
-        "补涨": {
-          "name": "原油 / 铜铝有色",
-          "code": "跟跌",
-          "tag": "美元走强与油价新低压制"
+        "crossing_dragon": {
+          "name": "无穿越龙",
+          "code": "--",
+          "tag": "受美联储鹰派利率压制",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0
         }
       },
       "catalyst": "美联储偏鹰利率信号推升美元，压制国际金价与A股贵金属板块。",
@@ -327,14 +429,350 @@
       ]
     }
   ],
+  "dragon_stocks": [
+    {
+      "symbol": "sz000721",
+      "code": "000721",
+      "name": "西安饮食",
+      "role": "core_dragon",
+      "role_label": "主线核心龙头",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "8天6板 · 一字加速",
+      "logic": "大消费绝对高度标杆与全市场最高情绪锚，连续抗住早盘指数下杀并一字封死。",
+      "strategy": "作为大消费情绪风向标观察；一字加速阶段不盲目顶板，盯紧首次爆量分歧换手承接或用来指导板块内补涨。",
+      "risk": "高标加速后一旦放量断板容易引发大消费后排剧烈分歧。",
+      "price": 9.14,
+      "pct": 9.99,
+      "turnover_yi": 1.37
+    },
+    {
+      "symbol": "sz002017",
+      "code": "002017",
+      "name": "东信和平",
+      "role": "core_dragon",
+      "role_label": "主线核心龙头",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与量子科技",
+      "board_tag": "7天4板 · 3连板",
+      "logic": "科技芯片普跌背景下逆势晋级 3 连板的量子科技+算力安全领涨核心，与长虹美菱形成双核带动。",
+      "strategy": "科技线情绪修复风向标；若次日维持高换手强承接，将带动算力与量子细分回流。",
+      "risk": "若科创50继续弱势下探，谨防高位科技活口补跌。",
+      "price": 17.38,
+      "pct": 10.0,
+      "turnover_yi": 13.39
+    },
+    {
+      "symbol": "sz000521",
+      "code": "000521",
+      "name": "长虹美菱",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费 / 量子科技",
+      "board_tag": "6天5板 · 反包涨停",
+      "logic": "兼具“家电消费+量子科技”双主线基因，在老周期高位股退潮日反包涨停，完美穿越科技分歧与消费主升双周期。",
+      "strategy": "典型跨周期穿越龙，适合在盘中强分歧回踩均线时观察承接，博弈换手晋级或二波趋势。",
+      "risk": "6天5板已积累较多获利盘，切忌次日无量大幅高开接力。",
+      "price": 7.0,
+      "pct": 10.06,
+      "turnover_yi": 17.58
+    },
+    {
+      "symbol": "sh600467",
+      "code": "600467",
+      "name": "好当家",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "4天3板 · 跨月穿越",
+      "logic": "从11月底水产人气周期（11天7板）回调充分换手后，在12月大消费主线再度走出4天3板，成交15亿+具备大资金容纳度。",
+      "strategy": "老周期人气辨识度极高，属于“分歧转一致”的经典穿越品种；观察放量换手后的承接力度。",
+      "risk": "同属前期水产线的东方海洋已出现跳水跌停，需警惕板块内高切低联动风险。",
+      "price": 3.82,
+      "pct": 10.09,
+      "turnover_yi": 15.47
+    },
+    {
+      "symbol": "sz002642",
+      "code": "002642",
+      "name": "荣联科技",
+      "role": "crossing_dragon",
+      "role_label": "穿越龙",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与国产芯片",
+      "board_tag": "前期10天7板 · 逆势翻红",
+      "logic": "上轮算力周期高标，在捷荣技术跌停、华胜天成大跌9%的退潮日里依然逆势收红+1.5%且维持45亿成交，展现强筹码韧性。",
+      "strategy": "作为算力老周期修复活口观察，只有当科技主线整体放量回流时才具备二波反抽价值。",
+      "risk": "处于前期筹码密集区，若科技板块继续缩量调整则易随大势回落。",
+      "price": 14.22,
+      "pct": 1.5,
+      "turnover_yi": 45.11
+    },
+    {
+      "symbol": "sz000888",
+      "code": "000888",
+      "name": "峨眉山A",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "3连板 · 旅游补涨龙",
+      "logic": "在西安饮食一字买不到之后，资金围绕元旦春节冰雪文旅逻辑打造的最强3连板身位补涨龙。",
+      "strategy": "紧跟西安饮食情绪锚；若西安饮食继续强势，峨眉山A具备低位换手接力空间，优先分歧换手买点。",
+      "risk": "3进4为连板分水岭，若前排总龙头炸板则中位补涨最先承压。",
+      "price": 14.42,
+      "pct": 9.99,
+      "turnover_yi": 2.53
+    },
+    {
+      "symbol": "sh605179",
+      "code": "605179",
+      "name": "一鸣食品",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "4天3板 · 食品乳业补涨",
+      "logic": "乳业+新零售细分人气补涨龙，承接大消费内部由餐饮向食品零售扩散的高低切资金。",
+      "strategy": "盯紧早盘竞价强度与同身位（南宁百货、百洋股份）PK结果，去弱留强。",
+      "risk": "同身位4天3板标的偏多，容易出现淘汰赛分化。",
+      "price": 23.71,
+      "pct": 10.02,
+      "turnover_yi": 4.04
+    },
+    {
+      "symbol": "sh600712",
+      "code": "600712",
+      "name": "南宁百货",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "4天3板 · 商超百货补涨",
+      "logic": "低价商超百货辨识度老面孔，叠加扩内需零售催化走出4天3板，筹码结构轻盈。",
+      "strategy": "低价+零售情绪补涨定位，只做弱转强确认，不追盘中无承接脉冲。",
+      "risk": "纯情绪补涨属性偏重，一旦零售分支退潮回撤速度快。",
+      "price": 5.12,
+      "pct": 10.11,
+      "turnover_yi": 3.54
+    },
+    {
+      "symbol": "sz000978",
+      "code": "000978",
+      "name": "桂林旅游",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "2连板 · 低位文旅接力",
+      "logic": "旅游细分低位2连板补涨，成交近10亿换手充分，承接峨眉山A身位下方的低吸与接力资金。",
+      "strategy": "低位身位优势明显，适合板块分歧日观察能否逆势弱转强晋级3板。",
+      "risk": "属于后排梯队，需前排旅游龙头继续打开空间。",
+      "price": 7.47,
+      "pct": 10.01,
+      "turnover_yi": 9.46
+    },
+    {
+      "symbol": "sh600658",
+      "code": "600658",
+      "name": "电子城",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与量子科技",
+      "board_tag": "2连板 · 量子科技低位补涨",
+      "logic": "低价+量子科技/算力园区低位2连板补涨，在东信和平与长虹美菱打出高度后承担低位补涨角色。",
+      "strategy": "观察是否与东信和平形成梯队联动，仅限轻仓试错。",
+      "risk": "若量子科技分支一日游熄火，低位2板次日易无溢价。",
+      "price": 4.0,
+      "pct": 9.89,
+      "turnover_yi": 3.02
+    },
+    {
+      "symbol": "sz002268",
+      "code": "002268",
+      "name": "电科网安",
+      "role": "catchup_dragon",
+      "role_label": "补涨龙",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与量子科技",
+      "board_tag": "放量趋势新高 · 31亿成交",
+      "logic": "央企网安+量子密码趋势补涨标的，在科创大跌日放量逆势走强并创阶段新高。",
+      "strategy": "偏趋势容量型补涨，适合沿5日线分歧低吸而非追高打板。",
+      "risk": "上方存在历史套牢区，量能萎缩时易回踩均线。",
+      "price": 24.58,
+      "pct": 5.04,
+      "turnover_yi": 31.88
+    },
+    {
+      "symbol": "sh600519",
+      "code": "600519",
+      "name": "贵州茅台",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "创半年新高 · 76亿成交",
+      "logic": "大消费核心定海神针与机构锚，午后放量拉升触及半年新高，确立了大消费不是小票自娱自乐而是机构+游资共振真主线。",
+      "strategy": "作为大消费主线健康度晴雨表（中军不倒、主线不灭）；大资金可做趋势回踩配置。",
+      "risk": "权重体量大，短线爆发力不如小票龙头，重在稳健趋势。",
+      "price": 1542.0,
+      "pct": 1.08,
+      "turnover_yi": 76.31
+    },
+    {
+      "symbol": "sh600693",
+      "code": "600693",
+      "name": "东百集团",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "consumption",
+      "sector_name": "大消费",
+      "board_tag": "放量趋势大涨 · 11.8亿",
+      "logic": "百货零售活跃容量标的，与永辉超市共同承载游资大资金在零售分支的趋势博弈。",
+      "strategy": "适合大消费盘中分歧时做趋势低吸，流动性优于一字小盘连板。",
+      "risk": "盘中脉冲波动较大，严禁拉高追涨。",
+      "price": 8.89,
+      "pct": 6.21,
+      "turnover_yi": 11.84
+    },
+    {
+      "symbol": "sz300308",
+      "code": "300308",
+      "name": "中际旭创",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与国产芯片",
+      "board_tag": "两市成交第一 · 197.9亿",
+      "logic": "AI算力硬件总中军，在科创50跌2.82%的强分歧日逆势收红+0.77%，单日成交逼近200亿，大机构承接极强。",
+      "strategy": "科技主线能否修复的核心锚；若中际旭创放量站稳均线，将直接带动CPO与AI硬件回流。",
+      "risk": "受海外纳指及英伟达产业链情绪传导明显，需紧盯外盘动态。",
+      "price": 416.75,
+      "pct": 0.77,
+      "turnover_yi": 197.9
+    },
+    {
+      "symbol": "sz300502",
+      "code": "300502",
+      "name": "新易盛",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与国产芯片",
+      "board_tag": "光模块双雄 · 159.6亿",
+      "logic": "与中际旭创并列的两市百亿成交光模块中军，弹性高于中际，是机构与量化主战场。",
+      "strategy": "科技分歧缩量回踩支撑位时观察承接，与中际旭创共振走强时赔率最佳。",
+      "risk": "日内振幅大，追高易吃日内大面。",
+      "price": 180.0,
+      "pct": -1.92,
+      "turnover_yi": 159.58
+    },
+    {
+      "symbol": "sh688256",
+      "code": "688256",
+      "name": "寒武纪",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "ai_compute_chip",
+      "sector_name": "AI算力与国产芯片",
+      "board_tag": "国产芯片锚 · 108.1亿",
+      "logic": "国产AI算力芯片标志性百亿容量中军，直接代表科创50与自主可控方向的大资金态度。",
+      "strategy": "观察能否在千元关口上方缩量企稳并带领国产半导体完成强分歧反包。",
+      "risk": "高估值科创权重，对美债利率与市场风险偏好高度敏感。",
+      "price": 1001.55,
+      "pct": -1.75,
+      "turnover_yi": 108.08
+    },
+    {
+      "symbol": "sh600900",
+      "code": "600900",
+      "name": "长江电力",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "high_dividend",
+      "sector_name": "高股息与银行红利",
+      "board_tag": "逆势走强 · 47.7亿",
+      "logic": "红利资产压舱石，大盘震荡日逆势涨超1%，体现年末险资与长线资金的稳健防御配置。",
+      "strategy": "适合作为防守底仓平滑回撤，不作短线高频博弈。",
+      "risk": "题材行情全面主升时容易横盘或被抽血。",
+      "price": 30.64,
+      "pct": 1.12,
+      "turnover_yi": 47.71
+    },
+    {
+      "symbol": "sh601398",
+      "code": "601398",
+      "name": "工商银行",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "high_dividend",
+      "sector_name": "高股息与银行红利",
+      "board_tag": "中期分红锚 · 33.9亿",
+      "logic": "国有大行中期分红兑付标杆，与建设银行共同发挥指数稳定器作用。",
+      "strategy": "指数护盘风向标，适合低波配置而非短线打板。",
+      "risk": "短线弹性有限。",
+      "price": 8.93,
+      "pct": 0.11,
+      "turnover_yi": 33.93
+    },
+    {
+      "symbol": "sh600276",
+      "code": "600276",
+      "name": "恒瑞医药",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "biopharma",
+      "sector_name": "医药与创新药",
+      "board_tag": "创新药中军 · 16.6亿",
+      "logic": "A股创新药出海与研发龙头中军，用于检验港股生物药暴涨能否向A股大资金传导。",
+      "strategy": "观察成交额能否放大至30亿以上确认资金回流医药。",
+      "risk": "板块整体量能尚弱，谨防一日游防御轮动。",
+      "price": 48.65,
+      "pct": -0.27,
+      "turnover_yi": 16.63
+    },
+    {
+      "symbol": "sz002594",
+      "code": "002594",
+      "name": "比亚迪",
+      "role": "zhongjun",
+      "role_label": "容量中军",
+      "sector_code": "auto_robotics",
+      "sector_name": "智能汽车与人形机器人",
+      "board_tag": "智驾汽车中军 · 24.2亿",
+      "logic": "整车与智驾产业链定盘星，对应港股汽车走强与1月CES智驾催化。",
+      "strategy": "当前板块属轮动支线，宜等待CES前潜伏窗口而非追高。",
+      "risk": "板块缺少持续连板高度配合。",
+      "price": 73.36,
+      "pct": 0.92,
+      "turnover_yi": 24.21
+    }
+  ],
   "news": [
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+      "published_at": "2026-12-12T17:23:09+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
     {
       "title": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片",
@@ -349,7 +787,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片",
@@ -364,7 +802,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片"
@@ -464,7 +902,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -806,7 +1244,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -820,7 +1258,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "B",
       "related_sectors": [
         "大宗商品与能源"
@@ -834,7 +1272,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "B",
       "related_sectors": [
         "AI算力与国产芯片"
@@ -848,7 +1286,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -862,7 +1300,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "published_at": "2026-12-12T17:23:09+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -871,15 +1309,15 @@
       "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158",
-      "published_at": "2026-12-12T17:05:42+08:00",
+      "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
+      "summary": "广珠（澳）高铁鹤洲至横琴段项目12月12日在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络，为琴澳一体化高质量发展注入新动能。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3214384",
+      "published_at": "2026-12-12T17:14:48+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
@@ -1300,20 +1738,6 @@
       "importance": "B",
       "related_sectors": [
         "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代",
-      "summary": "12月12日消息，华为“心声社区”日前发布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军表示，将与各方共同推进中国人工智能战略落地。但面对未来技术发展和地缘政治的不确定性，若要实现共同的战略目标，我们还要面对三个关键挑战：",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3214367",
-      "published_at": "2026-12-12T11:50:25+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "AI算力与国产芯片"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
@@ -1956,7 +2380,7 @@
     },
     "腾讯A股实时行情": {
       "ok": true,
-      "count": 11,
+      "count": 31,
       "region": "domestic"
     }
   },

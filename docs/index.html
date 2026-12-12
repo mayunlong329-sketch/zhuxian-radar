@@ -81,6 +81,9 @@
       <button class="tab-btn active" data-tab="mainlines" type="button">
         真伪主线研判 <span class="tab-count mono" id="cntMainlines">0</span>
       </button>
+      <button class="tab-btn" data-tab="dragons" type="button">
+        核心龙头·补涨·中军·穿越龙 <span class="tab-count mono" id="cntDragons">0</span>
+      </button>
       <button class="tab-btn" data-tab="news" type="button">
         国内外消息面 <span class="tab-count mono" id="cntNews">0</span>
       </button>
@@ -169,6 +172,53 @@
           </div>
         </div>
       </section>
+    </section>
+
+    <!-- TAB 2: 核心龙头 / 补涨龙 / 中军 / 穿越龙 -->
+    <section id="panel-dragons" class="tab-panel">
+      <div class="role-guide-grid">
+        <div class="role-guide-card">
+          <div class="role-guide-top"><span class="tag-pill tag-up">主线核心龙头</span><strong class="mono" id="cntRoleCore">0</strong></div>
+          <p>板块最高身位与情绪总锚，只做首次强分歧换手或用它判断全板块强弱。</p>
+        </div>
+        <div class="role-guide-card">
+          <div class="role-guide-top"><span class="tag-pill tag-crossing">穿越龙</span><strong class="mono" id="cntRoleCross">0</strong></div>
+          <p>老周期退潮日抗跌反包、横跨新旧周期的超级活口，辨识度与弹性兼具。</p>
+        </div>
+        <div class="role-guide-card">
+          <div class="role-guide-top"><span class="tag-pill tag-amber">补涨龙</span><strong class="mono" id="cntRoleCatch">0</strong></div>
+          <p>总龙头一字买不到后承接高低切的低位新龙，看身位优势与同梯队 PK。</p>
+        </div>
+        <div class="role-guide-card">
+          <div class="role-guide-top"><span class="tag-pill tag-zhongjun">容量中军</span><strong class="mono" id="cntRoleZj">0</strong></div>
+          <p>机构与大资金进出主战场（几十亿~两百亿成交），中军不倒则主线不灭。</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <div class="filter-pills" id="dragonRoleFilter">
+            <button class="pill active" data-role="all" type="button">全部角色</button>
+            <button class="pill" data-role="core_dragon" type="button">主线核心龙头</button>
+            <button class="pill" data-role="crossing_dragon" type="button">穿越龙</button>
+            <button class="pill" data-role="catchup_dragon" type="button">补涨龙</button>
+            <button class="pill" data-role="zhongjun" type="button">容量中军</button>
+          </div>
+        </div>
+        <div class="toolbar-group">
+          <select id="dragonSectorSelect" class="select-input" aria-label="按主线筛选">
+            <option value="all">全部主线板块</option>
+            <option value="consumption">大消费</option>
+            <option value="ai_compute_chip">AI算力与量子科技</option>
+            <option value="high_dividend">高股息与银行红利</option>
+            <option value="biopharma">医药与创新药</option>
+            <option value="auto_robotics">智能汽车与人形机器人</option>
+          </select>
+          <input id="dragonSearchInput" class="search-input" type="search" placeholder="搜股票名、代码或逻辑..." />
+        </div>
+      </div>
+
+      <div class="dragon-grid" id="dragonGrid"></div>
     </section>
 
     <!-- TAB 2: 国内外消息面 -->

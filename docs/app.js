@@ -4,6 +4,7 @@ const state = {
   data: null,
   selectedCode: null,
   verdictFilter: 'all',
+  dragonFilters: { role: 'all', sector: 'all', q: '' },
   newsFilters: { region: 'all', level: 'all', sector: 'all', q: '' },
   calFilters: { region: 'all', impact: 'all' },
 };
@@ -48,6 +49,19 @@ function verdictMeta(verdict) {
   if (verdict === 'TRUE_MAINLINE') return { cls: 'verdict-true', color: 'var(--up)' };
   if (verdict === 'WATCH_CANDIDATE') return { cls: 'verdict-watch', color: 'var(--amber)' };
   return { cls: 'verdict-fake', color: 'var(--ink-muted)' };
+}
+
+function roleTagClass(role) {
+  if (role === 'core_dragon') return 'tag-up';
+  if (role === 'crossing_dragon') return 'tag-crossing';
+  if (role === 'catchup_dragon') return 'tag-amber';
+  return 'tag-zhongjun';
+}
+
+function switchTab(target) {
+  document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === target));
+  document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === `panel-${target}`));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 async function loadLiveData(showFeedback = false) {
@@ -97,15 +111,23 @@ function renderAll() {
   }
 
   const sectors = d.sectors || [];
+  const dragons = d.dragon_stocks || [];
   $('cntMainlines').textContent = sectors.length;
+  $('cntDragons').textContent = dragons.length;
   $('sumTrue').textContent = sectors.filter((s) => s.verdict === 'TRUE_MAINLINE').length;
   $('sumWatch').textContent = sectors.filter((s) => s.verdict === 'WATCH_CANDIDATE').length;
   $('sumFake').textContent = sectors.filter((s) => s.verdict === 'FAKE_MAINLINE').length;
   $('cntNews').textContent = (d.news || []).length;
   $('cntCalendar').textContent = (d.calendar || []).length;
 
+  $('cntRoleCore').textContent = dragons.filter((x) => x.role === 'core_dragon').length;
+  $('cntRoleCross').textContent = dragons.filter((x) => x.role === 'crossing_dragon').length;
+  $('cntRoleCatch').textContent = dragons.filter((x) => x.role === 'catchup_dragon').length;
+  $('cntRoleZj').textContent = dragons.filter((x) => x.role === 'zhongjun').length;
+
   renderSectorCards();
   renderSectorDetail();
+  renderDragonMatrix();
   renderNewsList();
   renderCalendar();
   renderCrawlerMonitor();
@@ -210,9 +232,10 @@ function renderSectorDetail() {
   ];
   const leaders = sec.leaders || {};
   const leaderEntries = [
-    { role: '情绪高标龙头', obj: leaders.dragon },
-    { role: '大容量机构中军', obj: leaders.zhongjun },
-    { role: '高低切细分补涨', obj: leaders['补涨'] },
+    { role: '主线核心龙头', cls: 'tag-up', obj: leaders.core_dragon },
+    { role: '补涨龙', cls: 'tag-amber', obj: leaders.catchup_dragon },
+    { role: '容量中军', cls: 'tag-zhongjun', obj: leaders.zhongjun },
+    { role: '穿越龙', cls: 'tag-crossing', obj: leaders.crossing_dragon },
   ].filter((x) => x.obj);
 
   panel.innerHTML = `
@@ -237,13 +260,22 @@ function renderSectorDetail() {
       </div>
     </div>
     <div class="detail-section">
-      <h4>三层核心标的梯队</h4>
+      <div class="section-head" style="margin-bottom:8px;">
+        <h4 style="margin:0;">四维龙头梯队（核心龙头 / 补涨龙 / 中军 / 穿越龙）</h4>
+        <button id="btnJumpDragons" class="btn btn-ghost btn-sm" type="button">查看全部龙头股 →</button>
+      </div>
       <div class="leaders-grid">
-        ${leaderEntries.map(({ role, obj }) => `
+        ${leaderEntries.map(({ role, cls, obj }) => `
           <div class="leader-box">
-            <div class="leader-role">${role}</div>
-            <div class="leader-name">${escapeHtml(obj.name)} <span class="mono text-muted" style="font-size:11px">${escapeHtml(obj.code || '')}</span></div>
-            <div class="leader-tag">${escapeHtml(obj.tag || '')}</div>
+            <span class="tag-pill ${cls}" style="padding:1px 6px;font-size:11px;">${role}</span>
+            <div class="leader-name" style="margin-top:5px;">${escapeHtml(obj.name)} <span class="mono text-muted" style="font-size:11px">${escapeHtml(obj.code || '')}</span></div>
+            ${obj.price > 0 ? `
+              <div class="leader-quote-row mono">
+                <strong>¥${obj.price.toFixed(2)}</strong>
+                <span class="${pctClass(obj.pct)}"><strong>${fmtPct(obj.pct)}</strong></span>
+                <span class="text-muted">${obj.turnover_yi}亿</span>
+              </div>` : ''}
+            <div class="leader-tag" style="margin-top:3px;">${escapeHtml(obj.tag || '')}</div>
           </div>`).join('')}
       </div>
     </div>
@@ -261,6 +293,61 @@ function renderSectorDetail() {
       </ul>
     </div>
   `;
+
+  const jumpBtn = $('btnJumpDragons');
+  if (jumpBtn) {
+    jumpBtn.addEventListener('click', () => {
+      state.dragonFilters.sector = sec.code === 'gold_commodities' ? 'all' : sec.code;
+      $('dragonSectorSelect').value = state.dragonFilters.sector;
+      renderDragonMatrix();
+      switchTab('dragons');
+    });
+  }
+}
+
+function renderDragonMatrix() {
+  const { role, sector, q } = state.dragonFilters;
+  const items = (state.data?.dragon_stocks || []).filter((st) => {
+    if (role !== 'all' && st.role !== role) return false;
+    if (sector !== 'all' && st.sector_code !== sector) return false;
+    if (q) {
+      const hay = `${st.name} ${st.code} ${st.sector_name} ${st.board_tag} ${st.logic}`.toLowerCase();
+      if (!hay.includes(q.toLowerCase())) return false;
+    }
+    return true;
+  });
+
+  const grid = $('dragonGrid');
+  if (!items.length) {
+    grid.innerHTML = `<div class="card"><p class="text-muted">当前筛选条件下暂无匹配的龙头标的。</p></div>`;
+    return;
+  }
+
+  grid.innerHTML = items.map((st) => `
+    <article class="dragon-card">
+      <div class="dragon-card-head">
+        <div>
+          <div class="dragon-title-row">
+            <h3 class="dragon-name">${escapeHtml(st.name)}</h3>
+            <span class="dragon-code mono">${escapeHtml(st.code)}</span>
+          </div>
+          <div class="dragon-badges">
+            <span class="tag-pill ${roleTagClass(st.role)}">${escapeHtml(st.role_label)}</span>
+            <span class="tag-pill tag-neutral">${escapeHtml(st.sector_name)}</span>
+            <span class="tag-pill tag-neutral">${escapeHtml(st.board_tag)}</span>
+          </div>
+        </div>
+        <div class="dragon-quote">
+          <div class="dragon-price mono">${st.price > 0 ? `¥${st.price.toFixed(2)}` : '--'}</div>
+          <div class="dragon-pct mono ${pctClass(st.pct)}">${fmtPct(st.pct)}</div>
+          <div class="dragon-turn mono">成交 ${st.turnover_yi} 亿</div>
+        </div>
+      </div>
+      <p class="dragon-logic"><strong>角色定位：</strong>${escapeHtml(st.logic)}</p>
+      <div class="action-box" style="margin:0;"><strong>短线应对：</strong>${escapeHtml(st.strategy)}</div>
+      <div class="risk-box"><strong>风险警示：</strong>${escapeHtml(st.risk)}</div>
+    </article>
+  `).join('');
 }
 
 function updateSimulator() {
@@ -404,11 +491,7 @@ function renderCrawlerMonitor() {
 
 function bindEvents() {
   document.querySelectorAll('.tab-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const target = btn.dataset.tab;
-      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
-      document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === `panel-${target}`));
-    });
+    btn.addEventListener('click', () => switchTab(btn.dataset.tab));
   });
 
   $('btnThemeToggle').addEventListener('click', () => {
@@ -429,6 +512,23 @@ function bindEvents() {
       $('verdictFilterGroup').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
       renderSectorCards();
     });
+  });
+
+  // Dragon matrix filters
+  $('dragonRoleFilter').querySelectorAll('.pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.dragonFilters.role = btn.dataset.role;
+      $('dragonRoleFilter').querySelectorAll('.pill').forEach((p) => p.classList.toggle('active', p === btn));
+      renderDragonMatrix();
+    });
+  });
+  $('dragonSectorSelect').addEventListener('change', (e) => {
+    state.dragonFilters.sector = e.target.value;
+    renderDragonMatrix();
+  });
+  $('dragonSearchInput').addEventListener('input', (e) => {
+    state.dragonFilters.q = e.target.value.trim();
+    renderDragonMatrix();
   });
 
   ['simD1', 'simD2', 'simD3', 'simD4', 'simD5'].forEach((id) => $(id).addEventListener('input', updateSimulator));
