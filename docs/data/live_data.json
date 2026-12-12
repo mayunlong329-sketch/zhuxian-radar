@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-12 17:41:15 CST",
+  "updated_at_cst": "2026-12-12 17:41:41 CST",
   "snapshot": {
     "sh_index": 3629.1,
     "sh_change": -0.65,
@@ -146,7 +146,7 @@
         }
       },
       "catalyst": "海南推出算力券补贴 + OpenAI设立中国大陆子公司 + DeepSeek上市传闻 + 1月初CES 2027重磅聚焦AI与量子计算。",
-      "verdict_reason": "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），正处强分歧节点；若放量反包修复，将与大消费构成跨年双主线。（今日动态监测：板块相对沪指超额 -2.94%，追踪龙头池涨停 2 只，核心成交 559.0 亿，关联 S/A 级新闻 17 条）",
+      "verdict_reason": "资金容量与逻辑天花板为全市场最高（中际旭创/新易盛/寒武纪三只百亿中军），正处强分歧节点；若放量反包修复，将与大消费构成跨年双主线。（今日动态监测：板块相对沪指超额 -2.94%，追踪龙头池涨停 2 只，核心成交 559.0 亿，关联 S/A 级新闻 18 条）",
       "action_guide": "轻仓观察中际旭创/寒武纪等百亿中军与东信和平活口表现，等待放量弱转强信号再加仓，不在杀跌惯性中抄底。",
       "risk_warning": "老周期高标退潮释放风险，切忌接老龙头飞刀。",
       "divergence_log": [
@@ -310,8 +310,8 @@
       "capital_capacity_score": 13.0,
       "echelon_rotation_score": 9.1,
       "index_resonance_score": 8.4,
-      "logic_ceiling_score": 11.4,
-      "total_score": 52.8,
+      "logic_ceiling_score": 11.6,
+      "total_score": 53.0,
       "verdict": "FAKE_MAINLINE",
       "verdict_label": "伪主线 / 轮动支线",
       "stage": "轮动支线 · 等待CES催化",
@@ -350,7 +350,7 @@
         }
       },
       "catalyst": "港股汽车股走强 + 1月初CES 2027具身智能与智驾展品预期。",
-      "verdict_reason": "缺少连续3天以上主动领涨和抗分歧反包记录，梯队高度不足，当前归类为【伪主线 / 轮动支线】。（今日动态监测：板块相对沪指超额 +0.73%，追踪龙头池涨停 0 只，核心成交 24.2 亿，关联 S/A 级新闻 2 条）",
+      "verdict_reason": "缺少连续3天以上主动领涨和抗分歧反包记录，梯队高度不足，当前归类为【伪主线 / 轮动支线】。（今日动态监测：板块相对沪指超额 +0.73%，追踪龙头池涨停 0 只，核心成交 24.2 亿，关联 S/A 级新闻 3 条）",
       "action_guide": "按轮动支线处理，严禁追高接力；仅适合围绕1月初CES预期逢低潜伏核心标的。",
       "risk_warning": "盘中脉冲次日溢价率偏低，追高极易吃面。",
       "divergence_log": [
@@ -758,7 +758,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片"
@@ -772,7 +772,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle-5083341",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片",
@@ -787,7 +787,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片",
@@ -802,7 +802,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/openai-sets-up-first-mainland-china-subsidiary-5081419",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与国产芯片"
@@ -917,7 +917,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/exclusivebridgewater-china-stumbles-investor-letters-show-exposing-cracks-in-allweather-strategy-5081655",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -1169,12 +1169,97 @@
       "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
     },
     {
+      "title": "滴滴出海提质增效 巴西外卖覆盖超150城",
+      "summary": "11月27日，滴滴在其官网发布第三季度业绩报告。滴滴国际业务持续提质增效，保持稳健增长，GTV同比增长55.9%。出行业务持续发挥生态锚点作用，连续三个季度实现盈利。巴西外卖服务已覆盖超过150个城市，进一步丰富了当地用户的日常生活服务选择。 作为国内较早“走出去”的互联网企业之一，滴滴国际业务已覆盖拉美、亚太和非洲的14个国家和地区，服务用户总数超过1亿。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3206975",
+      "published_at": "2026-11-27T17:18:01+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "李泽湘、红杉押注的AI体育硬件「英汉思动力」，再获国科投资超亿元融资",
+      "summary": "2026年11月24日，深圳市英汉思动力科技有限公司正式宣布完成超亿元人民币B轮融资，本轮投资方为国科投资。据企业披露，本轮资金主要用于感知、控制、动力等核心机器人技术的研发与迭代、产能升级扩容，推进体育科技的市场化落地，并进一步加码海外渠道建设，搭建稳定的海外经销与用户服务体系。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3204722",
+      "published_at": "2026-11-24T14:06:32+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "人形机器人与智能驾驶",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "黑五订单洪峰承压，菜鸟英国三日达日均单量暴涨300%",
+      "summary": "菜鸟最新数据显示，11月英国三日达线路订单规模显著上涨，日均单量较10月环比增长超300%。在行业普遍出现舱位紧张、清关放缓、末端积压的旺季常态下，菜鸟英国三日达依旧保持稳定送达。 今年8月，菜鸟正式上线全球三日达服务，实现中英线路72小时门到门送达。9月，英国三日达增加“晚必赔”服务——订单超出约定送达时效，平台将主动赔付。这项规则将原本的时效体验，转化为明确的服务标准，精准适配大促期间商家对履约确定性的需求。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3203874",
+      "published_at": "2026-11-23T10:07:05+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "三季度增速超30%，珀莱雅多品牌矩阵释能",
+      "summary": "天猫美妆“双11”开门红成交斩获四连冠，三季度业绩营收净利双提速，珀莱雅化妆品股份有限公司（以下简称“珀莱雅”）“多品牌、多品类”战略体现增长韧性。10月29日，珀莱雅披露2026年第三季度财务报告。报告显示，前三季度营收76.27亿元，同比增长7.46%，归母净利润12.56亿元，同比增长22.46%；其中，第三季度单季营收22.53亿元，同比增长29.76%。整体可见，珀莱雅的增速较上半年明显加快，前三季度营收增速近 30%。在行业",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3190402",
+      "published_at": "2026-10-29T19:06:36+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "老板电器三季度AI厨电营收占比升至27%，食神及小程序用户突破920万",
+      "summary": "10月27日，老板电器披露2026年三季报。比营收总量更值得看的是结构：三季度AI厨电在整体厨电销售中的营收占比升至27%，较上半年的24%继续提高。 用户侧同样在验证：食神APP及小程序累计服务用户超920万，三季度月均使用用户67万、同比增长63.4%；使用AI对话功能的用户占比达31%、约为年初的6.6倍，月均对话用户数同比增长127%。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3187723",
+      "published_at": "2026-10-27T20:47:35+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华为阔折叠6天销量环比提升近4成",
+      "summary": "在苹果首款折叠屏iPhone Duo正式预售后，10月16日至10月21日，华为Pura X Max销量环比增长38%。截至10月21日，华为阔折叠累计出货量突破321万台，华为阔直板累计出货量突破84万台。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183232",
+      "published_at": "2026-10-22T14:29:42+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
       "title": "US prosecutors seek life sentence for Mangione over health insurance executive killing",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/us-prosecutors-seek-life-sentence-for-mangione-over-health-insurance-executive-killing-5083314",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -1188,7 +1273,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5083298",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "B",
       "related_sectors": [
         "大宗商品与能源"
@@ -1202,7 +1287,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-5083260",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "B",
       "related_sectors": [
         "AI算力与国产芯片"
@@ -1216,7 +1301,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/can-eurozone-equities-regain-their-edge-over-uk-and-swiss-markets-5083253",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -1230,7 +1315,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/suspected-cyberattack-disrupts-health-insurance-in-nine-us-states--wsj-5083184",
-      "published_at": "2026-12-12T17:41:31+08:00",
+      "published_at": "2026-12-12T17:41:50+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -1938,6 +2023,90 @@
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "滴滴打通万象会会员 享受购物停车等折扣权益",
+      "summary": "近日，滴滴与华润万象生活旗下商业会员平台「万象会MIXCLUB」达成合作，滴滴V6至V8会员可在滴滴App领取万象会银卡、金卡、白金卡体验卡，享受万象星权益、停车优惠、生日礼遇、购物折扣、沙龙活动、客户经理服务等多项专属礼遇。万象会会员亦可领取滴滴V5至V7礼遇卡，享受90天专属出行权益。 此次合作是滴滴会员体系首次落地商业购物中心场景。此前，滴滴已与海底捞、万豪旅享家、希尔顿、凤凰知音、长隆度假区等达成权益合作。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209350",
+      "published_at": "2026-12-02T18:48:03+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "岚图梦想家拿下30万以上插混MPV保值率第一",
+      "summary": "中国汽车流通协会与精真估发布2026年11月保值率数据：30万起售插电混动MPV市场，岚图梦想家位列第一。继销量、口碑、质量”三冠王”后，再添保值率冠军，加冕高端MPV”四冠王”。 新能源保值率长期是行业痛点，此次登顶意味着竞争正从新车配置与购车权益，延伸到使用体验、市场认可与再交易价值的全生命周期价值。上市四年、超20万用户，每卖出3台高端MPV就有1台是梦想家：2026年10月销量5177辆，居高端MPV销量冠军；2024–2025",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3209145",
+      "published_at": "2026-12-02T12:48:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "人形机器人与智能驾驶"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "AIGLE在北京展示秋冬系列产品，在华门店近200家",
+      "summary": "近日，法国户外品牌AIGLE在北京的限时快闪活动中集中展示2026秋冬棉羽、滑雪系列及胶靴等产品，覆盖日常穿着、旅行和滑雪等场景，品牌代言人马龙出席活动。据品牌披露，AIGLE目前业务覆盖24个国家和地区，在中国设有近200家门店。",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3200412",
+      "published_at": "2026-11-16T12:30:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "微信香港钱包入选香港金管局智能体金融专家小组，持续探索AI智能体支付",
+      "summary": "11月2日，香港金融管理局宣布推出SAGE项目，并成立智能体金融专家小组，微信香港钱包（WeChat Pay HK）入选成为小组成员。继今年8月两项人工智能创新案例入选香港金管局首期GenA.I.沙盒++后，微信香港钱包进一步参与香港智能体金融发展探索。 据悉，SAGE项目旨在推动智能体金融在香港的负责任发展及应用，聚焦应用场景探索、代理身份与授权核验、互通性标准，以及法律与监管框架四大方向，潜在应用涵盖代理式购物、日常支付、企业采购及",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3193055",
+      "published_at": "2026-11-03T12:07:11+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "EinsiaAI发布量化评测基准",
+      "summary": "EinsiaAI旗下团队近日发布量化交易评测基准Quant Arena，将GPT、Claude、DeepSeek等6家厂商的9款头部大模型置于A股真实数据中进行全链路回测。 测试表明，通用大模型虽能构建“小盘、低波、价值”等教科书式策略，且具备一定信号预测能力，但无法有效转化为实际收益，在头部选股与择时上存在显著短板；其策略迭代往往只能修正基础错误，难以挖掘超额Alpha。 值得注意的是，EinsiaAI自研的私有模型Kepler-1在",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3183682",
+      "published_at": "2026-10-22T18:53:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与国产芯片"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技链处于强分歧考验期，重点观察核心中军能否放量企稳反包"
+    },
+    {
+      "title": "「喜茶·茶坊」2.0首店落地深圳，开卖现炸薯条",
+      "summary": "华尔街见闻10月19日获悉，喜茶全国首家「喜茶·茶坊」2.0门店在深圳中心书城正式开业，这是喜茶时隔三年再次开出茶坊新店。 新店推出「鲜作茶食」系列，含鲜切带皮薯条与盐酥脱骨鸡腿肉，配柠打茉王酱、烧椒皮蛋酱、红酸汤酱等5款门店自研蘸酱；同期上线4款茶坊限定「茶冰淇淋」，以九窨茉王、闽东丹红、山青乌龙等经典茶底为灵感。 据悉，今年以来，除「喜茶·茶坊」全国首家2.0门店落地深圳中心书城店外，喜茶还在上海丰盛里落地喜茶lab 2.0门店，烘",
+      "source": "华尔街见闻·科技",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3180857",
+      "published_at": "2026-10-19T11:53:12+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与前排连板反馈为准，切勿凭消息盲追"
     }
   ],
   "calendar": [
@@ -2270,10 +2439,9 @@
       "region": "domestic"
     },
     "华尔街见闻·科技": {
-      "ok": false,
-      "count": 0,
-      "region": "domestic",
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 12,
+      "region": "domestic"
     },
     "新浪财经滚动": {
       "ok": true,
@@ -2312,6 +2480,15 @@
     }
   },
   "update_history": [
+    {
+      "time_cst": "2026-12-12 17:41:41 CST",
+      "sources_ok": "9/9",
+      "news_count": 96,
+      "s_news_count": 11,
+      "turnover_trillion": 1.71,
+      "top_mainline": "大消费 (92.0分)",
+      "cycle_phase": "分歧震荡期（双线切换）"
+    },
     {
       "time_cst": "2026-12-12 17:41:15 CST",
       "sources_ok": "8/9",
