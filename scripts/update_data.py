@@ -1092,17 +1092,16 @@ def detect_four_dragons(
             continue
         multi_wave_hits.append({"code": code, "src": src, "raw": s, "wave": res, "amt_yi": amt_yi})
 
-    # Sort: 3-wave before 2-wave, active bullish/ZT/ZB slightly ahead of DT, then turnover
-    def _wave_sort_key(item: dict[str, Any]) -> tuple[int, int, float]:
+    # Sort: 3-wave before 2-wave, then liquidity + live tape strength
+    def _wave_sort_key(item: dict[str, Any]) -> tuple[int, float]:
         w_tier = 3 if item["wave"]["wave_cnt"] >= 3 else 2
         src_rank = {"ZT": 4, "ZB": 3, "QS": 2, "DT": 1}.get(item["src"], 0)
-        zdp = _f(item["raw"].get("zdp"))
-        return (w_tier, 1 if zdp > -5.0 else 0, item["amt_yi"] + src_rank * 4.0)
+        return (w_tier, item["amt_yi"] + src_rank * 4.0)
 
     multi_wave_hits.sort(key=_wave_sort_key, reverse=True)
 
     cross_cards: list[dict[str, Any]] = []
-    for item in multi_wave_hits[:14]:
+    for item in multi_wave_hits[:18]:
         s = item["raw"]
         src = item["src"]
         w = item["wave"]
@@ -1221,12 +1220,12 @@ def detect_four_dragons(
         cross_cards.append(_make_zt_card(s, "crossing_dragon", "穿越龙", logic, strategy, risk, wave_label="反包穿越"))
         used_codes.add(s["c"])
 
-    # Supplement 2C: QS 60-day new-high strong crossing dragons (e.g. 电科网安 10天6板)
+    # Supplement 2C: QS 60-day new-high strong crossing dragons (e.g. 荣联科技 16天8板, 电科网安 10天6板)
     cross_qs_extra = [
         s for s in qs
         if s["c"] not in used_codes
         and int(s.get("nh") or 0) == 1
-        and 1.5 <= _f(s.get("zdp")) < 9.5
+        and 1.0 <= _f(s.get("zdp")) < 9.5
         and (_f(s.get("amount")) / 1e8) >= 18.0
         and int((s.get("zttj") or {}).get("ct") or 0) >= 3
     ]
@@ -1234,7 +1233,7 @@ def detect_four_dragons(
         key=lambda s: (int((s.get("zttj") or {}).get("ct") or 0) * 15.0 + _f(s.get("amount")) / 1e8),
         reverse=True,
     )
-    for s in cross_qs_extra[:2]:
+    for s in cross_qs_extra[:3]:
         tj = s.get("zttj") or {}
         days, ct = int(tj.get("days") or 0), int(tj.get("ct") or 0)
         amt_yi = round(_f(s.get("amount")) / 1e8, 2)
@@ -1257,7 +1256,7 @@ def detect_four_dragons(
         })
         used_codes.add(s["c"])
 
-    dragons.extend(cross_cards[:18])
+    dragons.extend(cross_cards[:24])
 
     # --- Role 3: 补涨龙 (Auto-detected: 2 <= lbc < max_lbc, early sealing / strong seal fund) ---
     catch_candidates = [
