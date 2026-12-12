@@ -343,7 +343,7 @@ def fetch_em_pools() -> dict[str, Any]:
 
     zb_pool = _pull("getTopicZBPool", 120, "fbt:asc")
     dt_pool = _pull("getTopicDTPool", 100, "fund:asc")
-    qs_pool = _pull("getTopicQSPool", 80, "zdp:desc")
+    qs_pool = _pull("getTopicQSPool", 200, "amount:desc")
 
     fmt_date = f"{trade_date_str[:4]}-{trade_date_str[4:6]}-{trade_date_str[6:8]}"
     return {
@@ -881,28 +881,97 @@ def detect_four_dragons(
         dragons.append(_make_zt_card(s, "core_dragon", "主线核心龙头", logic, strategy, risk))
         used_codes.add(s["c"])
 
-    # --- Role 2: 穿越龙 (Auto-detected: days > ct >= 3 in ZT, proven divergence recovery!) ---
-    cross_candidates = [
+    # --- Role 2: 穿越龙 (3-tier auto-detection: ZT 反包 + QS 趋势新高断板穿越 + DT 高位分歧反核观察) ---
+    # 2A: ZT multi-day divergence-recovery crossing dragons (days > ct >= 3)
+    cross_zt = [
         s for s in zt
         if s["c"] not in used_codes
         and int((s.get("zttj") or {}).get("days") or 0) > int((s.get("zttj") or {}).get("ct") or 0) >= 3
     ]
-    cross_candidates.sort(
+    cross_zt.sort(
         key=lambda s: (int((s.get("zttj") or {}).get("ct") or 0), _f(s.get("amount"))),
         reverse=True,
     )
-    for s in cross_candidates[:6]:
+    for s in cross_zt[:4]:
         tj = s.get("zttj") or {}
-        lbc, days, ct = int(s.get("lbc") or 1), int(tj.get("days") or 1), int(tj.get("ct") or 1)
+        days, ct = int(tj.get("days") or 1), int(tj.get("ct") or 1)
         amt_yi = round(_f(s.get("amount")) / 1e8, 2)
         fund_yi = round(_f(s.get("fund")) / 1e8, 2)
         logic = (
-            f"实盘自动识别跨日反包穿越龙：{days}天内斩获 {ct} 个涨停（经历分歧断板不死、今日再度涨停反包），"
-            f"所属【{s.get('hybk')}】，成交 {amt_yi} 亿、封单 {fund_yi} 亿，具备老周期资金记忆与筹码韧性。"
+            f"【涨停反包穿越龙】{days}天内斩获 {ct} 个涨停（经历分歧断板不死、今日再度反包涨停），"
+            f"所属【{s.get('hybk')}】，成交 {amt_yi} 亿、封单 {fund_yi} 亿，具备跨周期资金记忆与筹码韧性。"
         )
         strategy = "穿越龙进退较一字板从容，适合在次日分歧回踩均线或早盘弱转强承接时低吸博弈换手晋级。"
-        risk = "跨周期累涨幅已高，若市场情绪全面退潮或次日无量大幅高开，谨防获利盘集中兑现。"
+        risk = "跨周期累涨幅已高，若次日无量大幅高开谨防获利盘集中兑现。"
         dragons.append(_make_zt_card(s, "crossing_dragon", "穿越龙", logic, strategy, risk))
+        used_codes.add(s["c"])
+
+    # 2B: QS trend new-high crossing dragons (not limit-up today, nh=1 + high turnover + strong trend/recent limit-ups)
+    cross_qs = [
+        s for s in qs
+        if s["c"] not in used_codes
+        and int(s.get("nh") or 0) == 1
+        and _f(s.get("zdp")) >= 1.5
+        and _f(s.get("zdp")) < 9.5
+        and (_f(s.get("amount")) / 1e8) >= 15.0
+        and (int((s.get("zttj") or {}).get("ct") or 0) >= 1 or _f(s.get("hs")) >= 14.0)
+    ]
+    cross_qs.sort(
+        key=lambda s: (int((s.get("zttj") or {}).get("ct") or 0) * 15.0 + _f(s.get("amount")) / 1e8),
+        reverse=True,
+    )
+    for s in cross_qs[:3]:
+        tj = s.get("zttj") or {}
+        days, ct = int(tj.get("days") or 0), int(tj.get("ct") or 0)
+        amt_yi = round(_f(s.get("amount")) / 1e8, 2)
+        ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
+        hs = round(_f(s.get("hs")), 1)
+        zdp = round(_f(s.get("zdp")), 2)
+        ct_tag = f"{days}天{ct}板 · 创60日新高" if ct >= 1 else "放量趋势 · 创60日新高"
+        logic = (
+            f"【趋势断板穿越龙】虽未封涨停但在大盘回调日逆势收涨 {zdp:+.2f}% 并创60日新高，"
+            f"所属【{s.get('hybk')}】，单日成交 {amt_yi} 亿、换手 {hs}%"
+            + (f"（近期 {days}天{ct}板）" if ct >= 1 else "")
+            + "，属于大资金换手走出的趋势穿越活口。"
+        )
+        strategy = "趋势穿越龙无需打板追高，重点观察盘中回踩5日线/分时均线的低吸承接，跌破前一日低点止损。"
+        risk = "高位大换手分歧加剧，若次日放量滞涨或跌破关键均线须果断止盈。"
+        dragons.append({
+            "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+            "sector_name": s.get("hybk") or "强势趋势", "board_tag": ct_tag,
+            "price": round(_f(s.get("p")) / 1000.0, 2), "pct": zdp, "turnover_yi": amt_yi,
+            "fund_yi": 0.0, "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
+            "days_ct": ct_tag, "logic": logic, "strategy": strategy, "risk": risk,
+        })
+        used_codes.add(s["c"])
+
+    # 2C: High-turnover super crossing dragons hitting first big divergence (in DT with amount>=20亿 & hs>=25%)
+    dt_list = pools.get("dt") or []
+    cross_dt = [
+        s for s in dt_list
+        if s["c"] not in used_codes
+        and (_f(s.get("amount")) / 1e8) >= 20.0
+        and _f(s.get("hs")) >= 25.0
+    ]
+    cross_dt.sort(key=lambda s: _f(s.get("amount")), reverse=True)
+    for s in cross_dt[:2]:
+        amt_yi = round(_f(s.get("amount")) / 1e8, 2)
+        ltsz_yi = round(_f(s.get("ltsz")) / 1e8, 1)
+        hs = round(_f(s.get("hs")), 1)
+        zdp = round(_f(s.get("zdp")), 2)
+        logic = (
+            f"【穿越龙·高位分歧/反核观察】前期高人气跨周期标杆，当日高位巨量换手 {hs}%（成交 {amt_yi} 亿）后跳水跌停，"
+            f"所属【{s.get('hybk')}】。此类超级辨识度穿越龙首次跌停需区分“洗盘反核”还是“见顶退潮”。"
+        )
+        strategy = "严禁跌停板盲目接飞刀！次日盯紧集合竞价是否超预期反核、开盘能否快速翻红承接；若继续低开闷杀则确认周期退潮。"
+        risk = "高位天量分歧波动极大，若反核失败容易触发连续补跌 A 杀，切忌幻想死扛。"
+        dragons.append({
+            "code": s["c"], "name": s["n"], "role": "crossing_dragon", "role_label": "穿越龙",
+            "sector_name": s.get("hybk") or "高位人气", "board_tag": f"高位巨量分歧 · 换手{hs}%",
+            "price": round(_f(s.get("p")) / 1000.0, 2), "pct": zdp, "turnover_yi": amt_yi,
+            "fund_yi": 0.0, "ltsz_yi": ltsz_yi, "hs": hs, "fbt": "--", "lbc": 0,
+            "days_ct": "分歧反核观察", "logic": logic, "strategy": strategy, "risk": risk,
+        })
         used_codes.add(s["c"])
 
     # --- Role 3: 补涨龙 (Auto-detected: 2 <= lbc < max_lbc, early sealing / strong seal fund) ---
