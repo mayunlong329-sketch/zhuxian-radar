@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-25 19:25:23 CST",
+  "updated_at_cst": "2026-12-25 23:54:30 CST",
   "trade_date": "2026-12-25",
   "snapshot": {
     "sh_index": 3557.74,
@@ -81,7 +81,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 20 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 17 条（如：OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明…）",
       "verdict_reason": "自动量化判定：当日涨幅 +3.89%（相对沪指 +4.61%），5日累计 +12.31%、20日 +20.79%；板块成交 100.1 亿（占两市 0.81%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -159,7 +159,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 20 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 17 条（如：OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明…）",
       "verdict_reason": "自动量化判定：当日涨幅 -0.25%（相对沪指 +0.47%），5日累计 +3.25%、20日 +4.51%；板块成交 495.0 亿（占两市 4.02%），上涨家数 38/130，实盘涨停 4 只（含 1 只跨日反包穿越活口）。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -237,7 +237,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 21 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 17 条（如：OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明…）",
       "verdict_reason": "自动量化判定：当日涨幅 +2.04%（相对沪指 +2.76%），5日累计 +10.06%、20日 +36.52%；板块成交 39.4 亿（占两市 0.32%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -393,7 +393,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 3 条（如：源达策略周报：LPR维持稳定，持续关注红利板块…）",
+      "catalyst": "24h 关联 S/A 级催化 3 条（如：求是网：芯片管制换不来技术优势…）",
       "verdict_reason": "自动量化判定：当日涨幅 +1.20%（相对沪指 +1.92%），5日累计 +9.11%、20日 +14.31%；板块成交 43.3 亿（占两市 0.35%），上涨家数 3/7，实盘涨停 1 只。",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -647,84 +647,6 @@
       ]
     },
     {
-      "code": "pt01801093",
-      "name": "汽车零部件（行业）",
-      "raw_name": "汽车零部件",
-      "board_type": "行业",
-      "daily_change": -2.93,
-      "change_d5": 1.02,
-      "change_d20": 6.21,
-      "turnover_bn": 580.9,
-      "turnover_share": 4.72,
-      "zgb": "15/244",
-      "zljlr_yi": -25.04,
-      "limit_up_count": 1,
-      "broken_count": 1,
-      "limit_down_count": 8,
-      "max_board_height": "广东鸿图 4天4板",
-      "anti_divergence_score": 10.0,
-      "capital_capacity_score": 24.4,
-      "echelon_rotation_score": 8.4,
-      "index_resonance_score": 4.0,
-      "logic_ceiling_score": 11.2,
-      "total_score": 58.0,
-      "verdict": "WATCH_CANDIDATE",
-      "verdict_label": "潜在主线 / 分歧观察",
-      "stage": "大容量强分歧 · 观察次日反包",
-      "leaders": {
-        "core_dragon": {
-          "name": "广东鸿图",
-          "code": "002101",
-          "price": 10.66,
-          "pct": 10.01,
-          "turnover_yi": 1.56,
-          "tag": "4连板 · 4天4板 · 首封09:25:00"
-        },
-        "catchup_dragon": {
-          "name": "暂无明确低位补涨",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "观察明日1进2竞价"
-        },
-        "zhongjun": {
-          "name": "汽车零部件板块容量",
-          "code": "pt01801093",
-          "price": 0,
-          "pct": -2.93,
-          "turnover_yi": 580.9,
-          "tag": "板块成交580.9亿 · 5日主力+11.4亿"
-        },
-        "crossing_dragon": {
-          "name": "暂无反包穿越活口",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "需经历强分歧反包验证"
-        }
-      },
-      "catalyst": "24h 关联 S/A 级催化 4 条（如：亚马逊正洽谈接入Meta与OpenAI的AI智能代理…）",
-      "verdict_reason": "自动量化判定：当日涨幅 -2.93%（相对沪指 -2.21%），5日累计 +1.02%、20日 +6.21%；板块成交 580.9 亿（占两市 4.72%），上涨家数 15/244，实盘涨停 1 只；炸板 1 只；跌停 8 只。",
-      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
-      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
-      "divergence_log": [
-        {
-          "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +6.21%，主力净流 +13.5 亿"
-        },
-        {
-          "date": "5日强度",
-          "event": "近5个交易日累计涨跌 +1.02%，主力净流 +11.4 亿"
-        },
-        {
-          "date": "12-25",
-          "event": "当日 -2.93%，涨股比 15/244，涨停 1 只，炸板 1 只，成交 580.9 亿"
-        }
-      ]
-    },
-    {
       "code": "pt02003718",
       "name": "证金持股（概念）",
       "raw_name": "证金持股",
@@ -799,6 +721,84 @@
         {
           "date": "12-25",
           "event": "当日 +0.88%，涨股比 19/25，涨停 0 只，炸板 0 只，成交 252.2 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801093",
+      "name": "汽车零部件（行业）",
+      "raw_name": "汽车零部件",
+      "board_type": "行业",
+      "daily_change": -2.93,
+      "change_d5": 1.02,
+      "change_d20": 6.21,
+      "turnover_bn": 580.9,
+      "turnover_share": 4.72,
+      "zgb": "15/244",
+      "zljlr_yi": -25.04,
+      "limit_up_count": 1,
+      "broken_count": 1,
+      "limit_down_count": 8,
+      "max_board_height": "广东鸿图 4天4板",
+      "anti_divergence_score": 10.0,
+      "capital_capacity_score": 24.4,
+      "echelon_rotation_score": 8.4,
+      "index_resonance_score": 4.0,
+      "logic_ceiling_score": 10.3,
+      "total_score": 57.1,
+      "verdict": "FAKE_MAINLINE",
+      "verdict_label": "伪主线 / 轮动支线",
+      "stage": "大容量强分歧 · 观察次日反包",
+      "leaders": {
+        "core_dragon": {
+          "name": "广东鸿图",
+          "code": "002101",
+          "price": 10.66,
+          "pct": 10.01,
+          "turnover_yi": 1.56,
+          "tag": "4连板 · 4天4板 · 首封09:25:00"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "汽车零部件板块容量",
+          "code": "pt01801093",
+          "price": 0,
+          "pct": -2.93,
+          "turnover_yi": 580.9,
+          "tag": "板块成交580.9亿 · 5日主力+11.4亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 3 条（如：深圳机器人谷再添地标，优必选机器人大厦启用…）",
+      "verdict_reason": "自动量化判定：当日涨幅 -2.93%（相对沪指 -2.21%），5日累计 +1.02%、20日 +6.21%；板块成交 580.9 亿（占两市 4.72%），上涨家数 15/244，实盘涨停 1 只；炸板 1 只；跌停 8 只。",
+      "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
+      "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +6.21%，主力净流 +13.5 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +1.02%，主力净流 +11.4 亿"
+        },
+        {
+          "date": "12-25",
+          "event": "当日 -2.93%，涨股比 15/244，涨停 1 只，炸板 1 只，成交 580.9 亿"
         }
       ]
     },
@@ -939,7 +939,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 1 条（如：源达策略周报：LPR维持稳定，持续关注红利板块…）",
+      "catalyst": "24h 关联 S/A 级催化 1 条（如：伊朗拟将能源交易所出售石油纳入2027年预算案…）",
       "verdict_reason": "自动量化判定：当日涨幅 +1.47%（相对沪指 +2.19%），5日累计 +2.86%、20日 -2.80%；板块成交 112.3 亿（占两市 0.91%），上涨家数 6/6，实盘涨停 0 只。",
       "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
       "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
@@ -1017,7 +1017,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 1 条（如：源达策略周报：LPR维持稳定，持续关注红利板块…）",
+      "catalyst": "24h 关联 S/A 级催化 1 条（如：伊朗拟将能源交易所出售石油纳入2027年预算案…）",
       "verdict_reason": "自动量化判定：当日涨幅 +0.48%（相对沪指 +1.20%），5日累计 +1.68%、20日 +0.11%；板块成交 274.3 亿（占两市 2.23%），上涨家数 32/42，实盘涨停 0 只。",
       "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
       "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
@@ -1095,7 +1095,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 1 条（如：源达策略周报：LPR维持稳定，持续关注红利板块…）",
+      "catalyst": "24h 关联 S/A 级催化 1 条（如：伊朗拟将能源交易所出售石油纳入2027年预算案…）",
       "verdict_reason": "自动量化判定：当日涨幅 +0.22%（相对沪指 +0.94%），5日累计 -0.01%、20日 +1.87%；板块成交 398.4 亿（占两市 3.24%），上涨家数 61/100，实盘涨停 0 只。",
       "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
       "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
@@ -3303,60 +3303,32 @@
   },
   "news": [
     {
-      "title": "证监会：虚高评级可注销备案",
-      "summary": "证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见，拟明确证券评级机构首次备案、重大事项备案和年度备案要求，并建立动态退出机制。根据征求意见稿，评级机构出现评级结果虚高、区分度不足或未及时揭示信用风险等情形，情节严重且经责令改正仍存在的，证监会将注销其证券评级业务备案。此外，首次备案后连续一个自然年度未从事证券评级业务的，也将被注销备案。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220929",
-      "published_at": "2026-12-25T19:04:50+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
-    },
-    {
-      "title": "国家发展改革委召开基础设施REITs工作协调推进会",
-      "summary": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。会议强调，要进一步加强部门协同，提高工作质效，推动REITs市场健康高质量发展。国家发展改革委、工业和信息化部、财政部、自然资源部、生态环境部、住房城乡建设部、水利部、国务院国资委、税务总局、金融监管总局、中国证监会有关司局负责同志参加会议。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220923",
-      "published_at": "2026-12-25T18:50:23+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
-    },
-    {
-      "title": "002295，遭证监会立案",
-      "summary": "精艺股份（002295）12月25日晚间公告，公司当日收到中国证监会下发的《立案告知书》，因公司涉嫌信息披露违法违规，根据相关法律法规，中国证监会决定对公司立案。",
-      "source": "新浪财经",
+      "title": "OpenAI CEO呼吁美国实施全面AI监管 称AI某些维度比人类更聪明",
+      "summary": "OpenAI首席执行官萨姆·奥尔特曼持续呼吁美国联邦政府对人工智能行业实施更全面的监管。他在社交平台发文称，这项技术如今已经在部分关键领域超越人类。",
+      "source": "新浪财经·环球市场播报",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0840560.shtml",
-      "published_at": "2026-12-25T18:40:38+08:00",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0858855.shtml",
+      "published_at": "2026-12-25T22:18:06+08:00",
       "importance": "S",
       "related_sectors": [
-        "市场综合"
+        "AI算力与科技"
       ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "000153及控股股东，被证监会立案",
-      "summary": "来源：中国基金报 【导读】丰原药业及控股股东被证监会立案 中国基金报记者 忆山 12月25日，丰原药业发布公告称，公司及控股股东安徽丰原集团有限公司（以下简称丰原集团）...",
-      "source": "新浪财经·市场资讯",
+      "title": "DeepSeekSearchAPI支持图片搜索",
+      "summary": "DeepSeek API官方文档更新，Search API现已支持图片搜索，由DeepSeek自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。 DeepSeek官方于10月17日宣布Search / Fetch API已正式上线，两项接口均使用DeepSeek自研搜索引擎，为Agent与RAG应用提供实时网页内容。 Search接口按qu",
+      "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7014006.shtml",
-      "published_at": "2026-12-25T18:32:01+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221011",
+      "published_at": "2026-12-25T21:37:05+08:00",
       "importance": "S",
       "related_sectors": [
-        "市场综合"
+        "AI算力与科技"
       ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
       "title": "Trade Truce Helps Extend Stock Rally",
@@ -3371,21 +3343,6 @@
       ],
       "tape_feedback": "DIVERGENCE",
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
-    },
-    {
-      "title": "Chip Stocks Swing On Trump Question",
-      "summary": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-      "source": "WSJ Markets",
-      "region": "overseas",
-      "url": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-      "published_at": "2026-12-24T05:26:00+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "AI算力与科技",
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -3416,29 +3373,29 @@
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "published_at": "2026-12-25T19:25:41+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+      "published_at": "2026-12-25T23:54:48+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3449,7 +3406,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3458,12 +3415,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "title": "苏州词元券最高补贴30%，苏州外贸增长连跨万亿元台阶",
+      "summary": "海关总署数据显示，今年前11个月，我国货物贸易进出口总值49.8万亿元，同比增长20.8%。其中苏州累计进出口4.01万亿元，同比增长57.5%，增速远超全国平均水平，接连跨过3万亿元、4万亿元两个台阶。苏州海关数据进一步显示，前11个月全市高新技术产品进出口2.74万亿元，增长103.3%，其中电子技术产品进出口增长1.7倍。拉动这轮跃升的核心力量，正是人工智能。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221053",
+      "published_at": "2026-12-25T23:46:27+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -3472,82 +3429,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
-      "published_at": "2026-12-25T19:25:41+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
-      "published_at": "2026-12-25T19:25:41+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "行云科技：签署算力服务合同，含税总金额3.13亿元",
-      "summary": "行云科技公告，公司与VK客户签署《算力服务合同》，公司向甲方提供算力服务，服务期内维保由乙方承担，服务期限为每批次算力适配完成日起各自60个月，月服务费522万元（含税）。首批算力节点预计2026年12月31日前交付，每批次算力适配完成后3个工作日内预付该批次24个月服务费，剩余36个月按月支付，首批预付款7516.8万元。VK客户主要从事人工智能相关技术研发与应用服务，与公司不存在关联关系。",
+      "title": "8084.7亿元！东盟首超欧盟，跃升上海第一大贸易伙伴",
+      "summary": "据上海海关统计，前11个月上海对东盟进出口额达8084.7亿元，同比增长38.2%，规模首次超过欧盟，东盟跃升为上海第一大贸易伙伴。亮眼数据的背后，是通关便利化与政策服务的双重发力。（上观新闻）",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220952",
-      "published_at": "2026-12-25T19:21:13+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
-    },
-    {
-      "title": "行云科技：签署《算力租赁协议》补充协议，总金额增幅约10.94%",
-      "summary": "行云科技公告，公司与VD客户签署《算力租赁协议》补充协议，未新增租赁设备数量，总金额增幅约10.94%。公司应于2027年2月20日前完成算力设备及配套组网设备交付；起租安排调整为分批起租，第一批次起租后给予20个工作日免租期，租金按实际起租设备数量及调整后的租金标准计收，租赁期限仍为60个月，支付方式沿用“押一预付二”。甲方已支付的1000万元预付款自起租日转为押金，押金总额为一个月租金，差额由甲方于起租日起3个工作日内补足。公司应于",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220951",
-      "published_at": "2026-12-25T19:21:07+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
-    },
-    {
-      "title": "乾照光电：拟将持有的参股公司浙江康鹏半导体有限公司17.6951%股权出售给上海科恒智创企业管理合伙企业（有限合伙），交易价款6500万元，分两",
-      "summary": "乾照光电：拟将持有的参股公司浙江康鹏半导体有限公司17.6951%股权出售给上海科恒智创企业管理合伙企业（有限合伙），交易价款6500万元，分两期现金支付，最迟于2027年3月31日支付完成。交易完成后公司不再持有浙江康鹏股权，所得款项拟用于补充流动资金。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220950",
-      "published_at": "2026-12-25T19:19:12+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "肯特股份：拟以集中竞价方式回购股份，资金总额不低于3000万元且不超过6000万元，价格不超过51.08元/股，回购股份用于注销并减少注册资本，",
-      "summary": "肯特股份：拟以集中竞价方式回购股份，资金总额不低于3000万元且不超过6000万元，价格不超过51.08元/股，回购股份用于注销并减少注册资本，回购期限自股东会审议通过之日起12个月。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220949",
-      "published_at": "2026-12-25T19:19:03+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221046",
+      "published_at": "2026-12-25T23:16:57+08:00",
       "importance": "A",
       "related_sectors": [
         "市场综合"
@@ -3556,69 +3443,126 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "晶澳科技：2026年12月25日首次以集中竞价交易方式回购公司股份1061.61万股，占总股本0.32%，成交总金额5165.23万元",
-      "summary": "晶澳科技：2026年12月25日首次以集中竞价交易方式回购公司股份1061.61万股，占总股本0.32%，成交总金额5165.23万元。（不含印花税、交易佣金等交易费用）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220947",
-      "published_at": "2026-12-25T19:18:50+08:00",
+      "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心，军舰是潜在打击目标",
+      "summary": "据伊朗媒体报道，伊朗伊斯兰革命卫队发言人警告，若再次遭遇军事侵略，伊朗将打击敌方人工智能中心，作为德黑兰反制手段的一部分，这些设施将被夷为平地。准将侯赛因・穆赫比周五在新闻发布会上称，伊朗已经锁定一系列战略目标，一旦遭遇敌对行动，包括人工智能（AI）相关设施在内的目标都将遭到打击。他表示，美国领导人针对伊朗的战争已经走入死胡同，华盛顿如果发动地面进攻，必将遭遇伊朗武装力量的顽强抵抗。他提到美国在阿富汗和伊拉克军事干预的惨痛教训，并称这两",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221038",
+      "published_at": "2026-12-25T22:47:39+08:00",
       "importance": "A",
       "related_sectors": [
-        "市场综合"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "亚马逊正洽谈接入Meta与OpenAI的AI智能代理",
-      "summary": "本月，亚马逊一改长期抵制智能代理（AI agents）的立场，首次允许自主机器人接入其平台，试探性拥抱这项可能冲击其高利润广告业务的技术。",
+      "title": "沐曦股份：明年全球半导体供应链“非常紧张”，国产算力正加快从“能用”到“好用”",
+      "summary": "沐曦股份与扰动之心联合发布生命科学智算平台PerturbSeek。发布会现场，沐曦股份高级副总裁孙国梁表示，国产算力已经跨过“可用”这一关，2027年将是打磨“好用”和形成行业应用范式的重要一年。沐曦与扰动之心的合作，正是国产算力向行业应用深入的一次尝试。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221037",
+      "published_at": "2026-12-25T22:45:03+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
+    },
+    {
+      "title": "伊朗拟将能源交易所出售石油纳入2027年预算案",
+      "summary": "伊朗塔斯尼姆通讯社，通过伊朗能源交易所销售石油已被列入下一年度预算案。由伊朗经济部、石油部、计划与预算组织以及中央银行组成的工作组，目前正在敲定相关实施细节。按照实际原油产量的5%计算，此类交易的年度名义总额可能超过500万亿托曼。不过，这一数字并不意味着全部资金都将上缴国库，相关收入还需要按照政府、国家发展基金和石油部各自的份额进行划分。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221036",
+      "published_at": "2026-12-25T22:43:47+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "高股息与红利",
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "报道：伊朗寻求摆脱对原油出口的依赖",
+      "summary": "据伊朗半官方媒体塔斯尼姆通讯社报道，伊朗伊斯兰革命卫队发言人Hossein Mohebbi表示，伊朗正努力摆脱对原油出口的依赖，转而加强国内加工业。",
       "source": "新浪财经·环球市场播报",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfizsw7042914.shtml",
-      "published_at": "2026-12-25T19:10:59+08:00",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7044045.shtml",
+      "published_at": "2026-12-25T22:29:22+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与科技",
-        "汽车与机器人"
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华尔街投行：黄金在年末暴跌后，2027年有望回升",
+      "summary": "英国媒体对华尔街分析师的调查显示，在黄金遭遇 13 年来最大年度抛售之后，金价预计将于 2027 年反弹。 今年以来，黄金价格已下跌 15%，至每盎司 3630 美元。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyu7043934.shtml",
+      "published_at": "2026-12-25T22:28:54+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "FADE_RISK",
+      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
+    },
+    {
+      "title": "商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱",
+      "summary": "#商务部回应美拟签署出口管制法案#【商务部：美相关立法若实施，必将引发国际产供链的巨大震荡和混乱】据澎湃新闻报道，商务部新闻发言人就美拟签署《2026年出口管制现代化...",
+      "source": "新浪财经·21世纪经济报道",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-25/doc-inkfkfyz6453720.shtml",
+      "published_at": "2026-12-25T22:26:16+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗革命卫队发言人：伊朗旨在摆脱对原油出口的依赖 目前经济占比已不足10%",
+      "summary": "伊朗伊斯兰革命卫队发言人侯赛因·穆赫比表示，伊朗旨在摆脱对原油出口的依赖，转而加强国内加工产业。 据半官方的塔斯尼姆通讯社报道，穆赫比称...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7016071.shtml",
+      "published_at": "2026-12-25T21:54:56+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "求是网：芯片管制换不来技术优势",
+      "summary": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效。人工智能不能成为“富国和富人的游戏”。芯片制造、人工智能研发等高度依赖全球分工，中国始终主张维护全球半导体产供链稳定，坚持开放合作、自主创新，让智能技术安全、可靠、普惠。面对外部限制，中国不会关上合作的大门，将继续推动技术交流与产业协作，让更多国家共享数字技术成果。管制挡不住技术进步，壁垒撑不起长期",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221014",
+      "published_at": "2026-12-25T21:47:15+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "若羽臣：拟以1200万元至2300万元回购股份，回购价格不超过44.00元/股，用于实施公司股权激励计划或员工持股计划",
-      "summary": "若羽臣：拟以1200万元至2300万元回购股份，回购价格不超过44.00元/股，用于实施公司股权激励计划或员工持股计划。",
+      "title": "深圳机器人谷再添地标，优必选机器人大厦启用",
+      "summary": "12月24日，优必选新总部优必选机器人大厦正式启用。大厦高212米、共43层，总建筑面积约9.4万平方米，配备适配人形机器人整机、具身智能算法、交互测试等研发需求的高标准研发空间。（南方+）",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220936",
-      "published_at": "2026-12-25T19:07:53+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "长鑫科技：2026年12月25日首次以集中竞价交易方式回购公司股份1352.04万股，占总股本0.02%，支付资金总额5亿元",
-      "summary": "长鑫科技：2026年12月25日首次以集中竞价交易方式回购公司股份1352.04万股，占总股本0.02%，支付资金总额5亿元。（不含交易费用）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220935",
-      "published_at": "2026-12-25T19:07:49+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "佳禾智能：拟3.3亿元收购华泽电子55%股权，取得控制权",
-      "summary": "佳禾智能公告，公司12月25日签署《购买资产协议》及补偿协议，以现金3.3亿元收购华泽电子55%股权，标的100%股权作价6亿元，交易完成后华泽电子成为控股子公司并纳入合并报表范围。华泽电子主营汽车智能座舱产品研发与生产，主要产品包括车载麦克风即声学传感器（ECM/MEMS/A2B/ANC）、RNC加速度传感器、车载音频功率放大器等，是国内外二十余家汽车品牌的一级供应商。业绩承诺方承诺华泽电子2026年至2028年净利润分别不低于540",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220934",
-      "published_at": "2026-12-25T19:07:43+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221012",
+      "published_at": "2026-12-25T21:44:09+08:00",
       "importance": "A",
       "related_sectors": [
         "汽车与机器人"
@@ -3627,12 +3571,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "皇氏集团：全资子公司拟4752万元受让遵义乳业20%股权",
-      "summary": "皇氏集团公告，全资子公司皇氏乳业集团有限公司拟受让贵州省农业农村现代化发展股权投资基金合伙企业（有限合伙）持有的皇氏集团遵义乳业有限公司20%股权，转让价款4752万元，另支付资金占用费。交易系履行2021年增资扩股协议项下回购安排，回购条件已触发。交易后乳业集团持股比例由46.4441%升至66.4441%，遵义乳业仍为公司合并报表范围内下属公司。",
-      "source": "华尔街见闻·A股",
+      "title": "斥资5亿元！长鑫科技首次回购公司股份",
+      "summary": "长鑫科技（688825）首次回购股份。 12月25日晚间，长鑫科技公告称，公司于当日通过集中竞价交易方式首次回购股份1352.04万股（占总股本的0.02%），回购成交最高价37...",
+      "source": "新浪财经·证券时报",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220931",
-      "published_at": "2026-12-25T19:06:50+08:00",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfkfyn0809951.shtml",
+      "published_at": "2026-12-25T20:54:58+08:00",
       "importance": "A",
       "related_sectors": [
         "市场综合"
@@ -3641,87 +3585,29 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "长鑫科技：首次回购公司股份1352.04万股，支付5亿元",
-      "summary": "长鑫科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币25亿元且不超过人民币50亿元，回购价格不超过人民币63.78元/股，回购股份用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。2026年12月25日，公司首次通过上海证券交易所系统以集中竞价交易方式回购公司股份1352.04万股，占公司总股本678.84亿股的比例为0.02%，回购成交最高价37.41元/股，最低价36.53",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220927",
-      "published_at": "2026-12-25T18:57:55+08:00",
+      "title": "广东鸿图：连续2个交易日收盘价涨幅偏离值累计超20%；机器人零部件领域相关业务尚处于市场拓展阶段，截至公告披露日未取得相关业务量产订单及收入",
+      "summary": "广东鸿图：连续2个交易日收盘价涨幅偏离值累计超20%；机器人零部件领域相关业务尚处于市场拓展阶段，截至公告披露日未取得相关业务量产订单及收入。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3220999",
+      "published_at": "2026-12-25T20:45:06+08:00",
       "importance": "A",
       "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "江波龙：AI Storage Core已向全球知名机器人企业送样及导入",
-      "summary": "江波龙在投资者关系活动记录表中表示，公司以mSSD为高速核心存储介质，创新打造AI Storage Core，顺序读写速度远超SD与CFexpress Type B等常规存储卡产品。公司已与全球知名机器人企业开展高性能存储产品的送样及导入工作，但该业务对公司业绩形成实质性贡献尚需时间。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220926",
-      "published_at": "2026-12-25T18:56:07+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技",
         "汽车与机器人"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "华安基金许之彦：深度调整后黄金或将迎来宏观拐点，配置价值凸显",
-      "summary": "“当前节点，黄金货币属性及配置价值仍持续受到市场关注。”近日，在华安基金2027年黄金年度报告发布暨资产配置论坛上，华安基金总经理助理、首席指数投资官许之彦深度解读了2027年黄金投资机会。",
-      "source": "华尔街见闻·全球",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "source": "CNBC Markets",
       "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220915",
-      "published_at": "2026-12-25T18:47:09+08:00",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published_at": "2026-12-25T20:00:01+08:00",
       "importance": "A",
       "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "黄金涨涨跌跌，普通人到底该怎么看、怎么买？",
-      "summary": "普通人该怎样看待理财、看待黄金？黄金为何涨涨跌跌？我们又该什么时候买、怎么买 面对投资理财，你是否也有很多问号？，本期视频...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-25/doc-inkfiztf7031923.shtml",
-      "published_at": "2026-12-25T18:46:30+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "全球金矿行业对社会和经济的贡献报告2026版",
-      "summary": "黄金开采运营具有地理多样性，开采地通常位于基础设施或其他经济活动匮乏的地区。在负责任开采的前提下，黄金开采对于运营所在国的社会经济发展具有重要意义。",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/money/nmetal/hjzx/2026-12-25/doc-inkfiztc6445351.shtml",
-      "published_at": "2026-12-25T18:40:44+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "源达策略周报：LPR维持稳定，持续关注红利板块",
-      "summary": "来源：源达 投资要点： 市场回顾 本周指数普跌，外部科技管制冲击与内部 AI 叙事降温共振，导致成长板块调整，防御板块占优。上证指数、上证50分别下跌1.71%、1.11%...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfizsw7000975.shtml",
-      "published_at": "2026-12-25T18:22:19+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技",
-        "高股息与红利"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3926,12 +3812,54 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+      "published_at": "2026-12-25T23:54:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+      "published_at": "2026-12-25T23:54:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
+      "published_at": "2026-12-25T23:54:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
       "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3945,7 +3873,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3959,7 +3887,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3973,7 +3901,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
-      "published_at": "2026-12-25T19:25:41+08:00",
+      "published_at": "2026-12-25T23:54:48+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3982,222 +3910,40 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "东方新能：全资下属企业拟与林洋储能设立合资公司，注册资本3亿元",
-      "summary": "东方新能公告，全资下属企业新能企管中心与江苏林洋储能技术有限公司签署《投资合作协议》，共同投资成立东方林洋（北京）新能源发展有限公司。目标公司注册资本3亿元，新能企管中心认缴2.1亿元、持股70%，林洋储能认缴9000万元、持股30%，出资期限5年，首期实缴3000万元。目标公司尚处设立初期，暂无具体在建或运营项目；自成立之日起满12个月仍未实现任一项目立项并完成项目备案，将触发解散清算或股权受让安排。",
+      "title": "君实生物宣布在《临床肿瘤学杂志》上发表JUPITER-02研究六年随访结果",
+      "summary": "近日，由中山大学肿瘤防治中心徐瑞华教授团队牵头开展的特瑞普利单抗联合化疗一线治疗复发或转移性鼻咽癌（RM-NPC）的III期JUPITER-02研究6年长期随访结果，正式发表于国际顶尖肿瘤学期刊《临床肿瘤学杂志》（Journal of Clinical Oncology，IF=44.7）。该研究在前期已确立无进展生存（PFS）和总生存（OS）双重获益的基础上，此次进一步公布了6年随访的长期OS数据、血浆EB病毒（EBV）DNA动态清除与",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220954",
-      "published_at": "2026-12-25T19:21:20+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221055",
+      "published_at": "2026-12-25T23:54:13+08:00",
       "importance": "B",
       "related_sectors": [
-        "市场综合"
+        "医药与创新药"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "华西证券：控股股东拟以所持4.90%股份作价12.75亿元出资至金桂控股集团",
-      "summary": "华西证券公告，控股股东泸州老窖集团有限责任公司与泸州金桂控股集团有限公司于2026年12月24日签署《股份转让（出资）协议》，拟将所持1.29亿股（占总股本4.90%）作价12.75亿元出资至金桂控股集团。转让后老窖集团持股由18.13%降至13.23%，其与一致行动人合计由28.52%降至23.62%，金桂控股集团持股由0.00%增至4.90%。本次转让不涉及控制权变更，尚需深交所合规性确认、中登公司深圳分公司办理股份过户登记及四川证",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220948",
-      "published_at": "2026-12-25T19:18:58+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "交易商协会对国泰海通启动自律调查",
-      "summary": "根据市场机构反映的情况和交易商协会日常监测的信息，国泰海通证券股份有限公司不遵守其所签署的自律公约，在提供中介服务过程中存在“内卷式”竞争，干扰市场正常秩序，涉嫌违反银行间债券市场自律管理相关规定。依据《银行间债券市场自律处分规则》，交易商协会对国泰海通开展自律调查。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220946",
-      "published_at": "2026-12-25T19:17:19+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "日本黄瓜价格涨至有统计以来最高值",
-      "summary": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值。在部分地区的超市里，单根黄瓜价格涨至逾400日元（约合16.5元人民币）。日本农林水产省25日表示，由于天气条件不利导致产量减少，预计黄瓜价格将继续上涨。（新华社）",
+      "title": "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权",
+      "summary": "中国AI公司原点星辉（StartLux）正式发布并开源了决策模型专用推理引擎StartLux-Prism的最新版本。值得注意的是，该引擎首次引入了“MITNC”协议，原点星辉成了国内首个官方表态反对Anthropic做法的AI公司。 “MITNC”协议全称“MIT + NO CLAUDE License”，协议代号MITNC-1.0，于12月19日由开源社区推出，其本质是在全球通用的MIT开源许可协议之外，把Anthropic及其关联方",
       "source": "华尔街见闻·全球",
       "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220945",
-      "published_at": "2026-12-25T19:16:49+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221054",
+      "published_at": "2026-12-25T23:48:17+08:00",
       "importance": "B",
       "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "2027年万亿级地方债发行即将启动：青岛发债超百亿",
-      "summary": "2027年地方政府债券发行序幕即将拉开。12月25日，青岛市财政局公开披露三则当地发行地方政府债券通知，计划1月4日合计发行112.61亿元地方政府债券。这也是目前全国首个公开披露2027年发债文件的地方，由此宣告2027年地方政府债券发行在即，体现了明年更加积极有效的财政政策靠前发力，以推动经济社会平稳运行。（一财）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220944",
-      "published_at": "2026-12-25T19:14:35+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "600584，通报子公司厂房失火情况",
-      "summary": "12月25日晚间，长电科技（600584）公告称，2026年12月24日18时50分许，公司位于江阴城东厂区的全资子公司江阴长电先进封装有限公司B2厂房屋顶发生火情...",
-      "source": "新浪财经·上海证券报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0869147.shtml",
-      "published_at": "2026-12-25T19:14:29+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "公募REITs数量已达百只 持续优化发行交易机制",
-      "summary": "12月24日，深圳证券交易所发布《关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知》。《通知》围绕资产评估、询价配售、发售定价、二级市场交易、配套支持政策五个方面作出系统安排。当前，公募REITs上市数量已达百只，首发规模超过2000亿元。在业内人士看来，《通知》进一步规范REITs发行交易相关事项，明确了近期市场关注度较高的资产评估、配售定价、持续监管等各环节要求及倡议，规范基金管理人等参与方发行定价行为，引导",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220943",
-      "published_at": "2026-12-25T19:11:31+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "西安奕材：拟投资建设奕斯伟合肥硅材料基地项目，总投资约97亿元",
-      "summary": "西安奕材公告，公司拟与合肥经济技术开发区管理委员会及相关投资方共同投资建设奕斯伟合肥硅材料基地项目，规划产能约50万片/月，主要生产集成电路使用的12英寸硅单晶抛光片及外延片。项目总投资约97亿元，其中资本金约50亿元，其余约47亿元由项目公司通过银行贷款等方式解决；资本金中，合肥国有资本创业投资有限公司及合肥经开创业投资管理有限公司指定主体合计直接向项目公司增资20亿元，公司通过其控股平台向项目公司增资合计30亿元。厂房采用定制租赁模",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220941",
-      "published_at": "2026-12-25T19:09:57+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "西安奕材：拟投资约60亿元实施奕斯伟武汉硅材料基地扩产项目",
-      "summary": "西安奕材公告，项目主要生产集成电路使用的12英寸硅单晶抛光片及外延片，实施后武汉地区产能合计将达到100万片/月以上。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220940",
-      "published_at": "2026-12-25T19:09:14+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
-      "summary": "记者今天了解到，市场监管总局召开冬季供暖锅炉安全保供调度会，部署供暖季以及元旦、春节前供暖锅炉安全保障和保供工作。据了解，目前全国供暖锅炉数量约1.2万台，锅炉安全形势总体平稳。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220939",
-      "published_at": "2026-12-25T19:08:52+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "皖能电力：拟作为有限合伙人参与设立皖能丰禾未来产业创业投资合伙企业（有限合伙）（暂定名），基金总规模5亿元，公司拟认缴出资5000万元、出资比例",
-      "summary": "皖能电力：拟作为有限合伙人参与设立皖能丰禾未来产业创业投资合伙企业（有限合伙）（暂定名），基金总规模5亿元，公司拟认缴出资5000万元、出资比例10%。基金管理人皖能丰禾系公司控股股东下属企业，本次交易构成关联交易。基金主要围绕新能源及未来产业方向开展投资布局。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220938",
-      "published_at": "2026-12-25T19:08:07+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "武商集团：第一大股东武汉商联（集团）股份有限公司增持计划实施完毕，截至2026年12月25日累计以集中竞价方式增持877.49万股，增持金额59",
-      "summary": "武商集团：第一大股东武汉商联（集团）股份有限公司增持计划实施完毕，截至2026年12月25日累计以集中竞价方式增持877.49万股，增持金额5999.09万元（不含交易费用），增持后持股1.74亿股、占总股本23.27%，与一致行动人合计持股比例由27.01%升至28.87%。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220937",
-      "published_at": "2026-12-25T19:07:59+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "云汉芯城：合计持股5%以上股东富海系基金于2026年12月21日至12月24日通过集中竞价减持95.11万股，占总股本1.1236%，持股比例由",
-      "summary": "云汉芯城：合计持股5%以上股东富海系基金于2026年12月21日至12月24日通过集中竞价减持95.11万股，占总股本1.1236%，持股比例由10.0001%降至8.8765%，权益变动触及1%整数倍；本次减持计划提前终止，实际减持数量未达计划上限，剩余未减持股份在本次减持计划期限内不再减持。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220933",
-      "published_at": "2026-12-25T19:07:31+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "*ST英飞：因实施资本公积转增股本，股票12月28日停牌一个交易日",
-      "summary": "*ST英飞公告，公司股票将于2026年12月28日停牌一个交易日，12月29日开市起复牌。本次停牌系为实施重整计划项下资本公积转增股本的股权登记日安排。转增以现有总股本11.99亿股为基数，每10股转增11股，共计转增约13.19亿股，转增后总股本增至25.17亿股；股权登记日为12月28日，转增股本上市日为12月29日。重整计划经广东省深圳市中级人民法院于2026年12月22日裁定批准。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3220932",
-      "published_at": "2026-12-25T19:07:16+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "亚马逊正讨论与Meta和OpenAI的智能体进行整合",
-      "summary": "亚马逊正讨论与Meta和OpenAI的智能体进行整合。（英国金融时报）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220930",
-      "published_at": "2026-12-25T19:04:50+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
+        "AI算力与科技"
       ],
       "tape_feedback": "DIVERGENCE",
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "603458，第一大股东被留置",
-      "summary": "12月25日晚间，勘设股份（603458）发布公告称，公司于近日收到《立案通知书》和《留置通知书》，公司第一大股东张林被相关监察委员会立案调查并实施留置措施。",
-      "source": "新浪财经·上海证券报",
+      "title": "全球每两副AI眼镜有一副产自东莞",
+      "summary": "近期，AI眼镜赛道迎来密集上新，多家厂商接连发布新品。在广东深圳，不少数码产品门店的海外客人明显增多，AI眼镜正成为外国游客来华体验的热门品类。 门店里的热度，也延续到了线上。电商平台采销负责人告诉记者，随着产业带逐步成熟，AI眼镜的形态和价位比过去更为丰富，其中，显示类产品过去大多在三千元以上，如今已经下探到2000元以内。",
+      "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7042899.shtml",
-      "published_at": "2026-12-25T19:02:03+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221052",
+      "published_at": "2026-12-25T23:45:40+08:00",
       "importance": "B",
       "related_sectors": [
         "市场综合"
@@ -4206,12 +3952,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开",
-      "summary": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。中共中央总书记习近平主持会议并发表重要讲话。（新华社）",
+      "title": "北京移动：将陆续为用户关闭境外来电和短信接收功能",
+      "summary": "12月25日，北京移动发布公告称，为防控境外电信诈骗风险，自2026年12月24日起，将陆续为用户关闭境外来电和短信接收功能。为不影响使用，在关闭前北京移动会通过短信或10086客服征求意见，请及时关注提醒并按需选择。 如果需要重新开通，可以短信发送“KTGJLH”、“KTGJDX”至10086分别开通境外来电和短信接收功能，还可以登录 中国移动 APP、拨打10086客服热线、前往营业厅等多种方式办理。",
       "source": "华尔街见闻·全球",
       "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220928",
-      "published_at": "2026-12-25T19:00:51+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221049",
+      "published_at": "2026-12-25T23:28:24+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4220,40 +3966,54 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "603213，主动终止上市，已获受理！",
-      "summary": "历经一年多，镇洋发展的换股合并进程再迎来实质性进展。 12月25日晚间，镇洋发展（603213）公告，公司当日收到上交所出具的通知，上交所决定受理公司关于股票主动终止上市...",
-      "source": "新浪财经",
+      "title": "美军售欧洲买单 欧内部对军援乌克兰存分歧",
+      "summary": "美国总统特朗普24日称，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约欧洲盟友承担。美国总统特朗普在回答记者提问时说，“我们正把‘爱国者’拦截弹运往欧洲，交给北约。他们会承担相关费用。”他还说，乌克兰迫切需要这些导弹。乌克兰总统泽连斯基此前曾批评美国政府迟迟未向乌方提供防空装备。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221048",
+      "published_at": "2026-12-25T23:25:46+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+      "summary": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+      "published_at": "2026-12-25T23:19:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "加密货币交易所Coinbase因存款处理漏洞被盗逾8,000万美元",
+      "summary": "加密货币交易所Coinbase因存款处理漏洞被盗逾8,000万美元。（CoinDesk）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221045",
+      "published_at": "2026-12-25T23:13:14+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "河南置顶“内需”",
+      "summary": "12月25日，河南省委经济工作会议召开。会议强调抓好明年经济工作八个方面重点任务，将“聚焦培育和激发内需潜力，大力提振消费、扩大有效投资”放在首位，释放出鲜明的政策信号。会议强调，推动消费扩容提质。会议强调，坚持投资于物和投资于人紧密结合，统筹短期稳增长与长期增后劲，千方百计促进投资止跌回稳。在这方面，民营企业是市场活力的重要源泉。本次会议一个温暖而有力的细节就是多家民营企业负责人参与会议，并且坐在前排。 总的来看，省委经济工作会议释放",
+      "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7032309.shtml",
-      "published_at": "2026-12-25T18:53:27+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "中国贸促会副会长李兴乾会见日本瑞穗银行行长加藤胜彦",
-      "summary": "中国贸促会副会长李兴乾在京会见日本瑞穗银行行长加藤胜彦一行。双方围绕促进两国工商界交流、服务外资企业在华发展、加强产业链供应链国际合作等议题进行交流。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220924",
-      "published_at": "2026-12-25T18:52:14+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "国家邮政局对中通快递开展行政约谈",
-      "summary": "国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。中通快递股份有限公司表示，严格落实监管要求，认真整改存在问题，提升合规经营能力。（央视）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220908",
-      "published_at": "2026-12-25T18:49:55+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221044",
+      "published_at": "2026-12-25T23:11:12+08:00",
       "importance": "B",
       "related_sectors": [
         "大消费"
@@ -4262,12 +4022,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "勘设股份：公司第一大股东张林被相关监察委员会立案调查并实施留置措施",
-      "summary": "勘设股份：公司第一大股东张林被相关监察委员会立案调查并实施留置措施。张林不属于公司董事、高级管理人员，公司及子公司生产经营管理情况一切正常，公司董事和高级管理人员均正常履职，该事项不会对公司生产经营管理产生重大影响。",
+      "title": "韩国有望摘掉“全球最低生育率国家”帽子",
+      "summary": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口为24.3万人，同比增加13.9%，规模创2019年以来同期最高，同比增幅为1981年有相关统计以来最高；10月单月出生人口2.4万人，创2019年以来同期最高，同比增长11%。最新数据显示，10月韩国总和生育率为0.9，同比增加0.08。2023年韩国的总和生育率跌至谷底0.72，2024年回升至0.75，2025年达0.80。韩方预计，今年全年",
       "source": "华尔街见闻·全球",
       "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3220920",
-      "published_at": "2026-12-25T18:48:26+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221043",
+      "published_at": "2026-12-25T23:06:09+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4276,12 +4036,293 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "中共中央批准：张占礼同志任上海市委委员、常委",
-      "summary": "日前，中共中央批准：张占礼同志任上海市委委员、常委。",
-      "source": "新浪财经·上海发布",
+      "title": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1",
+      "summary": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%，螺纹钢涨涨0.44%，焦炭涨0.03%。 PTA夜盘收跌0.1%，玻璃跌0.22%，乙二醇跌0.75%，瓦楞原纸跌1.57%，棉纱、烧碱、棉花至多跌1.96%。",
+      "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfiztf7042572.shtml",
-      "published_at": "2026-12-25T18:40:16+08:00",
+      "url": "https://wallstreetcn.com/livenews/3221042",
+      "published_at": "2026-12-25T23:03:08+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "日本计划五年内投3700亿日元开发海底稀土，被质疑挖上来也没用",
+      "summary": "据解放日报报道，日本政府于12月25日正式批准一项深海稀土开发计划，拟从2027年度起五年内投入约3700亿日元（约合23亿美元），用于开发南鸟岛（东京都小笠原村）近海海底的稀土资源，目标是在2031年度启动具有商业价值的生产。日本政府拟将该项目定位为支援经济安全保障领域重要技术研发的“K计划”中的“国家大型项目”。日本首相高市早苗对其商业化寄予厚望，并在部门协调阶段即上调了预算规模。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221041",
+      "published_at": "2026-12-25T23:00:41+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Coinbase因存款处理程序漏洞遭利用，损失超过8000万美元",
+      "summary": "攻击者利用Coinbase存款处理系统中的漏洞，窃取了估计价值8000万美元的公司自有资金。 加密货币交易所Coinbase Global（COIN）遭遇了一起涉及8000万美元的漏洞攻击。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhz6913243.shtml",
+      "published_at": "2026-12-25T22:52:19+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标",
+      "summary": "据伊朗媒体报道，伊朗伊斯兰革命卫队发言人警告，若再次遭遇军事侵略，伊朗将打击敌方人工智能中心，作为德黑兰反制手段的一部分，这些设施将被夷为平地。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfknhx6328697.shtml",
+      "published_at": "2026-12-25T22:44:40+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗外长：反对美国以任何形式介入高加索及中亚地区",
+      "summary": "伊朗外交部长阿拉格齐表示，伊朗反对美国以任何形式在高加索及中亚地区展开部署或扩大存在，认为美国寻求介入该地区是出于政治和霸权目的。伊朗不会干涉地区国家的内政，但会作为友好邻国向有关国家表达自身立场。阿拉格齐称，伊朗此前也曾向波斯湾国家发出类似警告，而这些国家在近期战争中已经意识到自己犯下了怎样的错误。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3221035",
+      "published_at": "2026-12-25T22:42:54+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "成都：深入实施“人工智能+”行动、激发产业创新活力专项行动",
+      "summary": "据成都日报，12月25日，成都市委财经委员会第二十次会议召开。会议传达学习中央和省委经济工作会议精神，听取2026年经济工作领域情况汇报，研究谋划明年经济工作。会议强调，要突出动能接续转换，加快推动经济转型发展。深入实施“人工智能+”行动、激发产业创新活力专项行动，纵深推进“立园满园”、加快产业建圈强链，统筹推进传统产业改造升级、新兴产业培育壮大、未来产业前瞻布局，推动科技创新和产业创新深度融合、先进制造业和现代服务业深度融合，因地制宜",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221033",
+      "published_at": "2026-12-25T22:40:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "国家数据局：深化数据要素赋能人工智能创新发展",
+      "summary": "据国家数据局消息，12月25日，2027年全国数据工作会议在北京召开。会议要求，2027年要重点做好以下9个方面工作。一是统筹推进数字中国建设。二是统筹推动数字经济和数字社会建设。三是深化数据资源开发利用。四是深化全国一体化数据市场建设。五是深化数据要素赋能人工智能创新发展。六是深化数据技术标准人才工作。七是深化数据集团高质量发展。八是深化数据领域国际合作。九是深化数据领域投资工作。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221031",
+      "published_at": "2026-12-25T22:31:22+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
+      "summary": "伊朗外长阿拉格齐表示，以美国军事存在为基础的波斯湾安全架构已被证明无效，并导致更多威胁出现。 阿拉格齐在塔什干举行的新闻发布会上说...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc7015922.shtml",
+      "published_at": "2026-12-25T21:54:31+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "为超低轨领域研究提供参考，136个关键科技问题清单发布",
+      "summary": "25日，中国科学院力学研究所和文献情报中心等单位联合发布了《超低轨空间认知与利用136个关键科技问题》。 该问题体系面向100—350公里超低轨这一全新空间环境边界，形成涵盖空间环境认知、持续飞行与长期驻留、规模化利用等6个领域方向、34个主题方向的136个关键科技问题（科学类79个、技术类57个）。 本次问题清单的发布将有助于科研院所、高校和企业了解超低轨领域的前沿科学问题和关键技术瓶颈，为科研选题论证和重大项目布局提供参考。同时，促",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221016",
+      "published_at": "2026-12-25T21:47:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "报道：部分日本买家正谈判大幅下调铝升水",
+      "summary": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%。这一数字低于10-12月期间支付的每吨255美元，也低于生产商最初提出的每吨195-220美元的报价。这标志着铝升水连续第二个季度下降，并创2025年10-12月季度（当时为每吨86美元）以来的最低水平。（路透）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221015",
+      "published_at": "2026-12-25T21:47:20+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "万辰集团信披违规，董秘被罚100万",
+      "summary": "万辰集团信披违规，董秘被罚100万 | 董秘沙龙 来源|时代商业研究院 作者|特约研究员李歆曈、韩迅 编辑|韩迅 12月24日晚，万辰集团（300972.SZ）发布公告称...",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfkfyu7034562.shtml",
+      "published_at": "2026-12-25T21:30:54+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、沪铜涨超1%",
+      "summary": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、沪铜涨超1%。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3221001",
+      "published_at": "2026-12-25T21:02:15+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗将澳大利亚海军列为“恐怖组织”",
+      "summary": "伊朗外交部表示，为回应澳大利亚将伊朗伊斯兰革命卫队（IRGC）列为国家支持的恐怖主义实体，伊朗已将澳大利亚海军列为“恐怖组织”。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyn0810171.shtml",
+      "published_at": "2026-12-25T21:01:33+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
+      "summary": "俄罗斯最大的银行Sberbank已将比特币交易功能整合进日常银行应用程序。在经过为期三周的分阶段测试后，该行现已向所有客户开放加密货币交易。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfzc6972466.shtml",
+      "published_at": "2026-12-25T20:41:05+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Ripple提前推进XRP量子安全升级",
+      "summary": "Ripple与XRP Ledger基金会正在加快保护账本免受量子计算机攻击的计划，目标是在2027年3月底前使新型数字签名技术具备提交验证者投票的条件...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6388056.shtml",
+      "published_at": "2026-12-25T20:35:27+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
+    },
+    {
+      "title": "Meta每年斥资超1亿美元购买新闻内容授权，用于AI产品",
+      "summary": "一家出版商的新闻报道对于一家AI公司究竟价值几何？一份最新的法庭文件罕见地揭示了这一问题的答案。 这份文件是Meta与《Entrepreneur》杂志出版商之间持续进行的法律纠纷...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfkfyz6386415.shtml",
+      "published_at": "2026-12-25T20:32:50+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "雷军直播回应新品计划：目前没有造火箭的计划",
+      "summary": "在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。（21财经）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3220993",
+      "published_at": "2026-12-25T20:26:51+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "*ST启环：收到终止上市事先告知书，深交所拟决定终止公司股票上市交易",
+      "summary": "*ST启环公告，公司于2026年12月25日收到深交所《终止上市事先告知书》（主板函[2026]第316号）。因2026年11月30日至12月25日连续二十个交易日每日股票收盘价均低于1元，触及终止上市情形，深交所拟决定终止公司股票上市交易。公司股票自2026年12月28日开市起停牌，因触及交易类强制退市情形，不进入退市整理期。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3220990",
+      "published_at": "2026-12-25T20:20:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "FADE_RISK",
+      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
+    },
+    {
+      "title": "鲁信创投：拟向关联方鲁信能源投资转让泓奥电力21.89%股权",
+      "summary": "鲁信创投公告，公司及全资子公司山东高新投拟分别向控股股东鲁信集团控股孙公司鲁信能源投资协议转让所持泓奥电力2.03%、19.86%股权，合计21.89%股权、1094.6万股，交易金额合计1565.44万元，构成关联交易。交易完成后公司及山东高新投不再持有泓奥电力股权，预计实现税前投资收益约43.12万元。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3220989",
+      "published_at": "2026-12-25T20:20:27+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "寒冬加码新分子：凯莱英的产能卡位战",
+      "summary": "来源：投资者网-思维财经 【医药视界 】直击大健康行业动态与药企财报，一线政策解读，迅速看懂医药前景。 ‘资本布局与兑现考题。",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsw7087912.shtml",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华普微IPO状态变更为注册生效",
+      "summary": "（来源：财菁在线） 根据深交所最新披露的信息，2026年12月25日，深圳市华普微电子股份有限公司IPO的状态从提交注册变更为注册生效。",
+      "source": "新浪财经",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfkfzc6961812.shtml",
+      "published_at": "2026-12-25T19:57:00+08:00",
       "importance": "B",
       "related_sectors": [
         "市场综合"
@@ -4299,90 +4340,6 @@
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "北方导航：陈阳拟任非独立董事",
-      "summary": "12月25日，北方导航（600435）发布公告，非独立董事陶立春退休，申请辞去非独立董事及相关委员会职务。公司审议通过了选举陈阳为非独立董事候选人的议案...",
-      "source": "新浪财经",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/china/2026-12-25/doc-inkfiztc6424221.shtml",
-      "published_at": "2026-12-25T18:10:30+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "比格餐饮客单价高于披萨同行、自助获得感遭质疑，家族控股叠加 93% 负债率，千店扩张承压",
-      "summary": "出品：新浪财经上市公司研究院 作者：cici 比格餐饮的上市进程停在了2026年7月16日。其于当年1月16日递交的招股书，在六个月审核期满后自动失效，此后至今未再重新递表。",
-      "source": "新浪财经·新浪证券",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfiztc6422117.shtml",
-      "published_at": "2026-12-25T18:08:08+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "中际旭创暴跌七成背后的基金经理“众生相”",
-      "summary": "来源：市值风云 上半年翻倍的77只光模块重仓基金，到了12月24日，已有56只年内收益转负。 作者 |Los 编辑 |小白 12月24日，中际旭创（300308.SZ）盘中一度跌到370.5元...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfizsq0818607.shtml",
-      "published_at": "2026-12-25T18:07:09+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "招商公路：拟向招商局慈善基金会捐赠1500万元",
-      "summary": "（来源：财菁在线）12月25日，招商公路（001965）发布公告，公司拟以自有资金向招商局慈善基金会捐赠公益金1500万元，用于开展扶贫、助医助学、助教助残助孤...",
-      "source": "新浪财经",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/cj/article/2026-12-25/doc-inkfiztc6423534.shtml",
-      "published_at": "2026-12-25T18:05:00+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "A股“零食大王”好想来母公司拟被罚230万元，董事长、副总经理因“个人原因”双双辞任",
-      "summary": "红星资本局12月25日消息，12月24日晚，好想来母公司福建万辰食品集团股份有限公司（万辰集团，300972.SZ）公告，因涉嫌信息披露违法违规，福建证监局拟对公司罚款230万元...",
-      "source": "新浪财经",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfiztc6427922.shtml",
-      "published_at": "2026-12-25T18:02:09+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "东方海洋大涨300%之后，谁还在涨？这些正在创历史新高！",
-      "summary": "来源：证券市场周刊杂志市场号 文 |水岸 12月25日的市场，又是一个“熬人”的行情，但A股还有机会。当天，中信银行、青岛港、招商港口等齐创历史新高。",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-25/doc-inkfivky7114161.shtml",
-      "published_at": "2026-12-25T17:49:33+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4534,20 +4491,6 @@
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T21:34:28+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-      "published_at": "2026-12-24T21:15:01+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -5139,6 +5082,17 @@
   },
   "update_history": [
     {
+      "time_cst": "2026-12-25 23:54:30 CST",
+      "trade_date": "2026-12-25",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "24涨停 / 15炸 / 66跌停",
+      "news_count": 99,
+      "s_news_count": 5,
+      "turnover_trillion": 1.23,
+      "top_mainline": "后量子密码 (82.3分)",
+      "cycle_phase": "退潮期 / 冰点临近"
+    },
+    {
       "time_cst": "2026-12-25 19:25:23 CST",
       "trade_date": "2026-12-25",
       "sources_ok": "12/12",
@@ -5299,17 +5253,6 @@
       "zt_zb_dt": "86涨停 / 31炸 / 10跌停",
       "news_count": 95,
       "s_news_count": 6,
-      "turnover_trillion": 1.36,
-      "top_mainline": "IT服务Ⅱ (92.4分)",
-      "cycle_phase": "分歧震荡期（聚焦主线）"
-    },
-    {
-      "time_cst": "2026-12-22 02:05:15 CST",
-      "trade_date": "2026-12-21",
-      "sources_ok": "12/12",
-      "zt_zb_dt": "86涨停 / 31炸 / 10跌停",
-      "news_count": 101,
-      "s_news_count": 13,
       "turnover_trillion": 1.36,
       "top_mainline": "IT服务Ⅱ (92.4分)",
       "cycle_phase": "分歧震荡期（聚焦主线）"
