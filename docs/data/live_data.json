@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-26 23:03:38 CST",
+  "updated_at_cst": "2026-12-27 02:58:48 CST",
   "trade_date": "2026-12-25",
   "snapshot": {
     "sh_index": 3557.74,
@@ -81,7 +81,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 14 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 13 条（如：Trade Truce Helps Extend Stock Rally…）",
       "verdict_reason": "自动量化判定：当日涨幅 +3.89%（相对沪指 +4.61%），5日累计 +12.31%、20日 +20.79%；板块成交 100.1 亿（占两市 0.81%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -159,7 +159,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 14 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 13 条（如：Trade Truce Helps Extend Stock Rally…）",
       "verdict_reason": "自动量化判定：当日涨幅 -0.25%（相对沪指 +0.47%），5日累计 +3.25%、20日 +4.51%；板块成交 495.0 亿（占两市 4.02%），上涨家数 38/130，实盘涨停 4 只（含 1 只跨日反包穿越活口）。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -237,7 +237,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 14 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 13 条（如：Trade Truce Helps Extend Stock Rally…）",
       "verdict_reason": "自动量化判定：当日涨幅 +2.04%（相对沪指 +2.76%），5日累计 +10.06%、20日 +36.52%；板块成交 39.4 亿（占两市 0.32%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -1095,7 +1095,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 14 条（如：Trade Truce Helps Extend Stock Rally…）",
+      "catalyst": "24h 关联 S/A 级催化 13 条（如：Trade Truce Helps Extend Stock Rally…）",
       "verdict_reason": "自动量化判定：当日涨幅 -2.99%（相对沪指 -2.27%），5日累计 -2.08%、20日 +0.62%；板块成交 492.9 亿（占两市 4.01%），上涨家数 15/123，实盘涨停 2 只；跌停 4 只。",
       "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
       "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
@@ -3396,7 +3396,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3410,7 +3410,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -3542,22 +3542,6 @@
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "12月26日隔夜要闻：美股圣诞休市 汇市清淡交投 伊朗寻求摆脱对原油出口的依赖",
-      "summary": "市场 圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易 宏观 报道：伊朗寻求摆脱对原油出口的依赖 伊朗革命卫队：若遭袭将打击美国人工智能中心 军舰是潜在打击目标...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfmcek6742923.shtml",
-      "published_at": "2026-12-26T06:18:57+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技",
-        "大宗商品与能源",
-        "港股与中概互联"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3747,12 +3731,26 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
+      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+      "published_at": "2026-12-27T02:59:07+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
       "title": "KPMG approves funding package for Australian business amid audit scandal",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3766,7 +3764,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3780,7 +3778,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3794,7 +3792,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3808,7 +3806,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "大消费"
@@ -3822,7 +3820,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3836,7 +3834,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "published_at": "2026-12-27T02:59:07+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3845,15 +3843,72 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "summary": "",
-      "source": "Investing.com",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "source": "BBC Business",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "published_at": "2026-12-26T23:03:51+08:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T02:08:04+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "published_at": "2026-12-27T01:42:30+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "published_at": "2026-12-27T01:15:53+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "美国空军十余架空中加油机飞抵佛罗里达州",
+      "summary": "航班追踪数据显示，美国空军十余架空中加油机于周五和周六飞往佛罗里达州。 五角大楼尚未公开解释这些行动的原因。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfnvpq6313282.shtml",
+      "published_at": "2026-12-27T00:06:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "智利矿业部长：英美资源集团尚不满足铜矿复产条件",
+      "summary": "智利矿业部长表示，即便当局已经解除因环境危机出台的灌溉与食品限制措施，英美资源集团仍远未达到铜矿复产要求。 洛斯布朗塞斯矿俯瞰圣地亚哥，自11月下旬以来...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfnrfz6352107.shtml",
+      "published_at": "2026-12-26T23:40:10+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费",
+        "大宗商品与能源"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -3910,20 +3965,6 @@
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "source": "BBC Business",
-      "region": "overseas",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26T21:45:48+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4210,20 +4251,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-      "published_at": "2026-12-26T19:13:29+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "个人所得税App，更名为“个人税费”",
       "summary": "登录手机应用商店发现，个人所得税App进行了更名，更名为“个人税费”App。苹果App Store、华为应用市场更新日志均显示，此次版本更新提及“优化部分功能的用户体验”。（21财经）",
       "source": "华尔街见闻·A股",
@@ -4435,20 +4462,6 @@
       "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
     },
     {
-      "title": "京冀首条跨省域地铁正式通车",
-      "summary": "12月26日首班车起，京冀首条跨省域地铁北京地铁22号线（红庙—平谷）正式通车运营。线路全长约78公里，共设车站20座，有效串联北京CBD核心区、北京城市副中心...",
-      "source": "新浪财经·澎湃新闻",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmcer6100420.shtml",
-      "published_at": "2026-12-26T05:35:00+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
       "summary": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
       "source": "CNBC Markets",
@@ -4472,20 +4485,6 @@
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "published_at": "2026-12-25T10:26:05+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大宗商品与能源"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -5158,6 +5157,17 @@
   },
   "update_history": [
     {
+      "time_cst": "2026-12-27 02:58:48 CST",
+      "trade_date": "2026-12-25",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "24涨停 / 15炸 / 66跌停",
+      "news_count": 104,
+      "s_news_count": 6,
+      "turnover_trillion": 1.23,
+      "top_mainline": "后量子密码 (82.3分)",
+      "cycle_phase": "退潮期 / 冰点临近"
+    },
+    {
       "time_cst": "2026-12-26 23:03:38 CST",
       "trade_date": "2026-12-25",
       "sources_ok": "12/12",
@@ -5321,17 +5331,6 @@
       "turnover_trillion": 0.74,
       "top_mainline": "光刻机 (65.3分)",
       "cycle_phase": "启动试错期"
-    },
-    {
-      "time_cst": "2026-12-23 04:28:45 CST",
-      "trade_date": "2026-12-22",
-      "sources_ok": "12/12",
-      "zt_zb_dt": "32涨停 / 28炸 / 22跌停",
-      "news_count": 102,
-      "s_news_count": 12,
-      "turnover_trillion": 1.43,
-      "top_mainline": "机器人执行器概念 (71.4分)",
-      "cycle_phase": "退潮期 / 冰点临近"
     }
   ],
   "schedule_windows": [
