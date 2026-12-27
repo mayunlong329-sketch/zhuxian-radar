@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-27 23:31:13 CST",
+  "updated_at_cst": "2026-12-28 02:59:17 CST",
   "trade_date": "2026-12-25",
   "snapshot": {
     "sh_index": 3557.74,
@@ -81,7 +81,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
+      "catalyst": "24h 关联 S/A 级催化 10 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
       "verdict_reason": "自动量化判定：当日涨幅 +3.89%（相对沪指 +4.61%），5日累计 +12.31%、20日 +20.79%；板块成交 100.1 亿（占两市 0.81%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -159,7 +159,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
+      "catalyst": "24h 关联 S/A 级催化 10 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
       "verdict_reason": "自动量化判定：当日涨幅 -0.25%（相对沪指 +0.47%），5日累计 +3.25%、20日 +4.51%；板块成交 495.0 亿（占两市 4.02%），上涨家数 38/130，实盘涨停 4 只（含 1 只跨日反包穿越活口）。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -237,7 +237,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 13 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
       "verdict_reason": "自动量化判定：当日涨幅 +2.04%（相对沪指 +2.76%），5日累计 +10.06%、20日 +36.52%；板块成交 39.4 亿（占两市 0.32%），上涨家数 3/5，实盘涨停 1 只。",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -1095,7 +1095,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
+      "catalyst": "24h 关联 S/A 级催化 10 条（如：Oracle Says It’s Fully Funded. It Needs Open…）",
       "verdict_reason": "自动量化判定：当日涨幅 -2.99%（相对沪指 -2.27%），5日累计 -2.08%、20日 +0.62%；板块成交 492.9 亿（占两市 4.01%），上涨家数 15/123，实盘涨停 2 只；跌停 4 只。",
       "action_guide": "按轮动支线/分歧回调方向处理，严禁重仓追高接力，手中持仓宜借脉冲逢高兑现。",
       "risk_warning": "持续性或资金容量不足，T+1 下追高次日极易缺乏溢价。",
@@ -3351,7 +3351,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3365,7 +3365,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -3475,20 +3475,6 @@
       "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
     },
     {
-      "title": "首日暴涨195%、两天回撤近30%：一只材料新股的国产替代“期权”如何兑现",
-      "summary": "来源：华夏时报 华夏时报记者 黄海婷 胡梦然 深圳报道 上市首日盘中一度冲至约92亿元，两天后总市值回落至61.92亿元。 12月25日，优邦科技（301639.SZ）收报58.05元，跌9...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquez5688698.shtml",
-      "published_at": "2026-12-27T19:57:06+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "上纬新材与地中海度假集团签署战略合作",
       "summary": "据启元机器人官方公众号，近日，上纬新材料科技股份有限公司与地中海度假集团签署战略合作，双方就度假场景的机器人应用达成合作。上纬新材旗下消费级具身智能品牌启元机器人，将作为个人机器人产品的提供方，与地中海度假集团旗下超级度假村、超级度假区及超级文旅目的地展开合作，面向亲子客群打造机器人陪伴互动体验。",
       "source": "华尔街见闻·A股",
@@ -3582,34 +3568,6 @@
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-25T22:01:20+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-      "summary": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
-      "source": "WSJ Markets",
-      "region": "overseas",
-      "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-      "published_at": "2026-12-25T18:30:00+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "source": "BBC Business",
-      "region": "overseas",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-24T22:25:11+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -3718,12 +3676,54 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
+      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+      "published_at": "2026-12-28T02:59:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+      "published_at": "2026-12-28T02:59:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+      "published_at": "2026-12-28T02:59:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
       "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3737,7 +3737,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3751,7 +3751,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3765,7 +3765,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3779,7 +3779,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "published_at": "2026-12-28T02:59:32+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -3788,12 +3788,40 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Israel kills Hezbollah military commander near Beirut",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "title": "以色列媒体爆料：万斯与贝森特向伊朗发送密信",
+      "summary": "以色列媒体报道，大约两周前，美国副总统万斯和财长贝森特向伊朗发送了一份秘密书面信息，提议“在数日内”举行直接谈判，以防止局势升级。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreux0503395.shtml",
+      "published_at": "2026-12-28T02:09:05+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
+      "summary": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。沃达丰12月22日发现...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreut4933445.shtml",
+      "published_at": "2026-12-28T02:04:05+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "特朗普宣布计划禁止从美国向索马里汇款",
+      "summary": "美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。 特朗普声称，数十亿美元的欺诈性福利金已被转移至海外...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreun5670685.shtml",
+      "published_at": "2026-12-28T01:21:32+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3802,12 +3830,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
-      "summary": "",
-      "source": "Investing.com",
+      "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "summary": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+      "source": "WSJ Markets",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+      "published_at": "2026-12-28T00:49:00+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -3816,15 +3844,43 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-      "summary": "",
-      "source": "Investing.com",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "source": "BBC Business",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
-      "published_at": "2026-12-27T23:31:27+08:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-28T00:09:39+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "纳德拉主张限制智能体的系统访问权限",
+      "summary": "微软CEO纳德拉提出，应当将AI智能体视作内部安全风险，因为任何能力足够强、接入重要系统的主体，都有可能出错或者遭到入侵。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfqynv5020883.shtml",
+      "published_at": "2026-12-28T00:09:11+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "共和党参议员施密特主张对古巴实施制裁 而非战争",
+      "summary": "美国共和党参议员埃里克·施密特表示，美国对古巴施加的经济压力已经见效，降低了特朗普采取军事行动的必要性。 一年来美国持续加码对古巴经济施压...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynx5590068.shtml",
+      "published_at": "2026-12-27T23:33:49+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4082,34 +4138,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线",
-      "summary": "来源：雷递 2024年4月，比亚迪董事长王传福出席地平线发布会，宣布征程6系列合作 雷递网 乐天 12月27日 地平线（09660.HK）今日宣布与比亚迪签署为期五年的全方位战略合作...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml",
-      "published_at": "2026-12-27T19:59:40+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "26万股民揪心！连续三日跌停，002607提示退市风险",
-      "summary": "来源：华夏时报 12月27日，中公教育（SZ002607，股价1.02元）披露《中公教育科技股份有限公司股票交易异常波动公告》。公告显示，公司股票于2026年12月23日、12月24日...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfques5816462.shtml",
-      "published_at": "2026-12-27T19:57:06+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "港股与中概互联"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
       "title": "社科院高培勇：实现科技创新与产业创新深度融合的主战场在于企业",
       "summary": "“首先需要强化企业的创新主体地位，着力推动各类创新资源向企业集聚，让创新链和产业链无缝对接，使企业在促进创新链和产业链的结合中唱主角。”中国社会科学院学部委员、原副院长高培勇在近日举办的“三亚财经论坛暨第六届三亚财富管理大会”上说。",
       "source": "华尔街见闻·A股",
@@ -4166,34 +4194,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "股价跌停后，造纸龙头获近16亿债务豁免！",
-      "summary": "来源：资本秘闻 12月25日跌停收盘的ST晨鸣（000488），于12月27日晚间披露公告称，公司获得约15.86亿元债务豁免。 公告显示，为加强对ST晨鸣经营发展的支持力度...",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpwz5133912.shtml",
-      "published_at": "2026-12-27T18:42:44+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "拟被罚300万！百亿A股龙头收“预罚单”！",
-      "summary": "来源：资本秘闻 12月27日晚间，冀中能源（000937）披露公告称，公司、股东峰峰集团及相关当事人收到河北证监局下发的《行政处罚事先告知书》。",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5713422.shtml",
-      "published_at": "2026-12-27T18:42:44+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
       "summary": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
       "source": "WSJ Markets",
@@ -4214,6 +4214,20 @@
       "region": "overseas",
       "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
       "published_at": "2026-12-27T18:30:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Record rush to court before no-fault evictions ended",
+      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T16:03:38+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4452,20 +4466,6 @@
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-24T11:20:17+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-      "source": "BBC Business",
-      "region": "overseas",
-      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-23T23:14:00+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4987,6 +4987,17 @@
   },
   "update_history": [
     {
+      "time_cst": "2026-12-28 02:59:17 CST",
+      "trade_date": "2026-12-25",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "24涨停 / 15炸 / 66跌停",
+      "news_count": 92,
+      "s_news_count": 3,
+      "turnover_trillion": 1.23,
+      "top_mainline": "后量子密码 (82.3分)",
+      "cycle_phase": "退潮期 / 冰点临近"
+    },
+    {
       "time_cst": "2026-12-27 23:31:13 CST",
       "trade_date": "2026-12-25",
       "sources_ok": "12/12",
@@ -5150,17 +5161,6 @@
       "turnover_trillion": 0.78,
       "top_mainline": "汽车零部件 (91.5分)",
       "cycle_phase": "分歧震荡期（聚焦主线）"
-    },
-    {
-      "time_cst": "2026-12-24 04:02:28 CST",
-      "trade_date": "2026-12-23",
-      "sources_ok": "12/12",
-      "zt_zb_dt": "32涨停 / 18炸 / 24跌停",
-      "news_count": 100,
-      "s_news_count": 13,
-      "turnover_trillion": 1.31,
-      "top_mainline": "汽车零部件 (63.8分)",
-      "cycle_phase": "退潮期 / 冰点临近"
     }
   ],
   "schedule_windows": [
