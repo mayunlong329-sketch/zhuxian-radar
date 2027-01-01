@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2027-01-01 11:56:02 CST",
+  "updated_at_cst": "2027-01-01 20:25:55 CST",
   "trade_date": "2026-12-31",
   "snapshot": {
     "sh_index": 3610.97,
@@ -81,7 +81,7 @@
           "tag": "1连板 · 12天7板 · 首封09:55:36"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.06%（相对沪指 +6.30%），5日累计 +7.54%、20日 +5.39%；板块成交 833.2 亿（占两市 6.36%），上涨家数 130/130，实盘涨停 19 只（含 1 只跨日反包穿越活口）；炸板 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -159,7 +159,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +12.39%（相对沪指 +11.63%），5日累计 +25.51%、20日 +45.92%；板块成交 108.8 亿（占两市 0.83%），上涨家数 5/5，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -237,7 +237,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 18 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.48%（相对沪指 +6.72%），5日累计 +8.98%、20日 +11.39%；板块成交 346.0 亿（占两市 2.64%），上涨家数 44/44，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -393,7 +393,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +6.94%（相对沪指 +6.18%），5日累计 +3.25%、20日 -3.40%；板块成交 655.9 亿（占两市 5.01%），上涨家数 117/122，实盘涨停 11 只；炸板 1 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -409,6 +409,84 @@
         {
           "date": "12-31",
           "event": "当日 +6.94%，涨股比 117/122，涨停 11 只，炸板 1 只，成交 655.9 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801093",
+      "name": "汽车零部件（行业）",
+      "raw_name": "汽车零部件",
+      "board_type": "行业",
+      "daily_change": 3.26,
+      "change_d5": -1.72,
+      "change_d20": 4.5,
+      "turnover_bn": 517.4,
+      "turnover_share": 3.95,
+      "zgb": "230/244",
+      "zljlr_yi": 14.08,
+      "limit_up_count": 6,
+      "broken_count": 2,
+      "limit_down_count": 0,
+      "max_board_height": "天普股份 3天3板",
+      "anti_divergence_score": 11.5,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 20.0,
+      "index_resonance_score": 12.5,
+      "logic_ceiling_score": 12.5,
+      "total_score": 81.5,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线（待分歧验证）",
+      "stage": "首日/低位启动 · 待次日验证",
+      "leaders": {
+        "core_dragon": {
+          "name": "天普股份",
+          "code": "605255",
+          "price": 32.79,
+          "pct": 10.0,
+          "turnover_yi": 2.24,
+          "tag": "3连板 · 3天3板 · 首封14:19:14"
+        },
+        "catchup_dragon": {
+          "name": "宁波华翔",
+          "code": "002048",
+          "price": 22.86,
+          "pct": 10.01,
+          "turnover_yi": 10.97,
+          "tag": "1连板 · 3天2板 · 首封10:00:18"
+        },
+        "zhongjun": {
+          "name": "汽车零部件板块容量",
+          "code": "pt01801093",
+          "price": 0,
+          "pct": 3.26,
+          "turnover_yi": 517.4,
+          "tag": "板块成交517.4亿 · 5日主力-17.7亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 6 条（如：美加汽车贸易战为何再起？王瑞彬：美方此举是希望在加大谈判筹码和延缓产业冲击之间寻求平衡…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +3.26%（相对沪指 +2.50%），5日累计 -1.72%、20日 +4.50%；板块成交 517.4 亿（占两市 3.95%），上涨家数 230/244，实盘涨停 6 只；炸板 2 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +4.50%，主力净流 +27.0 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 -1.72%，主力净流 -17.7 亿"
+        },
+        {
+          "date": "12-31",
+          "event": "当日 +3.26%，涨股比 230/244，涨停 6 只，炸板 2 只，成交 517.4 亿"
         }
       ]
     },
@@ -491,162 +569,6 @@
       ]
     },
     {
-      "code": "pt02GN2019",
-      "name": "数据安全（概念）",
-      "raw_name": "数据安全",
-      "board_type": "概念",
-      "daily_change": 7.77,
-      "change_d5": 7.96,
-      "change_d20": 6.1,
-      "turnover_bn": 1462.9,
-      "turnover_share": 11.17,
-      "zgb": "168/170",
-      "zljlr_yi": 121.15,
-      "limit_up_count": 1,
-      "broken_count": 0,
-      "limit_down_count": 0,
-      "max_board_height": "迪普科技 首板",
-      "anti_divergence_score": 15.7,
-      "capital_capacity_score": 25.0,
-      "echelon_rotation_score": 13.4,
-      "index_resonance_score": 15.0,
-      "logic_ceiling_score": 12.0,
-      "total_score": 81.1,
-      "verdict": "TRUE_MAINLINE",
-      "verdict_label": "确认真主线",
-      "stage": "主升加速 · 板块普涨",
-      "leaders": {
-        "core_dragon": {
-          "name": "迪普科技",
-          "code": "300768",
-          "price": 25.13,
-          "pct": 20.01,
-          "turnover_yi": 16.08,
-          "tag": "1连板 · 1天1板 · 首封13:58:15"
-        },
-        "catchup_dragon": {
-          "name": "暂无明确低位补涨",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "观察明日1进2竞价"
-        },
-        "zhongjun": {
-          "name": "数据安全板块容量",
-          "code": "pt02GN2019",
-          "price": 0,
-          "pct": 7.77,
-          "turnover_yi": 1462.9,
-          "tag": "板块成交1462.9亿 · 5日主力+167.6亿"
-        },
-        "crossing_dragon": {
-          "name": "暂无反包穿越活口",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "需经历强分歧反包验证"
-        }
-      },
-      "catalyst": "24h 关联 S/A 级催化 5 条（如：2026年上海机场三大生产运输指标再创历史新高…）",
-      "verdict_reason": "自动量化判定：当日涨幅 +7.77%（相对沪指 +7.01%），5日累计 +7.96%、20日 +6.10%；板块成交 1462.9 亿（占两市 11.17%），上涨家数 168/170，实盘涨停 1 只。",
-      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
-      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
-      "divergence_log": [
-        {
-          "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +6.10%，主力净流 +31.0 亿"
-        },
-        {
-          "date": "5日强度",
-          "event": "近5个交易日累计涨跌 +7.96%，主力净流 +167.6 亿"
-        },
-        {
-          "date": "12-31",
-          "event": "当日 +7.77%，涨股比 168/170，涨停 1 只，炸板 0 只，成交 1462.9 亿"
-        }
-      ]
-    },
-    {
-      "code": "pt01801055",
-      "name": "工业金属（行业）",
-      "raw_name": "工业金属",
-      "board_type": "行业",
-      "daily_change": 6.31,
-      "change_d5": 4.5,
-      "change_d20": 2.92,
-      "turnover_bn": 431.5,
-      "turnover_share": 3.29,
-      "zgb": "57/59",
-      "zljlr_yi": 46.17,
-      "limit_up_count": 4,
-      "broken_count": 1,
-      "limit_down_count": 0,
-      "max_board_height": "洛阳钼业 首板",
-      "anti_divergence_score": 12.8,
-      "capital_capacity_score": 25.0,
-      "echelon_rotation_score": 20.0,
-      "index_resonance_score": 15.0,
-      "logic_ceiling_score": 7.6,
-      "total_score": 80.4,
-      "verdict": "TRUE_MAINLINE",
-      "verdict_label": "确认真主线",
-      "stage": "震荡走强 · 换手上行",
-      "leaders": {
-        "core_dragon": {
-          "name": "洛阳钼业",
-          "code": "603993",
-          "price": 13.38,
-          "pct": 10.03,
-          "turnover_yi": 53.09,
-          "tag": "1连板 · 1天1板 · 首封11:27:35"
-        },
-        "catchup_dragon": {
-          "name": "北方铜业",
-          "code": "000737",
-          "price": 10.05,
-          "pct": 9.96,
-          "turnover_yi": 10.62,
-          "tag": "1连板 · 1天1板 · 首封13:02:18"
-        },
-        "zhongjun": {
-          "name": "洛阳钼业",
-          "code": "603993",
-          "price": 13.38,
-          "pct": 10.03,
-          "turnover_yi": 53.09,
-          "tag": "全A成交前60 · 5日+6.9%"
-        },
-        "crossing_dragon": {
-          "name": "暂无反包穿越活口",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "需经历强分歧反包验证"
-        }
-      },
-      "catalyst": "24h 关联 S/A 级催化 1 条（如：特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅…）",
-      "verdict_reason": "自动量化判定：当日涨幅 +6.31%（相对沪指 +5.55%），5日累计 +4.50%、20日 +2.92%；板块成交 431.5 亿（占两市 3.29%），上涨家数 57/59，实盘涨停 4 只；炸板 1 只。",
-      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
-      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
-      "divergence_log": [
-        {
-          "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +2.92%，主力净流 -9.9 亿"
-        },
-        {
-          "date": "5日强度",
-          "event": "近5个交易日累计涨跌 +4.50%，主力净流 +20.6 亿"
-        },
-        {
-          "date": "12-31",
-          "event": "当日 +6.31%，涨股比 57/59，涨停 4 只，炸板 1 只，成交 431.5 亿"
-        }
-      ]
-    },
-    {
       "code": "pt02GN2303",
       "name": "量子计算（概念）",
       "raw_name": "量子计算",
@@ -705,7 +627,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.12%（相对沪指 +6.36%），5日累计 +7.98%、20日 +8.02%；板块成交 135.4 亿（占两市 1.03%），上涨家数 19/19，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -725,54 +647,54 @@
       ]
     },
     {
-      "code": "pt01801093",
-      "name": "汽车零部件（行业）",
-      "raw_name": "汽车零部件",
+      "code": "pt01801055",
+      "name": "工业金属（行业）",
+      "raw_name": "工业金属",
       "board_type": "行业",
-      "daily_change": 3.26,
-      "change_d5": -1.72,
-      "change_d20": 4.5,
-      "turnover_bn": 517.4,
-      "turnover_share": 3.95,
-      "zgb": "230/244",
-      "zljlr_yi": 14.08,
-      "limit_up_count": 6,
-      "broken_count": 2,
+      "daily_change": 6.31,
+      "change_d5": 4.5,
+      "change_d20": 2.92,
+      "turnover_bn": 431.5,
+      "turnover_share": 3.29,
+      "zgb": "57/59",
+      "zljlr_yi": 46.17,
+      "limit_up_count": 4,
+      "broken_count": 1,
       "limit_down_count": 0,
-      "max_board_height": "天普股份 3天3板",
-      "anti_divergence_score": 11.5,
+      "max_board_height": "洛阳钼业 首板",
+      "anti_divergence_score": 12.8,
       "capital_capacity_score": 25.0,
       "echelon_rotation_score": 20.0,
-      "index_resonance_score": 12.5,
-      "logic_ceiling_score": 10.7,
-      "total_score": 79.7,
-      "verdict": "WATCH_CANDIDATE",
-      "verdict_label": "潜在主线（待分歧验证）",
-      "stage": "首日/低位启动 · 待次日验证",
+      "index_resonance_score": 15.0,
+      "logic_ceiling_score": 6.7,
+      "total_score": 79.5,
+      "verdict": "TRUE_MAINLINE",
+      "verdict_label": "确认真主线",
+      "stage": "震荡走强 · 换手上行",
       "leaders": {
         "core_dragon": {
-          "name": "天普股份",
-          "code": "605255",
-          "price": 32.79,
-          "pct": 10.0,
-          "turnover_yi": 2.24,
-          "tag": "3连板 · 3天3板 · 首封14:19:14"
+          "name": "洛阳钼业",
+          "code": "603993",
+          "price": 13.38,
+          "pct": 10.03,
+          "turnover_yi": 53.09,
+          "tag": "1连板 · 1天1板 · 首封11:27:35"
         },
         "catchup_dragon": {
-          "name": "宁波华翔",
-          "code": "002048",
-          "price": 22.86,
-          "pct": 10.01,
-          "turnover_yi": 10.97,
-          "tag": "1连板 · 3天2板 · 首封10:00:18"
+          "name": "北方铜业",
+          "code": "000737",
+          "price": 10.05,
+          "pct": 9.96,
+          "turnover_yi": 10.62,
+          "tag": "1连板 · 1天1板 · 首封13:02:18"
         },
         "zhongjun": {
-          "name": "汽车零部件板块容量",
-          "code": "pt01801093",
-          "price": 0,
-          "pct": 3.26,
-          "turnover_yi": 517.4,
-          "tag": "板块成交517.4亿 · 5日主力-17.7亿"
+          "name": "洛阳钼业",
+          "code": "603993",
+          "price": 13.38,
+          "pct": 10.03,
+          "turnover_yi": 53.09,
+          "tag": "全A成交前60 · 5日+6.9%"
         },
         "crossing_dragon": {
           "name": "暂无反包穿越活口",
@@ -783,22 +705,100 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 4 条（如：美对加汽车关税升至35%，留10%豁免口子——北美供应链再迎震荡…）",
-      "verdict_reason": "自动量化判定：当日涨幅 +3.26%（相对沪指 +2.50%），5日累计 -1.72%、20日 +4.50%；板块成交 517.4 亿（占两市 3.95%），上涨家数 230/244，实盘涨停 6 只；炸板 2 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
-      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
-      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
+      "verdict_reason": "自动量化判定：当日涨幅 +6.31%（相对沪指 +5.55%），5日累计 +4.50%、20日 +2.92%；板块成交 431.5 亿（占两市 3.29%），上涨家数 57/59，实盘涨停 4 只；炸板 1 只。",
+      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
+      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
       "divergence_log": [
         {
           "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +4.50%，主力净流 +27.0 亿"
+          "event": "近20个交易日累计涨跌 +2.92%，主力净流 -9.9 亿"
         },
         {
           "date": "5日强度",
-          "event": "近5个交易日累计涨跌 -1.72%，主力净流 -17.7 亿"
+          "event": "近5个交易日累计涨跌 +4.50%，主力净流 +20.6 亿"
         },
         {
           "date": "12-31",
-          "event": "当日 +3.26%，涨股比 230/244，涨停 6 只，炸板 2 只，成交 517.4 亿"
+          "event": "当日 +6.31%，涨股比 57/59，涨停 4 只，炸板 1 只，成交 431.5 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt02GN2019",
+      "name": "数据安全（概念）",
+      "raw_name": "数据安全",
+      "board_type": "概念",
+      "daily_change": 7.77,
+      "change_d5": 7.96,
+      "change_d20": 6.1,
+      "turnover_bn": 1462.9,
+      "turnover_share": 11.17,
+      "zgb": "168/170",
+      "zljlr_yi": 121.15,
+      "limit_up_count": 1,
+      "broken_count": 0,
+      "limit_down_count": 0,
+      "max_board_height": "迪普科技 首板",
+      "anti_divergence_score": 15.7,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 13.4,
+      "index_resonance_score": 15.0,
+      "logic_ceiling_score": 9.3,
+      "total_score": 78.4,
+      "verdict": "TRUE_MAINLINE",
+      "verdict_label": "确认真主线",
+      "stage": "主升加速 · 板块普涨",
+      "leaders": {
+        "core_dragon": {
+          "name": "迪普科技",
+          "code": "300768",
+          "price": 25.13,
+          "pct": 20.01,
+          "turnover_yi": 16.08,
+          "tag": "1连板 · 1天1板 · 首封13:58:15"
+        },
+        "catchup_dragon": {
+          "name": "暂无明确低位补涨",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "观察明日1进2竞价"
+        },
+        "zhongjun": {
+          "name": "数据安全板块容量",
+          "code": "pt02GN2019",
+          "price": 0,
+          "pct": 7.77,
+          "turnover_yi": 1462.9,
+          "tag": "板块成交1462.9亿 · 5日主力+167.6亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 2 条（如：刘国中在北京调研农业普查工作时强调 精心组织开展现场登记 高质量完成农业普查任务…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +7.77%（相对沪指 +7.01%），5日累计 +7.96%、20日 +6.10%；板块成交 1462.9 亿（占两市 11.17%），上涨家数 168/170，实盘涨停 1 只。",
+      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
+      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +6.10%，主力净流 +31.0 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 +7.96%，主力净流 +167.6 亿"
+        },
+        {
+          "date": "12-31",
+          "event": "当日 +7.77%，涨股比 168/170，涨停 1 只，炸板 0 只，成交 1462.9 亿"
         }
       ]
     },
@@ -861,7 +861,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
       "verdict_reason": "自动量化判定：当日涨幅 +6.10%（相对沪指 +5.34%），5日累计 +5.74%、20日 +0.30%；板块成交 692.7 亿（占两市 5.29%），上涨家数 96/99，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -881,38 +881,38 @@
       ]
     },
     {
-      "code": "pt02GN2325",
-      "name": "电子签名（概念）",
-      "raw_name": "电子签名",
+      "code": "pt02003655",
+      "name": "网络安全（概念）",
+      "raw_name": "网络安全",
       "board_type": "概念",
-      "daily_change": 8.6,
-      "change_d5": 14.74,
-      "change_d20": 23.98,
-      "turnover_bn": 45.2,
-      "turnover_share": 0.35,
-      "zgb": "5/5",
-      "zljlr_yi": 5.32,
-      "limit_up_count": 0,
+      "daily_change": 6.98,
+      "change_d5": 7.72,
+      "change_d20": 5.08,
+      "turnover_bn": 1641.0,
+      "turnover_share": 12.53,
+      "zgb": "189/197",
+      "zljlr_yi": 116.67,
+      "limit_up_count": 1,
       "broken_count": 0,
       "limit_down_count": 0,
-      "max_board_height": "数字认证 (+11.44%)",
-      "anti_divergence_score": 20.5,
-      "capital_capacity_score": 17.9,
-      "echelon_rotation_score": 11.0,
-      "index_resonance_score": 13.3,
-      "logic_ceiling_score": 15.0,
-      "total_score": 77.7,
+      "max_board_height": "迪普科技 首板",
+      "anti_divergence_score": 15.3,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 13.4,
+      "index_resonance_score": 15.0,
+      "logic_ceiling_score": 9.1,
+      "total_score": 77.8,
       "verdict": "TRUE_MAINLINE",
       "verdict_label": "确认真主线",
       "stage": "主升加速 · 板块普涨",
       "leaders": {
         "core_dragon": {
-          "name": "数字认证",
-          "code": "300579",
-          "price": 34.3,
-          "pct": 11.44,
-          "turnover_yi": 0,
-          "tag": "当日板块领涨先锋"
+          "name": "迪普科技",
+          "code": "300768",
+          "price": 25.13,
+          "pct": 20.01,
+          "turnover_yi": 16.08,
+          "tag": "1连板 · 1天1板 · 首封13:58:15"
         },
         "catchup_dragon": {
           "name": "暂无明确低位补涨",
@@ -923,12 +923,12 @@
           "tag": "观察明日1进2竞价"
         },
         "zhongjun": {
-          "name": "电子签名板块容量",
-          "code": "pt02GN2325",
+          "name": "网络安全板块容量",
+          "code": "pt02003655",
           "price": 0,
-          "pct": 8.6,
-          "turnover_yi": 45.2,
-          "tag": "板块成交45.2亿 · 5日主力+11.7亿"
+          "pct": 6.98,
+          "turnover_yi": 1641.0,
+          "tag": "板块成交1641.0亿 · 5日主力+160.7亿"
         },
         "crossing_dragon": {
           "name": "暂无反包穿越活口",
@@ -939,22 +939,22 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
-      "verdict_reason": "自动量化判定：当日涨幅 +8.60%（相对沪指 +7.84%），5日累计 +14.74%、20日 +23.98%；板块成交 45.2 亿（占两市 0.35%），上涨家数 5/5，实盘涨停 0 只。",
+      "catalyst": "24h 关联 S/A 级催化 2 条（如：印度央行强化网络安全举措，保护国内银行…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +6.98%（相对沪指 +6.22%），5日累计 +7.72%、20日 +5.08%；板块成交 1641.0 亿（占两市 12.53%），上涨家数 189/197，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
       "divergence_log": [
         {
           "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +23.98%，主力净流 +14.1 亿"
+          "event": "近20个交易日累计涨跌 +5.08%，主力净流 -77.8 亿"
         },
         {
           "date": "5日强度",
-          "event": "近5个交易日累计涨跌 +14.74%，主力净流 +11.7 亿"
+          "event": "近5个交易日累计涨跌 +7.72%，主力净流 +160.7 亿"
         },
         {
           "date": "12-31",
-          "event": "当日 +8.60%，涨股比 5/5，涨停 0 只，炸板 0 只，成交 45.2 亿"
+          "event": "当日 +6.98%，涨股比 189/197，涨停 1 只，炸板 0 只，成交 1641.0 亿"
         }
       ]
     },
@@ -1037,30 +1037,30 @@
       ]
     },
     {
-      "code": "pt02003655",
-      "name": "网络安全（概念）",
-      "raw_name": "网络安全",
+      "code": "pt02003696",
+      "name": "国产软件（概念）",
+      "raw_name": "国产软件",
       "board_type": "概念",
-      "daily_change": 6.98,
-      "change_d5": 7.72,
-      "change_d20": 5.08,
-      "turnover_bn": 1641.0,
-      "turnover_share": 12.53,
-      "zgb": "189/197",
-      "zljlr_yi": 116.67,
+      "daily_change": 5.96,
+      "change_d5": 3.67,
+      "change_d20": -1.27,
+      "turnover_bn": 1503.0,
+      "turnover_share": 11.47,
+      "zgb": "241/248",
+      "zljlr_yi": 83.74,
       "limit_up_count": 1,
       "broken_count": 0,
       "limit_down_count": 0,
       "max_board_height": "迪普科技 首板",
-      "anti_divergence_score": 15.3,
+      "anti_divergence_score": 11.3,
       "capital_capacity_score": 25.0,
       "echelon_rotation_score": 13.4,
       "index_resonance_score": 15.0,
-      "logic_ceiling_score": 7.3,
-      "total_score": 76.0,
-      "verdict": "TRUE_MAINLINE",
-      "verdict_label": "确认真主线",
-      "stage": "主升加速 · 板块普涨",
+      "logic_ceiling_score": 11.2,
+      "total_score": 75.9,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线（待分歧验证）",
+      "stage": "震荡走强 · 换手上行",
       "leaders": {
         "core_dragon": {
           "name": "迪普科技",
@@ -1079,12 +1079,12 @@
           "tag": "观察明日1进2竞价"
         },
         "zhongjun": {
-          "name": "网络安全板块容量",
-          "code": "pt02003655",
+          "name": "国产软件板块容量",
+          "code": "pt02003696",
           "price": 0,
-          "pct": 6.98,
-          "turnover_yi": 1641.0,
-          "tag": "板块成交1641.0亿 · 5日主力+160.7亿"
+          "pct": 5.96,
+          "turnover_yi": 1503.0,
+          "tag": "板块成交1503.0亿 · 5日主力+61.4亿"
         },
         "crossing_dragon": {
           "name": "暂无反包穿越活口",
@@ -1095,22 +1095,22 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 0 条；当前以资金盘面趋势驱动为主。",
-      "verdict_reason": "自动量化判定：当日涨幅 +6.98%（相对沪指 +6.22%），5日累计 +7.72%、20日 +5.08%；板块成交 1641.0 亿（占两市 12.53%），上涨家数 189/197，实盘涨停 1 只。",
-      "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
-      "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
+      "catalyst": "24h 关联 S/A 级催化 16 条（如：Anthropic says Claude ‘unintentionally’ sent…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +5.96%（相对沪指 +5.20%），5日累计 +3.67%、20日 -1.27%；板块成交 1503.0 亿（占两市 11.47%），上涨家数 241/248，实盘涨停 1 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
       "divergence_log": [
         {
           "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +5.08%，主力净流 -77.8 亿"
+          "event": "近20个交易日累计涨跌 -1.27%，主力净流 -251.2 亿"
         },
         {
           "date": "5日强度",
-          "event": "近5个交易日累计涨跌 +7.72%，主力净流 +160.7 亿"
+          "event": "近5个交易日累计涨跌 +3.67%，主力净流 +61.4 亿"
         },
         {
           "date": "12-31",
-          "event": "当日 +6.98%，涨股比 189/197，涨停 1 只，炸板 0 只，成交 1641.0 亿"
+          "event": "当日 +5.96%，涨股比 241/248，涨停 1 只，炸板 0 只，成交 1503.0 亿"
         }
       ]
     }
@@ -4002,12 +4002,12 @@
   },
   "news": [
     {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "published_at": "2027-01-01T11:56:15+08:00",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技"
@@ -4016,12 +4016,26 @@
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "美对加汽车关税升至35%，留10%豁免口子——北美供应链再迎震荡",
-      "summary": "美国总统特朗普于12月31日采取行动，将美国对加拿大汽车及零部件的进口关税上调至35%。尽管这一举措相较于他此前发出的更高关税威胁有所退步...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakk4364400.shtml",
-      "published_at": "2027-01-01T11:26:24+08:00",
+      "title": "印度取消柴油出口关税",
+      "summary": "印度取消柴油出口关税。（彭博）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224637",
+      "published_at": "2027-01-01T19:57:05+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "FADE_RISK",
+      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
+    },
+    {
+      "title": "美加汽车贸易战为何再起？王瑞彬：美方此举是希望在加大谈判筹码和延缓产业冲击之间寻求平衡",
+      "summary": "当地时间2026年12月31日，美国白宫发布由总统特朗普签署的公告，宣布对加拿大乘用车加征关税，税率将从目前的25%提高至35%，并对汽车核心零部件征收35%的关税。针对美国最新关税措施，加拿大总理卡尼和总理府随即做出强硬回应。 中国国际问题研究院世界经济与发展研究所所长王瑞彬表示：美方此举是希望在加大谈判筹码和延缓产业冲击之间寻求平衡。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224626",
+      "published_at": "2027-01-01T18:31:30+08:00",
       "importance": "S",
       "related_sectors": [
         "汽车与机器人"
@@ -4030,60 +4044,47 @@
       "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
     },
     {
-      "title": "精炼铜突遭15%关税、2028年翻倍至30%！期铜盘中创历史最大涨幅",
-      "summary": "美国政府意外宣布对进口精炼铜征收15%的关税，直接点燃了市场对全球铜供应进一步紧缩的担忧，推动国际铜价在2026年最后一个交易日出现历史性飙升。",
-      "source": "新浪财经·环球市场播报",
+      "title": "刘国中在北京调研农业普查工作时强调 精心组织开展现场登记 高质量完成农业普查任务",
+      "summary": "中共中央政治局委员、国务院副总理刘国中1日上午到北京调研农业普查工作。他强调，第四次全国农业普查是一项重大国情国力调查，要落实中央经济工作会议、中央农村工作会议部署，加强组织领导，强化普查保障，精心组织开展现场登记，确保普查数据真实准确、完整可信，如期高质量完成各项普查任务。（新华社）",
+      "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9988905.shtml",
-      "published_at": "2027-01-01T11:23:29+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "印度央行行长称加息对经济增长影响有限",
-      "summary": "印度央行行长桑杰·马尔霍特拉（Sanjay Malhotra）表示，印度经济足够强劲，能够抵御12月份大幅加息带来的冲击；他同时淡化了人们对经济放缓的担忧。",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9985496.shtml",
-      "published_at": "2027-01-01T11:16:21+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224624",
+      "published_at": "2027-01-01T18:14:10+08:00",
       "importance": "S",
       "related_sectors": [
         "宏观与利率汇率"
       ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
-      "title": "特朗普祭出15%精炼铜关税且2028年将翻倍，国际铜价创2025年7月以来最大单日涨幅",
-      "summary": "美国贸易保护主义大棒在2026年岁末正式挥向全球工业金属核心品种——铜。 12月31日，白宫正式宣布自2027年1月1日起对进口精炼铜征收15%的关税...",
+      "title": "国务院安委办等三部门调度元旦假期安全防范工作",
+      "summary": "国务院安委办、国家防减救灾办、应急管理部视频调度元旦假期安全防范工作，部署各地各有关部门抓实抓细安全防范责任措施，确保安全形势持续稳定，为人民群众欢度节日营造平安祥和的社会环境。（央视）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224617",
+      "published_at": "2027-01-01T17:19:00+08:00",
+      "importance": "S",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
+    },
+    {
+      "title": "印度央行强化网络安全举措，保护国内银行",
+      "summary": "印度央行正加大力度保护本国金融系统免受网络攻击，开展模拟攻击演练，并协助小型贷款机构加强防御。 印度央行行长桑贾伊·马尔霍特拉周五接受采访时表示...",
       "source": "新浪财经·环球市场播报",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0561526.shtml",
-      "published_at": "2027-01-01T11:07:38+08:00",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4252098.shtml",
+      "published_at": "2027-01-01T15:54:08+08:00",
       "importance": "S",
       "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "全球央行集体“叛变”：2026，降息梦碎的加息年！",
-      "summary": "来源：格隆汇 2026年，全球央行货币政策以“急转弯”收官。 年初，市场还在讨论“降息终点”；年底，全球央行上演加息僵局。 2月底，美以空袭伊朗成为全年资产价格与政策路径的...",
-      "source": "新浪财经·滚动播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcakr5599813.shtml",
-      "published_at": "2027-01-01T10:31:20+08:00",
-      "importance": "S",
-      "related_sectors": [
+        "高股息与红利",
         "宏观与利率汇率"
       ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
       "title": "Trump hikes Canada auto tariffs to 35%",
@@ -4095,21 +4096,6 @@
       "importance": "S",
       "related_sectors": [
         "宏观与利率汇率"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "published_at": "2027-01-01T03:21:31+08:00",
-      "importance": "S",
-      "related_sectors": [
-        "宏观与利率汇率",
-        "大宗商品与能源"
       ],
       "tape_feedback": "FADE_RISK",
       "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
@@ -4130,26 +4116,12 @@
       "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
-      "title": "China court declares Evergrande’s main property unit bankrupt",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
-      "published_at": "2027-01-01T11:56:15+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
-      "published_at": "2027-01-01T11:56:15+08:00",
+      "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -4158,41 +4130,26 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "10年期美债收益率年末飙升至5.2%创26年纪录，美股“四连跌”黯然收官2026",
-      "summary": "在通胀幽灵重现与地缘政治阴云的双重夹击下，美国金融市场以剧烈的“股债双杀”为2026年画上了句号。 12月31日，基准10年期美国国债收益率单日暴涨逾14个基点，收于5...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0557094.shtml",
-      "published_at": "2027-01-01T10:57:27+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率",
-        "港股与中概互联"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "地缘火药桶再度引爆，国际油价创五年最大年度涨幅，美伊对抗与红海雷区或成2027年最大黑天鹅",
-      "summary": "在2026年的最后一个交易日，全球原油市场以剧烈的跳涨收官，创下自2021年以来的最大年度涨幅。 推动这一轮年末行情的核心动力并非来自传统的季节性需求...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakm9975558.shtml",
-      "published_at": "2027-01-01T10:55:24+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "2026年上海机场三大生产运输指标再创历史新高",
-      "summary": "据上海机场集团消息，根据快报统计数据，2026年上海机场全年进出港航班量达到85万架次，同比增长1.6%；旅客吞吐量超过1.39亿人次，同比增长3.2%；货邮吞吐量突破510万吨，同比增长13%，三大生产运输指标再创历史新高。",
-      "source": "华尔街见闻·全球",
+      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+      "summary": "",
+      "source": "Investing.com",
       "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224576",
-      "published_at": "2027-01-01T10:19:53+08:00",
+      "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+      "published_at": "2027-01-01T20:26:19+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "China vows countermeasures over US law banning Chinese cars",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4201,12 +4158,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "上海2026全年二手房成交突破29万套，创下近5年来新高",
-      "summary": "安居客上海统计显示，全年内累计网签292418套（含商业），比2025年多卖38303套，同比增长约15%，创下近5年来新高。其中，12月单月二手房成交24183套（含商业），已连续10个月突破2.3万套、连续3个月突破2.4万套。房价方面，国家统计局数据显示，自2026年2月以来，上海二手房价连续10个月环比上涨，并在同年9月首次实现同比回升、到11月同比涨幅扩大至3.3%。（一财）",
+      "title": "万亿分之一秒内实现逆转，新方法有望大幅提升电子设备运算速度",
+      "summary": "据科技日报，德国雷根斯堡大学研究团队发现，无需借助磁场，仅利用光的电场，就能在不到万亿分之一秒的时间内逆转电子自旋方向，使原本不具有磁性的材料表面短暂呈现磁性。这种操控电子自旋的速率约为传统电子设备时钟频率的1000倍，为突破现有电子设备的信息处理速度极限开辟了新路径。相关研究成果发表于新一期《自然·光子学》杂志。",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224574",
-      "published_at": "2027-01-01T10:16:57+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224638",
+      "published_at": "2027-01-01T20:23:49+08:00",
       "importance": "A",
       "related_sectors": [
         "市场综合"
@@ -4215,12 +4172,40 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "何小鹏新年致辞：2027年期望海外销量翻倍以上增长，图灵AI智驾陆续登陆欧洲、东南亚、中东等",
-      "summary": "小鹏汽车董事长何小鹏发微博称，2026年小鹏汽车已进入全球85个国家和地区，12月交付量再创新高，连续2个月超6万台，单月、季度及全年交付量均创历史新高；机器人IRON已下线，Robotaxi也在广州正式面向公众开放。2027年，小鹏将推出更多面向全球市场的新车型，期望海外销量实现翻倍以上增长，同时推动图灵AI智驾陆续在欧洲、东南亚、中东等更多国家和地区开放。此外，小鹏机器人将走进汽车门店、机场等日常场景，公司也将围绕图灵芯片、第二代V",
+      "title": "马斯克称 SpaceX 不会限制其新 Grok 模型用于竞争对手的 AI 研究",
+      "summary": "埃隆·马斯克卷入了硅谷一场热门争论：究竟哪款 AI 可以用来改进 AI？ 马斯克周四表示，SpaceX 不会限制人们将其迄今最强的模型 Grok 5 用于竞争对手的 AI 研究。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpz9744375.shtml",
+      "published_at": "2027-01-01T19:58:29+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "published_at": "2027-01-01T18:53:21+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "李斌2027新年全员信：预计Q4纯电渗透率有望破三分之二，今年大圆柱电池量产、再建千座换电站",
+      "summary": "蔚来创始人李斌发布2027年新年全员信。信中披露，2026年蔚来、乐道、萤火虫三品牌共交付404,451台，同比增长24.1%，创历史新高，下半年终端交付量和成交均价均超过主流豪华品牌。技术方面，神玑芯片公司已完成独立拆分及两轮融资，5nm智驾芯片NX9031X累计装车超50万颗；自研大圆柱电池已小规模生产，计划今年量产上车。展望2027年，李斌预计Q4纯电新车渗透率有望突破三分之二。新一年蔚来将上市第三代ES6，乐道二季度推出智能双舱",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224572",
-      "published_at": "2027-01-01T10:07:24+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224625",
+      "published_at": "2027-01-01T18:27:53+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技",
@@ -4230,12 +4215,85 @@
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "2026深圳市人工智能生态大会举行，深圳模力营新主营启用",
-      "summary": "据深圳特区报，2026年12月31日，2026深圳市人工智能生态大会在南山智城举行。市委副书记、市长李运出席活动并致辞。李运代表市委、市政府向大会召开和模力营新主营启用表示祝贺。他说，深圳将锚定打造全球人工智能先锋城市目标，加快向上游挺进、向下游延伸，聚焦人工智能所需的芯片、模型、数据、算力等领域，加大政策支持和资源投入，深入实施“人工智能+”行动，开发开放更多应用示范场景，完善人工智能安全防护体系，培育智能经济新形态。深圳将一如既往做",
+      "title": "韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元",
+      "summary": "2026年韩国股市，上演了一场激烈的资金博弈：外资抛出天量卖盘，个人投资者、机构以及其他法人接力承接。尤其受益于三星电子、SK海力士大规模回购...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthi5458106.shtml",
+      "published_at": "2027-01-01T18:14:04+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "比亚迪李云飞：比亚迪2026年销售超460万辆",
+      "summary": "比亚迪李云飞宣布，比亚迪2026年销售超460万辆，海外年销量首次突破180万辆，同比增长76.5%。",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224565",
-      "published_at": "2027-01-01T09:25:43+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224619",
+      "published_at": "2027-01-01T17:25:25+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "中国机电产品进出口商会回应美方将《2026年网联汽车安全法案》签署成法：严重关切和坚决反对",
+      "summary": "12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电商会对此表示严重关切和坚决反对。 中国机电商会始终代表和维护中国汽车产业的整体利益，也始终支持全球汽车产业在开放、公平、非歧视的基础上开展合作。我们将密切关注法案签署后的实施细则、授权清单、合规认定标准及执法动向，协同产业界评估其对中国汽车企业和全球供应链的具体影响，并在必要时",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224609",
+      "published_at": "2027-01-01T16:10:24+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "2027年趋势一览 AI、能源、消费、汽车、私募有这些标的值得关注",
+      "summary": "本文梳理了来年将重塑全球商业格局的各类驱动因素，包括AI资本开支热潮能否延续、处境艰难的传统车企或将迎来更多挑战等。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5518439.shtml",
+      "published_at": "2027-01-01T16:02:11+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "大消费",
+        "AI算力与科技",
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "SemiAnalysis专家预测：2027年Anthropic的估值有望轻松达到4.75万亿美元",
+      "summary": "半导体研究机构SemiAnalysis的专家预测，随着企业对人工智能的应用、在网络安全方面的投入以及对前沿模型的需求不断加速，2027年Anthropic的估值有望增加一倍以上，达到4...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4249487.shtml",
+      "published_at": "2027-01-01T15:49:38+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技",
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "DIVERGENCE",
+      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
+    },
+    {
+      "title": "PC内存价格连涨八个月后停止上涨",
+      "summary": "自去年4月起连续上涨八个月的PC通用DRAM（DDR4）价格，在12月停止上涨。DDR5芯片价格单月下跌近10%，用于存储卡和U盘的NAND闪存价格两个月内下跌21%。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5503832.shtml",
+      "published_at": "2027-01-01T15:38:47+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -4244,12 +4302,12 @@
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "横琴口岸单日出入境车流首破1.5万辆次",
-      "summary": "据珠海边检总站横琴边检站消息，2026年12月31日，横琴口岸单日出入境车流突破1.5万辆次，创下口岸启用以来单日车流的历史新高。据了解，2026年以来，横琴口岸车流持续高位运行。横琴边检站数据显示，2026年全年，横琴边检站共查验出入境车辆超468万辆次，同比增长34.0%，出入境车流总量位居全国口岸第三。（大湾区之声）",
+      "title": "2026年度冠军基金业绩接近翻倍",
+      "summary": "2026年A股行情正式收官，基金业绩年度榜单也随之出炉。上半年全市场199只主动权益基金收益翻倍，而走完全年，已无一只“翻倍基”。在这样的市场环境中，主动权益基金年度排名出现明显分化。全市场5048只主动权益基金（按基金主代码计）2026年平均单位净值增长率为-12.12%，仅957只产品取得正收益，正收益占比为18.96%，年度回报率首尾相差166个百分点。",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224562",
-      "published_at": "2027-01-01T09:00:33+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224599",
+      "published_at": "2027-01-01T14:21:10+08:00",
       "importance": "A",
       "related_sectors": [
         "市场综合"
@@ -4263,7 +4321,7 @@
       "source": "BBC Business",
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2027-01-01T07:49:15+08:00",
+      "published_at": "2027-01-01T12:10:27+08:00",
       "importance": "A",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4315,20 +4373,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "published_at": "2027-01-01T04:07:56+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
       "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
       "source": "CNBC Markets",
@@ -4372,26 +4416,26 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "published_at": "2026-12-31T07:13:14+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
       "source": "BBC Business",
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-30T23:32:19+08:00",
+      "importance": "A",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "published_at": "2026-12-30T12:51:27+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -4471,15 +4515,29 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Factbox-S&P 500 advances for 2026 despite losses in final four months",
+      "title": "BYD posts weakest sales growth in six years as competition intensifies",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
-      "published_at": "2027-01-01T11:56:15+08:00",
+      "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "B",
       "related_sectors": [
-        "港股与中概互联"
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+      "published_at": "2027-01-01T20:26:19+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4490,7 +4548,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-      "published_at": "2027-01-01T11:56:15+08:00",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4499,406 +4557,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "New York sued over children’s online safety law",
+      "title": "NIO says Dec EV deliveries fall 26%",
       "summary": "",
       "source": "Investing.com",
       "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
-      "published_at": "2027-01-01T11:56:15+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
-      "published_at": "2027-01-01T11:56:15+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
-      "published_at": "2027-01-01T11:56:15+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
-      "summary": "",
-      "source": "Investing.com",
-      "region": "overseas",
-      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-      "published_at": "2027-01-01T11:56:15+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "港股与中概互联"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "三峡枢纽2026年通过量达1.64亿吨",
-      "summary": "据长江三峡通航管理局统计数据，三峡枢纽2026年通过量达1.64亿吨，共保障4000余万吨民生物资顺利过坝。其中，三峡升船机2026年客运量达65.7万人次，创历史新高。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224584",
-      "published_at": "2027-01-01T11:52:56+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "长三角铁路元旦当天预计发送旅客360万人次",
-      "summary": "从中国铁路上海局集团有限公司获悉， 元旦当天，长三角铁路预计发送旅客360万人次，为2027年长三角铁路元旦假期运输最高峰日。 2026年12月31日，元旦假期运输首日，长三角铁路客流保持高位，发送旅客336.7万人次。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224583",
-      "published_at": "2027-01-01T11:51:52+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "年末收官变天！油价全年狂飙48%，纳指距高点回撤超11%",
-      "summary": "在2026年最后一个交易日，美国总统特朗普考虑对伊朗发动新一轮打击的消息给市场带来了新的不确定性，为华尔街动荡的一年画上句号。",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsp5503981.shtml",
-      "published_at": "2027-01-01T11:42:21+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "防AI网攻先囤现钞？加拿大现钞流通量创1980年以来最大单周跳增",
-      "summary": "两周前，加拿大政府发布了一份应急准备清单，旨在帮助加拿大民众应对可能针对银行、移动通信网络和零售商铺发起的人工智能辅助网络攻击。",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhchsn0447688.shtml",
-      "published_at": "2027-01-01T11:40:16+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费",
-        "AI算力与科技",
-        "高股息与红利"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
-    },
-    {
-      "title": "伊朗局势再生变数：10年期美债收益率收破5%，创2001年以来年末新高",
-      "summary": "由于对美伊外交缺乏进展以及伊朗在霍尔木兹海峡持续袭击船只感到日益受挫，美国总统特朗普及其高级顾问正在权衡对伊朗发动新一轮军事打击...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakq0570433.shtml",
-      "published_at": "2027-01-01T11:25:10+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "元旦假期首日，北京地区预计发送铁路旅客82万人次",
-      "summary": "从国铁北京局获悉，1月1日，国铁北京局预计发送旅客160万人次，其中北京地区预计发送82万人次、到达45.4万人次。计划增开旅客列车61.5对，主要开行沈阳、哈尔滨、长春、郑州、青岛、呼和浩特、秦皇岛、邯郸、张家口、石家庄等方向。（新京报）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224582",
-      "published_at": "2027-01-01T11:18:23+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次",
-      "summary": "今天是元旦假期第一天，不少人踏上旅途。2027年铁路元旦假期运输为期5天，今天预计会迎来客流最高峰，全国铁路预计发送旅客1888万人次，计划加开旅客列车1552列。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224581",
-      "published_at": "2027-01-01T11:15:49+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "法国发生新年篝火爆燃致20人受伤",
-      "summary": "据法国媒体报道，法国北部瓦兹省2026年12月31日发生新年篝火爆燃事故，已造成20人受伤，其中6人伤势严重。（新华社）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224580",
-      "published_at": "2027-01-01T11:15:31+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "微信官宣新功能：公众号评论区能发语音了",
-      "summary": "1月1日，微信派发文宣布新功能：公众号评论区能发语音了。从页面显示来看，微信公众号文章底部的留言输入框新增了麦克风图标，与表情、图片功能并列。语音留言除了可以点击收听，还支持转文字。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224579",
-      "published_at": "2027-01-01T11:05:53+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Anthropic就隐私事件道歉，将审计数据收集做法及供应商关系",
-      "summary": "Anthropic首席技术官帕蒂尔（Rahul Patil）周四表示，在过去一周披露两起隐私事件后，Anthropic将对其数据收集做法及与供应商的关系进行审计。",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcakr5608030.shtml",
-      "published_at": "2027-01-01T10:49:15+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
-    },
-    {
-      "title": "Anthropic就用户隐私问题道歉，正在审查自身的数据收集做法",
-      "summary": "Anthropic工程主管Rahul Patil：我们将发布一套关于如何在用户隐私方面开展工作的原则，供大家监督我们落实。这些原则可能起步时范围不大，但会逐步完善。 我们正在全面审查与所有供应商的合作关系，并将公布任何审查结果。 我们正在审查自身的数据收集做法，并删除所有不必要的数据；同时，我们将向用户透明说明我们需要哪些数据，以及如何收集这些数据。 我们将增加在这一领域的人员配置和基础设施投入，避免再出现这一整类问题。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224578",
-      "published_at": "2027-01-01T10:35:49+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
-    },
-    {
-      "title": "机构：2026年深圳一二手商品房网签成交12.58万套 同比增长2%",
-      "summary": "据乐有家研究中心监测数据，2026年全年深圳一二手商品房合计网签约12.58万套，同比增长2%；一二手商品住宅合计网签90990套，同比微跌3%，整体成交基本盘稳固。数据显示，深圳2026年一手商品住宅预售与现售合计网签35358套，同比回落7%；其中一手商品住宅预售网签21031套，同比回落14%；现售网签14327套，同比增长7%，现售占比由35%升至41%。二手商品住宅网签55632套，同比微降1%，近3年二手商品住宅年度网签量维",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224577",
-      "published_at": "2027-01-01T10:29:39+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美驻古巴使馆再次建议在古美国公民考虑离境",
-      "summary": "当地时间2026年12月31日，美国驻古巴大使馆发布安全提醒称，古巴安全形势依然复杂，且可能迅速发生变化，建议在古巴的美国公民尽量减少在公共场所露面，并考虑离开古巴。（央视新闻）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224575",
-      "published_at": "2027-01-01T10:19:20+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "中广核国内新能源在运装机容量近8000万千瓦",
-      "summary": "1月 1 日消息，从中广核获悉，随着中广核中环灵武市50万千瓦光伏复合项目带电，中广核国内新能源在运装机容量近8000万千瓦，项目遍布全国31个省区...",
-      "source": "新浪财经",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/roll/2027-01-01/doc-inkhcakm9952460.shtml",
-      "published_at": "2027-01-01T10:14:18+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "2026年电影总票房超341亿元",
-      "summary": "国家电影局1月1日发布数据，我国2026年电影总票房超341亿元。《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》位列票房榜前五位。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224573",
-      "published_at": "2027-01-01T10:09:05+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
-    },
-    {
-      "title": "沙特发动空袭，致多人死亡！",
-      "summary": "据也门胡塞武装方面2026年12月31日消息，沙特阿拉伯当天两次空袭也门西部荷台达省塞利夫港，造成至少4人死亡、11人受伤。",
-      "source": "新浪财经·每日经济新闻",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcakm9955149.shtml",
-      "published_at": "2027-01-01T10:06:03+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "小鹏集团：2026年全年累计交付新车454897台",
-      "summary": "据小鹏集团消息，2026年12月，小鹏集团共交付新车60252台，同比增长61%。连续2个月交付超6万台，连续3个月刷新单月交付纪录，连续5个月环比增长。2026年第四季度，小鹏集团交付新车170530台。全年累计交付454897台。单月、季度、全年交付量均创历史新高。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224571",
-      "published_at": "2027-01-01T10:04:45+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "特朗普：很可能会与加拿大达成协议",
-      "summary": "特朗普：很可能会与加拿大达成协议。 加拿大多年来一直在占美国的便宜。",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224570",
-      "published_at": "2027-01-01T09:56:22+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "特朗普称对伊朗没有迫在眉睫的行动",
-      "summary": "当地时间2026年12月31日晚，美国总统特朗普在被媒体问及“伊朗南部多地据报发生爆炸”一事时表示，自己“尚未听说此事”，并称“没有迫在眉睫的行动”。被问及是否在筹划恢复对伊朗的打击时，特朗普称“无可奉告”。（CCTV国际时讯）",
-      "source": "华尔街见闻·全球",
-      "region": "overseas",
-      "url": "https://wallstreetcn.com/livenews/3224569",
-      "published_at": "2027-01-01T09:53:50+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "“中国第一机场”易主",
-      "summary": "作者 |第一财经马一凡 时隔两年，广州从上海手中夺回了“中国第一机场”的宝座。 据航班管家DAST统计，截至2026年12月30日，广州白云机场年内累计旅客吞吐量达到9040...",
-      "source": "新浪财经·一财网",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhcakr5582175.shtml",
-      "published_at": "2027-01-01T09:50:02+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "国家统计局今年将继续组织开展劳动力调查",
-      "summary": "国家统计局发布公告，为真实准确地监测和反映我国的就业状况，为党和政府制定就业政策、完善就业服务、保障和改善民生提供基础依据，根据国家统计调查制度安排，国家统计局今年将继续组织开展劳动力调查。调查范围：我国31个省（自治区、直辖市）的城镇和乡村地域。调查登记对象：国家统计局按照抽样方法抽中的本社区（村）家庭户和集体户。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224567",
-      "published_at": "2027-01-01T09:43:22+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "侨乡碉楼的“二次活化”：从世界遗产到可运营资产",
-      "summary": "南方财经记者张梦琦 2027年元旦假期，开平碉楼与村落申遗成功20周年系列首场活动“奔世遗·启新元”在立园、自力村、马降龙启幕。 元旦是观察侨乡文旅热度与转型方向的窗口。...",
-      "source": "新浪财经·21世纪经济报道",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/chanjing/cyxw/2027-01-01/doc-inkhcakh8451202.shtml",
-      "published_at": "2027-01-01T09:31:04+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "医疗保障法今天正式施行",
-      "summary": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224564",
-      "published_at": "2027-01-01T09:05:01+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "医药与创新药"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "朱鹤新：深化构建“四个更加”外汇管理体制机制 为加快建设金融强国贡献外汇力量",
-      "summary": "中国人民银行副行长、国家外汇管理局局长朱鹤新在《中国外汇》刊文称，2027年，进一步统筹好短、中、长期重点任务，一体贯通年度计划和五年规划，持续构建“更加便利、更加开放、更加安全、更加智慧”的外汇管理体制机制。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224558",
-      "published_at": "2027-01-01T08:17:43+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "雷军：2026年小米汽车全年交付量超43万台",
-      "summary": "小米创办人、董事长兼CEO雷军在微博发文称，2026年，小米汽车全年交付量超过43万台。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224557",
-      "published_at": "2027-01-01T08:14:01+08:00",
+      "url": "https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "B",
       "related_sectors": [
         "汽车与机器人"
@@ -4907,15 +4571,492 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "法院裁定：恒大地产集团破产",
-      "summary": "据广州中级人民法院公告，法院于2026年8月21日裁定受理恒大地产集团有限公司破产清算一案，并指定清算组担任管理人。经专项审计及实际清查，恒大地产不能清偿到期债务，且资产不足以清偿全部债务，无人提出重整或和解申请。依照《中华人民共和国企业破产法》相关规定，广州中院于2026年12月31日裁定，宣告恒大地产集团有限公司破产。（一财）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224556",
-      "published_at": "2027-01-01T08:13:31+08:00",
+      "title": "Li Auto December deliveries fall 6%",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
+      "published_at": "2027-01-01T20:26:19+08:00",
       "importance": "B",
       "related_sectors": [
-        "高股息与红利"
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "XPENG says Dec deliveries jump 61%",
+      "summary": "",
+      "source": "Investing.com",
+      "region": "overseas",
+      "url": "https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
+      "published_at": "2027-01-01T20:26:19+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
+      "summary": "2026年美股交易正式落下帷幕，标普500指数最终收于7265.61点，全年累计上涨6.14%，创下2022年以来最小年度涨幅。 一年前，华尔街各大投行及投资研究机构相继公布了对2026年...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml",
+      "published_at": "2027-01-01T19:59:09+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "summary": "当地时间2027年1月1日，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。这两艘超级油轮当时正在进行“船对船”转运作业。（央视）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224636",
+      "published_at": "2027-01-01T19:36:44+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "泽连斯基：2026年乌方接回3738名被扣押人员",
+      "summary": "当地时间1月1日，乌克兰总统泽连斯基在其官方社交平台发布消息称，2026年，通过被扣押人员交换行动，乌克兰方面共接回了3738名乌克兰人。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224635",
+      "published_at": "2027-01-01T19:34:37+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
+      "summary": "土耳其最大城市伊斯坦布尔1月1日举行大规模集会，声援巴勒斯坦、呼吁关注加沙地带人道主义局势。活动组织方称约有67万人参加。（新华社）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224634",
+      "published_at": "2027-01-01T19:32:54+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "患者总体治疗负担降90%左右 百万“抗癌针”医保支付今起落地",
+      "summary": "作为新版医保目录最受关注的创新疗法之一，CAR‑T（嵌合抗原受体T细胞）治疗药品也首次被纳入国家基本医保。今天（1月1日），多名接受治疗的患者陆续拿到医保直接结算的CAR‑T药物治疗单，曾经百万元级的“天价抗癌药”实现临床可及。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224633",
+      "published_at": "2027-01-01T19:20:57+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "幻方招聘刷屏！百亿量化私募2026年净增近650人，追求极致人才密度、AI杠杆、研究“品味”，量化私募“抢人”策略变了",
+      "summary": "近期，幻方量化一则招聘刷屏：投研、数据分析、战略研究及人力、财务、市场等岗位，上海、杭州、北京三地同步在招，955工作制、提供六险一金与全球培训体系等福利。量化“一哥”也下场抢人，量化私募在2026年的招聘节奏明显加快。私募排排网数据显示，截至2026年11月底，国内存续的7114家证券类私募员工合计7.12万人，比年初净增2715人（不含年内新备案私募）；其中百亿量化私募净增646人，占全行业净增量约24%，断层领跑。75家百亿量化私",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224632",
+      "published_at": "2027-01-01T19:12:59+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "博道基金莫泰山：2027年权益投资将重回阿尔法时代",
+      "summary": "在博道基金董事长莫泰山看来，经过2026年下半年的调整，市场已站在一个赔率与胜率都相对友好的位置上。2027年上市公司盈利仍将增长但增速放缓，市场估值处于合理略偏低水平，指数大概率均衡震荡，权益投资或将重回阿尔法时代。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224630",
+      "published_at": "2027-01-01T19:09:06+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "道达尔能源加码印度可再生能源市场，与阿达尼扩大投资合作至2031年",
+      "summary": "法国能源巨头道达尔能源将进一步扩大在印度可再生能源领域的投资。印度阿达尼绿色能源公司周五宣布，双方已签署两份具有约束力的协议...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxqf5354169.shtml",
+      "published_at": "2027-01-01T19:02:49+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "俄国防部：停火期间乌军违规超4000次",
+      "summary": "当地时间2027年1月1日午间，俄罗斯国防部通报称，2026年12月31日0时01分新年停火实施起至2027年1月1日通报时，乌方共违反停火制度4007次，包括实施导弹袭击1次，使用无人机3840架，投弹431次，炮击162次，以及向俄军阵地发起攻击4次。 目前，乌克兰方面对此暂无回应。（央视）",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224629",
+      "published_at": "2027-01-01T19:01:45+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗否认向古巴提供无人机和进攻性武器",
+      "summary": "伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224628",
+      "published_at": "2027-01-01T18:53:14+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "source": "BBC Business",
+      "region": "overseas",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2027-01-01T18:43:50+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "国会换届在即 美首都规划委员会赶批特朗普改建项目",
+      "summary": "美国国家首都规划委员会不顾民众强烈反对，于2026年12月31日批准总统特朗普推行的计划：将首都华盛顿的一座公共高尔夫球场和公园改造成锦标赛级球场。此举旨在确保该改造计划在2027年1月3日国会换届、亲特朗普派失去在该委员会的主导地位之前获批通过。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224627",
+      "published_at": "2027-01-01T18:38:54+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+      "summary": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+      "source": "WSJ Markets",
+      "region": "overseas",
+      "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
+      "published_at": "2027-01-01T18:30:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "2026年吉利汽车集团销量超312万辆",
+      "summary": "吉利汽车集团微博消息，2026年吉利汽车集团销量超312万辆，2027年度销量目标350万辆，向AI科技型企业转变。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224622",
+      "published_at": "2027-01-01T18:04:24+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "以太坊研究员预警：5亿美元加密隐私池面临密码学攻击风险",
+      "summary": "以太坊基金会研究员贾斯汀・德雷克呼吁 Tornado Cash、RAILGUN、Privacy Pools 用户提取资金，警示这些隐私协议中约 5 亿美元资产可能遭受密码学攻击。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhctha4188659.shtml",
+      "published_at": "2027-01-01T17:57:41+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "湖北省委书记关志鸥在武汉调研重大项目建设工作",
+      "summary": "湖北省委书记关志鸥在武汉市调研重大项目建设工作。调研中，关志鸥指出，新的一年，各地各部门要鼓足干劲、乘势而上，推动经济持续向新向优向好发展，以实干实绩展示新作为新气象。要狠抓项目建设，加强现场服务、包保服务，及时研究解决项目落地建设中的困难问题，强化用工、用地、用能等要素保障，进一步扩大有效投资、增强发展动能。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224621",
+      "published_at": "2027-01-01T17:40:46+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "新增31家，北京经开区知识产权试点优势单位持续扩容",
+      "summary": "据北京亦庄公众号消息，近日，北京市知识产权局公布2026年认定北京市知识产权试点优势单位及复审通过单位名单。根据名单，北京经济技术开发区（北京亦庄）共计31家企业被认定为2026年北京市知识产权试点优势单位，其中，北京市知识产权试点单位25家，北京市知识产权优势单位6家。截至目前，北京经开区拥有北京市知识产权试点优势单位375家。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224616",
+      "published_at": "2027-01-01T17:13:09+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "数十年最强厄尔尼诺或将推高2027年航运与食品价格",
+      "summary": "有记录以来最强的厄尔尼诺现象预计将持续至3月，甚至可能延续到5月。分析师预测，它将对零售、航运、汽车、食品等多个行业产生广泛影响。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthh0368491.shtml",
+      "published_at": "2027-01-01T17:11:33+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费",
+        "汽车与机器人"
+      ],
+      "tape_feedback": "CONFIRMED",
+      "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
+    },
+    {
+      "title": "2026年访港旅客超5500万人次",
+      "summary": "香港特区政府入境事务处1日表示，2026年全年访港旅客超过5500万人次。全年香港海、陆、空各管制站合共录得超过3.6亿人次出入境，较2025年升逾9%，再创历史新高。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224612",
+      "published_at": "2027-01-01T16:28:49+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "乐道汽车全系标配85度电池，2027年将推全新战略车型",
+      "summary": "蔚来旗下乐道汽车宣布，自2027年1月1日起，在国补至高2万元基础上，购乐道全系车型可叠加1万元现金补贴及1年免费换电权益。同日，乐道L60标配升级为85kWh长续航电池，CLTC续航达740公里，整车购买22.18万元起，乐道由此全系车型标配85度长续航电池。乐道称2027年还将推全新战略车型。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224611",
+      "published_at": "2027-01-01T16:25:18+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "印巴交换囚犯与核设施清单",
+      "summary": "印度外交部声明称，印度与巴基斯坦于周五通过外交渠道，在新德里与伊斯兰堡同步交换双方各自关押的平民囚犯及渔民名单。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnym5524719.shtml",
+      "published_at": "2027-01-01T16:12:48+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "published_at": "2027-01-01T16:05:30+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "澳大利亚经济步履蹒跚，衰退担忧加剧",
+      "summary": "塔米卡·班尼斯特经营的手工服装和家居用品店，原本应在 10 月迎来圣诞订单潮，这也是她位于塔斯马尼亚的小企业一年中最关键的销售期。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnyk0460086.shtml",
+      "published_at": "2027-01-01T15:56:32+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "土耳其提高券商、资管机构资本要求",
+      "summary": "土耳其资本市场委员会周四发布公告，资本市场监管机构上调拟IPO企业的最低财务门槛，并提高券商与投资组合管理公司2027年度资本要求。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnyk0458068.shtml",
+      "published_at": "2027-01-01T15:52:31+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "特朗普称没听说伊朗多地爆炸",
+      "summary": "当地时间12月31日晚至次日凌晨，有报道称伊朗南部包括阿巴斯港在内的多地传出爆炸声。但美国、伊朗均否认当晚美军实施空袭行动。美国总统特朗普当晚在佛罗里达州海湖庄园被记者问及此事，称自己“没听说此事”，还称目前“没有迫在眉睫的行动”，“但伊朗确实行为不端”。（CCTV国际时讯）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224607",
+      "published_at": "2027-01-01T15:46:25+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "大雪、强风扰乱日本航空与铁路出行",
+      "summary": "日本遭遇大雪与强风，多地发布暴雪预警，全国交通受到影响，多家航司取消航班，铁路停运。 截至下午4时（北京时间下午3时），东日本铁路暂停包括东海道线在内的多条线路。...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4238130.shtml",
+      "published_at": "2027-01-01T15:32:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "今天全社会跨区域人员流动量预计20553万人次",
+      "summary": "记者从交通运输部了解到，预计今天全社会跨区域人员流动量20553万人次。其中：铁路客运量预计1888万人次，环比增长9.6%，同比增长1.7%。公路人员流动量预计18423万人次，环比增长1.4%。水路客运量预计63万人次，环比增长11.2%。民航客运量预计179万人次。（央视）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224605",
+      "published_at": "2027-01-01T15:27:46+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "莫德纳赢得关键专利诉讼，有望免除13亿美元赔偿，美银维持中性评级",
+      "summary": "美银证券于12月30日重申对莫德纳（Moderna）的中性评级，维持254美元的目标价。此前，美国联邦巡回上诉法院就莫德纳与Arbutus Biopharma及Genevant...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnye4230510.shtml",
+      "published_at": "2027-01-01T15:20:30+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "SK集团会长崔泰源瞄准AI模型与代币经济",
+      "summary": "SK集团会长崔泰源提出新年愿景：依托集团在人工智能基础设施和电气化领域的竞争力，拓展AI模型与服务以及“代币经济”生态。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcnym5491196.shtml",
+      "published_at": "2027-01-01T15:18:24+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "AI算力与科技"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元",
+      "summary": "问界：2026年问界M9累计交付超80000台，全新一代M9系列成交均价超60万元。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224600",
+      "published_at": "2027-01-01T14:41:16+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "广州地铁客流再破全国纪录",
+      "summary": "从广州地铁获悉，2026年12月31日，广州地铁线网总客运量达1415.23万人次，刷新广州以及全国地铁单日客运量历史纪录。此前，全国地铁最高客运量纪录也是由广州地铁创造，是2025年12月31日的1409.32万人次。此外，昨日广东城际客运量为33.23万人次，有轨电车客运量为3.07万人次。（21财经）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224598",
+      "published_at": "2027-01-01T14:10:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "我国完成万米级浮空风电试验验证",
+      "summary": "据央视新闻，今天（1月1日），万米级浮空风电验证试验在西藏顺利完成，将我国可利用高空风能的高度边界拓展至海拔万米量级，阶段性验证了高空风力发电的工程可行性。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224596",
+      "published_at": "2027-01-01T14:05:09+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "published_at": "2027-01-01T13:01:01+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4935,20 +5076,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "寒潮+大风双预警，部分地区风力可达9级",
-      "summary": "中央气象台1月1日06时发布寒潮蓝色预警：受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6℃～8℃，其中，黑龙江东部、浙江中东部等地部分地区下降8℃～10℃。1月2日早晨最低气温0℃线将南压至贵州中部、湖南北部至福建北部一带。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224552",
-      "published_at": "2027-01-01T07:37:39+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
       "summary": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
       "source": "CNBC Markets",
@@ -4963,40 +5090,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
-      "summary": "The case marks the first time a prediction markets operator has been sanctioned for violating an injunction to enforce state gambling laws",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
-      "published_at": "2027-01-01T04:36:46+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "Energy investing outlook for 2027: Four themes to watch",
       "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
       "source": "CNBC Markets",
       "region": "overseas",
       "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
       "published_at": "2027-01-01T01:02:05+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-      "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-      "published_at": "2026-12-31T23:23:57+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -5089,6 +5188,20 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published_at": "2026-12-31T14:00:01+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "医药与创新药"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
       "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
       "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
       "source": "WSJ Markets",
@@ -5123,34 +5236,6 @@
       "region": "overseas",
       "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "published_at": "2026-12-31T08:07:05+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "How the Democrats Plan to Level Their Sights on Wall Street",
-      "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
-      "source": "WSJ Markets",
-      "region": "overseas",
-      "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
-      "published_at": "2026-12-31T00:29:00+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "港股与中概互联"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "source": "BBC Business",
-      "region": "overseas",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-31T00:27:31+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -5700,6 +5785,17 @@
   },
   "update_history": [
     {
+      "time_cst": "2027-01-01 20:25:55 CST",
+      "trade_date": "2026-12-31",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "77涨停 / 18炸 / 16跌停",
+      "news_count": 99,
+      "s_news_count": 8,
+      "turnover_trillion": 1.31,
+      "top_mainline": "软件开发 (92.5分)",
+      "cycle_phase": "启动试错期"
+    },
+    {
       "time_cst": "2027-01-01 11:56:02 CST",
       "trade_date": "2026-12-31",
       "sources_ok": "12/12",
@@ -5855,17 +5951,6 @@
     },
     {
       "time_cst": "2026-12-29 03:19:14 CST",
-      "trade_date": "2026-12-28",
-      "sources_ok": "12/12",
-      "zt_zb_dt": "44涨停 / 16炸 / 46跌停",
-      "news_count": 103,
-      "s_news_count": 6,
-      "turnover_trillion": 1.13,
-      "top_mainline": "电池 (62.6分)",
-      "cycle_phase": "退潮期 / 冰点临近"
-    },
-    {
-      "time_cst": "2026-12-28 20:55:03 CST",
       "trade_date": "2026-12-28",
       "sources_ok": "12/12",
       "zt_zb_dt": "44涨停 / 16炸 / 46跌停",
