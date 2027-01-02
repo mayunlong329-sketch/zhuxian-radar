@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2027-01-02 11:37:37 CST",
+  "updated_at_cst": "2027-01-02 19:14:22 CST",
   "trade_date": "2026-12-31",
   "snapshot": {
     "sh_index": 3610.97,
@@ -81,7 +81,7 @@
           "tag": "1连板 · 12天7板 · 首封09:55:36"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.06%（相对沪指 +6.30%），5日累计 +7.54%、20日 +5.39%；板块成交 833.2 亿（占两市 6.36%），上涨家数 130/130，实盘涨停 19 只（含 1 只跨日反包穿越活口）；炸板 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -159,7 +159,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +12.39%（相对沪指 +11.63%），5日累计 +25.51%、20日 +45.92%；板块成交 108.8 亿（占两市 0.83%），上涨家数 5/5，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -237,7 +237,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.48%（相对沪指 +6.72%），5日累计 +8.98%、20日 +11.39%；板块成交 346.0 亿（占两市 2.64%），上涨家数 44/44，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -393,7 +393,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +6.94%（相对沪指 +6.18%），5日累计 +3.25%、20日 -3.40%；板块成交 655.9 亿（占两市 5.01%），上涨家数 117/122，实盘涨停 11 只；炸板 1 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
       "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
       "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
@@ -549,7 +549,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +7.12%（相对沪指 +6.36%），5日累计 +7.98%、20日 +8.02%；板块成交 135.4 亿（占两市 1.03%），上涨家数 19/19，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -647,84 +647,6 @@
       ]
     },
     {
-      "code": "pt01801093",
-      "name": "汽车零部件（行业）",
-      "raw_name": "汽车零部件",
-      "board_type": "行业",
-      "daily_change": 3.26,
-      "change_d5": -1.72,
-      "change_d20": 4.5,
-      "turnover_bn": 517.4,
-      "turnover_share": 3.95,
-      "zgb": "230/244",
-      "zljlr_yi": 14.08,
-      "limit_up_count": 6,
-      "broken_count": 2,
-      "limit_down_count": 0,
-      "max_board_height": "天普股份 3天3板",
-      "anti_divergence_score": 11.5,
-      "capital_capacity_score": 25.0,
-      "echelon_rotation_score": 20.0,
-      "index_resonance_score": 12.5,
-      "logic_ceiling_score": 9.8,
-      "total_score": 78.8,
-      "verdict": "WATCH_CANDIDATE",
-      "verdict_label": "潜在主线（待分歧验证）",
-      "stage": "首日/低位启动 · 待次日验证",
-      "leaders": {
-        "core_dragon": {
-          "name": "天普股份",
-          "code": "605255",
-          "price": 32.79,
-          "pct": 10.0,
-          "turnover_yi": 2.24,
-          "tag": "3连板 · 3天3板 · 首封14:19:14"
-        },
-        "catchup_dragon": {
-          "name": "宁波华翔",
-          "code": "002048",
-          "price": 22.86,
-          "pct": 10.01,
-          "turnover_yi": 10.97,
-          "tag": "1连板 · 3天2板 · 首封10:00:18"
-        },
-        "zhongjun": {
-          "name": "汽车零部件板块容量",
-          "code": "pt01801093",
-          "price": 0,
-          "pct": 3.26,
-          "turnover_yi": 517.4,
-          "tag": "板块成交517.4亿 · 5日主力-17.7亿"
-        },
-        "crossing_dragon": {
-          "name": "暂无反包穿越活口",
-          "code": "--",
-          "price": 0,
-          "pct": 0,
-          "turnover_yi": 0,
-          "tag": "需经历强分歧反包验证"
-        }
-      },
-      "catalyst": "24h 关联 S/A 级催化 3 条（如：2027年手机没国补了，华为打算先自己先补上…）",
-      "verdict_reason": "自动量化判定：当日涨幅 +3.26%（相对沪指 +2.50%），5日累计 -1.72%、20日 +4.50%；板块成交 517.4 亿（占两市 3.95%），上涨家数 230/244，实盘涨停 6 只；炸板 2 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
-      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
-      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
-      "divergence_log": [
-        {
-          "date": "20日趋势",
-          "event": "近20个交易日累计涨跌 +4.50%，主力净流 +27.0 亿"
-        },
-        {
-          "date": "5日强度",
-          "event": "近5个交易日累计涨跌 -1.72%，主力净流 -17.7 亿"
-        },
-        {
-          "date": "12-31",
-          "event": "当日 +3.26%，涨股比 230/244，涨停 6 只，炸板 2 只，成交 517.4 亿"
-        }
-      ]
-    },
-    {
       "code": "pt02GN2266",
       "name": "华为算力（概念）",
       "raw_name": "华为算力",
@@ -783,7 +705,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +6.10%（相对沪指 +5.34%），5日累计 +5.74%、20日 +0.30%；板块成交 692.7 亿（占两市 5.29%），上涨家数 96/99，实盘涨停 1 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -799,6 +721,84 @@
         {
           "date": "12-31",
           "event": "当日 +6.10%，涨股比 96/99，涨停 1 只，炸板 0 只，成交 692.7 亿"
+        }
+      ]
+    },
+    {
+      "code": "pt01801093",
+      "name": "汽车零部件（行业）",
+      "raw_name": "汽车零部件",
+      "board_type": "行业",
+      "daily_change": 3.26,
+      "change_d5": -1.72,
+      "change_d20": 4.5,
+      "turnover_bn": 517.4,
+      "turnover_share": 3.95,
+      "zgb": "230/244",
+      "zljlr_yi": 14.08,
+      "limit_up_count": 6,
+      "broken_count": 2,
+      "limit_down_count": 0,
+      "max_board_height": "天普股份 3天3板",
+      "anti_divergence_score": 11.5,
+      "capital_capacity_score": 25.0,
+      "echelon_rotation_score": 20.0,
+      "index_resonance_score": 12.5,
+      "logic_ceiling_score": 8.9,
+      "total_score": 77.9,
+      "verdict": "WATCH_CANDIDATE",
+      "verdict_label": "潜在主线（待分歧验证）",
+      "stage": "首日/低位启动 · 待次日验证",
+      "leaders": {
+        "core_dragon": {
+          "name": "天普股份",
+          "code": "605255",
+          "price": 32.79,
+          "pct": 10.0,
+          "turnover_yi": 2.24,
+          "tag": "3连板 · 3天3板 · 首封14:19:14"
+        },
+        "catchup_dragon": {
+          "name": "宁波华翔",
+          "code": "002048",
+          "price": 22.86,
+          "pct": 10.01,
+          "turnover_yi": 10.97,
+          "tag": "1连板 · 3天2板 · 首封10:00:18"
+        },
+        "zhongjun": {
+          "name": "汽车零部件板块容量",
+          "code": "pt01801093",
+          "price": 0,
+          "pct": 3.26,
+          "turnover_yi": 517.4,
+          "tag": "板块成交517.4亿 · 5日主力-17.7亿"
+        },
+        "crossing_dragon": {
+          "name": "暂无反包穿越活口",
+          "code": "--",
+          "price": 0,
+          "pct": 0,
+          "turnover_yi": 0,
+          "tag": "需经历强分歧反包验证"
+        }
+      },
+      "catalyst": "24h 关联 S/A 级催化 2 条（如：2027年手机没国补了，华为打算先自己先补上…）",
+      "verdict_reason": "自动量化判定：当日涨幅 +3.26%（相对沪指 +2.50%），5日累计 -1.72%、20日 +4.50%；板块成交 517.4 亿（占两市 3.95%），上涨家数 230/244，实盘涨停 6 只；炸板 2 只。【硬否决：5日持续性或抗分歧修复尚未通过强分歧考验，防一日游脉冲】",
+      "action_guide": "轻仓跟踪前排核心或中军承接，等待经历一次强分歧反包放量确认后再升格主线。",
+      "risk_warning": "若次日缩量分化且无活口反包，容易退化为轮动支线，严守止损。",
+      "divergence_log": [
+        {
+          "date": "20日趋势",
+          "event": "近20个交易日累计涨跌 +4.50%，主力净流 +27.0 亿"
+        },
+        {
+          "date": "5日强度",
+          "event": "近5个交易日累计涨跌 -1.72%，主力净流 -17.7 亿"
+        },
+        {
+          "date": "12-31",
+          "event": "当日 +3.26%，涨股比 230/244，涨停 6 只，炸板 2 只，成交 517.4 亿"
         }
       ]
     },
@@ -861,7 +861,7 @@
           "tag": "需经历强分歧反包验证"
         }
       },
-      "catalyst": "24h 关联 S/A 级催化 12 条（如：Anthropic to audit data practices, vendor ti…）",
+      "catalyst": "24h 关联 S/A 级催化 11 条（如：Anthropic to audit data practices, vendor ti…）",
       "verdict_reason": "自动量化判定：当日涨幅 +8.60%（相对沪指 +7.84%），5日累计 +14.74%、20日 +23.98%；板块成交 45.2 亿（占两市 0.35%），上涨家数 5/5，实盘涨停 0 只。",
       "action_guide": "围绕该主线核心龙头分歧换手与大容量中军回踩承接操作，严禁高潮一致追后排杂毛。",
       "risk_warning": "连续走强后短线获利盘累积，盯紧总龙头封单与板块涨股比，防一致转分歧。",
@@ -4007,7 +4007,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "S",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4021,7 +4021,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "S",
       "related_sectors": [
         "AI算力与科技"
@@ -4030,18 +4030,18 @@
       "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
     },
     {
-      "title": "私自上传用户未提交代码？OpenAI回应",
-      "summary": "用户仅仅发送一句 “hi”，电脑里尚未提交保存的本地代码改动就被上传至 OpenAI 服务器。1 月 1 日，安全研究机构 Mooth 在测试 ChatGPT 桌面端时发现该异常。",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhffip9890213.shtml",
-      "published_at": "2027-01-02T09:03:23+08:00",
+      "title": "韩国财政部：若金融市场波动大幅加剧，将迅速采取一切必要措施",
+      "summary": "韩国财政部：若金融市场波动大幅加剧，将迅速采取一切必要措施。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224876",
+      "published_at": "2027-01-02T17:38:41+08:00",
       "importance": "S",
       "related_sectors": [
-        "AI算力与科技"
+        "宏观与利率汇率"
       ],
-      "tape_feedback": "DIVERGENCE",
-      "tape_note": "科技算力线资金容量最大但分化剧烈，以次日百亿中军与前排活口是否放量反包为准"
+      "tape_feedback": "WATCHING",
+      "tape_note": "大级别明牌催化，盯紧次日集合竞价与开盘30分钟资金承接力度"
     },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -4092,7 +4092,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "A",
       "related_sectors": [
         "AI算力与科技"
@@ -4101,59 +4101,43 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "国际油价暗盘飙升8%，伊朗对中东美军基地发动大规模无人机打击，向以色列发射约30枚导弹",
-      "summary": "据21财经雷达，北京时间1月2日上午，国际油价暗盘持续飙升，截至10点04分，布伦特原油暗盘涨超6%，报95.62美元/桶，纽约原油暗盘涨超8%，报87.3美元/桶。",
-      "source": "新浪财经·21世纪经济报道",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmrp4864436.shtml",
-      "published_at": "2027-01-02T10:26:12+08:00",
+      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "published_at": "2027-01-02T18:28:23+08:00",
       "importance": "A",
       "related_sectors": [
-        "汽车与机器人",
-        "宏观与利率汇率",
         "大宗商品与能源"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "利空突袭！英伟达、英特尔、SK海力士、闪迪，直线跳水！美军使用GBU-43炸弹，伊朗果断回击",
-      "summary": "美伊局势突变！ 北京时间1月2日上午，受美国对伊朗发动袭击的影响，全球市场避险情绪升温，AI硬件股在暗盘市场全线跳水。截至发稿，英伟达、英特尔、SK海力士...",
-      "source": "新浪财经·券商中国",
+      "title": "2027元旦档票房破3亿！“电影+”解锁跨年新玩法",
+      "summary": "2026电影市场收官 2027元旦档精彩亮相 截至目前 元旦档电影总票房（含预售） 已突破3亿元 “电影+”多元融合新消费场景 满足消费者的不同需求 解锁跨年新玩法...",
+      "source": "新浪财经·央视新闻客户端",
       "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffir4980898.shtml",
-      "published_at": "2027-01-02T10:01:30+08:00",
+      "url": "https://finance.sina.com.cn/roll/2027-01-02/doc-inkhhapc9638610.shtml",
+      "published_at": "2027-01-02T17:30:00+08:00",
       "importance": "A",
       "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "A股业绩利好，最高预增340%",
-      "summary": "近日，亿纬锂能、立讯精密、明阳电气等多家A股公司披露2026年全年业绩预告。 其中，羲禾科技此前在上市公告书中披露，预计2026年度营业收入同比增长252.61%至330...",
-      "source": "新浪财经·21世纪经济报道",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffip9886283.shtml",
-      "published_at": "2027-01-02T08:53:19+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "市场综合"
+        "大消费"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
       "source": "CNBC Markets",
       "region": "overseas",
-      "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-      "published_at": "2027-01-02T01:29:19+08:00",
+      "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "published_at": "2027-01-02T13:01:01+08:00",
       "importance": "A",
       "related_sectors": [
-        "宏观与利率汇率"
+        "AI算力与科技"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4168,20 +4152,6 @@
       "importance": "A",
       "related_sectors": [
         "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
-      "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-      "published_at": "2027-01-01T18:53:21+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4225,20 +4195,6 @@
       "related_sectors": [
         "大宗商品与能源",
         "港股与中概互联"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "published_at": "2027-01-01T01:03:21+08:00",
-      "importance": "A",
-      "related_sectors": [
-        "宏观与利率汇率"
       ],
       "tape_feedback": "WATCHING",
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
@@ -4363,7 +4319,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -4377,7 +4333,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4391,7 +4347,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "港股与中概互联"
@@ -4405,7 +4361,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4419,7 +4375,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "医药与创新药"
@@ -4433,7 +4389,7 @@
       "source": "Investing.com",
       "region": "overseas",
       "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
-      "published_at": "2027-01-02T11:37:51+08:00",
+      "published_at": "2027-01-02T19:14:34+08:00",
       "importance": "B",
       "related_sectors": [
         "宏观与利率汇率"
@@ -4442,12 +4398,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "伊拉克多处军事设施遭袭至少5死9伤",
-      "summary": "伊拉克武装部队总司令办公室2日凌晨发表多份声明说，伊拉克多处军事设施遭袭，已造成至少5人死亡、9人受伤。 (央视新闻)",
+      "title": "伊朗方面消息称纳坦兹再次遭袭",
+      "summary": "伊朗方面当地时间2日消息称，纳坦兹再次遭到袭击。（央视新闻）",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224788",
-      "published_at": "2027-01-02T11:30:19+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224892",
+      "published_at": "2027-01-02T19:10:08+08:00",
       "importance": "B",
       "related_sectors": [
         "市场综合"
@@ -4456,12 +4412,463 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "以防长利伯曼证实以美对伊朗发起代号“真正同盟”的联合军事行动",
-      "summary": "以色列国防部长利伯曼在美国与以色列单方面对伊朗发起代号为“真正同盟”的联合军事行动后发表首次声明。利伯曼声称，以色列国防军与美国军队正一道行动，旨在消除以色列的所谓“生存性威胁”。他还声称，以色列拥有完成这一任务的能力和耐力，能够支撑相关军事行动持续推进。利伯曼同时向以色列公众发出提醒说，以色列接下来将面临充满挑战的日子。他表示，以色列防空防御体系目前正在全力运转，但防御并非密不透风，无法保证拦截全部来袭目标。（央视新闻）",
+      "title": "伊朗卫生部官员：福尔多和纳坦兹设施未发生辐射污染",
+      "summary": "当地时间2日，伊朗卫生部副部长莱希表示，对福尔多和纳坦兹两处设施进行的初步剂量评估显示，辐射水平未见异常，卫生部的专业团队目前正持续开展进一步的监测工作。他指出，福尔多和纳坦兹设施的运作主要涉及离心机，与核电站不同，这些设施内并不进行核裂变过程。鉴于这些地下设施埋藏极深，即便其中的设备或材料受损，也不会对城市居民或周边居住区构成威胁。（央视新闻）",
       "source": "华尔街见闻·A股",
       "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224787",
-      "published_at": "2027-01-02T11:30:12+08:00",
+      "url": "https://wallstreetcn.com/livenews/3224891",
+      "published_at": "2027-01-02T19:03:55+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "欧洲多家航空公司暂停部分中东航班",
+      "summary": "受美国和以色列对伊朗再次发动军事打击影响，欧洲多家航空公司2日宣布暂停部分往返中东地区的航班。德国汉莎航空集团当天发布公告说，即日起暂停飞往以色列特拉维夫、黎巴嫩贝鲁特、阿联酋迪拜、约旦安曼、伊拉克巴格达和埃尔比勒的航班，停航暂定持续至4日。汉莎航空集团表示，将继续密切关注和评估中东局势，并与有关部门保持密切联系。受影响旅客可免费改签或获得全额退款。该集团旗下瑞士国际航空公司也在其官网发布了相关公告。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224890",
+      "published_at": "2027-01-02T19:03:33+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "据伊朗国家电视台援引胡齐斯坦省副省长消息，伊朗阿巴丹（Abadan）炼油厂遭到美国和以色列袭击",
+      "summary": "据伊朗国家电视台援引胡齐斯坦省副省长消息，伊朗阿巴丹（Abadan）炼油厂遭到美国和以色列袭击。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224889",
+      "published_at": "2027-01-02T19:02:04+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "大消费"
+      ],
+      "tape_feedback": "CONFIRMED",
+      "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
+    },
+    {
+      "title": "消息人士称伊朗伊斯兰革命卫队总司令瓦希迪很可能已身亡",
+      "summary": "当地时间1月2日，以色列第12频道电视台援引消息人士的话报道称，伊朗伊斯兰革命卫队总司令瓦希迪也很可能已在袭击中身亡。（央视新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224888",
+      "published_at": "2027-01-02T18:58:40+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "以方消息称伊朗最高领袖穆杰塔巴已遇袭身亡",
+      "summary": "以色列第12频道电视台当地时间1月2日援引消息人士的话报道称，伊朗最高领袖穆杰塔巴·哈梅内伊已遇袭身亡。据英国《卫报》此前消息，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡，但报道未提供更多细节。 以色列国防军发言人埃菲·德弗林当天稍早发表声明，确认以军对伊朗最高领导人穆杰塔巴·哈梅内伊实施了打击，打击结果仍在核查中。 (央视新闻)",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224887",
+      "published_at": "2027-01-02T18:52:55+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗总统说“炸弹之母”不会让美以更接近达成目标",
+      "summary": "伊朗总统佩泽希齐扬2日在社交媒体上发文说，动用“炸弹之母”不会让美国和以色列更接近达成目标。帖文说：“制裁、暗杀、分裂我们人民的企图、军事侵略、经济封锁，甚至‘炸弹之母’，都不会让你们更接近目标。对伊朗的任何侵略都将遭到毁灭性回应，我们的民族将始终坚不可摧。” (新华社)",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224885",
+      "published_at": "2027-01-02T18:47:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "英媒称伊朗最高领袖未在袭击中身亡",
+      "summary": "据英国《卫报》报道称，伊朗已告知地区领导人，伊朗最高领袖穆杰塔巴·哈梅内伊未在美以空袭中身亡。报道未提供更多细节。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224884",
+      "published_at": "2027-01-02T18:42:52+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "published_at": "2027-01-02T18:42:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "分析师称伊朗局势升级将令亚洲股市承压 美元可能走强",
+      "summary": "分析师称，美国和以色列再次对伊朗发动打击后，亚洲股市周一开盘时预计将面临抛压，而此次行动对石油市场的影响可能会决定股市下跌的持续时间和幅度。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhhapc9669750.shtml",
+      "published_at": "2027-01-02T18:40:06+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "发生网络安全事件后，SURYODAY BANK暂停线上银行业务",
+      "summary": "发生网络安全事件后，SURYODAY BANK暂停线上银行业务。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224883",
+      "published_at": "2027-01-02T18:37:21+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "source": "CNBC Markets",
+      "region": "overseas",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published_at": "2027-01-02T18:35:50+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "国家知识产权局：新商标法施行首日 收到动态标志商标注册申请35件",
+      "summary": "从国家知识产权局了解到，新修订的《中华人民共和国商标法》正式施行首日（2027年1月1日），新升级的商标网上申请系统共收到商标注册申请2066件，其中包含动态标志商标申请35件。动态标志商标，是指在时间维度上以连续运动、位置变化、形态变换等方式呈现，能够识别和区分商品或者服务来源的标志。新商标法增加了动态标志作为可注册要素，直接回应数字经济、智能终端、文娱传媒等领域商标注册的现实需求。 (央视新闻)",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224882",
+      "published_at": "2027-01-02T18:22:40+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗军队出动无人机袭击美军驻科威特和沙特基地",
+      "summary": "伊朗军队当地时间2日发布声明称，在其发动的“黎明”行动第三阶段，利用“阿拉什-2”型自杀式无人机袭击了美军驻科威特阿里夫坚基地和沙特海尔季基地的雷达系统及“爱国者”防空系统。伊朗军队表示，霸权势力向该地区各国强加意志的时代已经结束，任何对伊朗的侵略和非法行为的代价都将超出敌人的承受能力，并会使其付出无法承受的代价。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224881",
+      "published_at": "2027-01-02T18:17:35+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "汽车与机器人",
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "美众院情报委员会候任主席质疑对伊朗再动武“理由”",
+      "summary": "针对美国和以色列对伊朗再次发动大规模军事打击，美国特朗普政府罗列一系列所谓动武“理由”。但美国国会众议院情报委员会候任主席、民主党人吉姆·海姆斯表示，伊朗对美国并不构成“迫在眉睫”的威胁，美国再度动武将使自身在这场战事中越陷越深。海姆斯将在民主党人3日重新掌控国会两院后出任众议院情报委员会主席。他在声明中说：“总统特朗普多次发出前后矛盾的言论，但我还没有见到任何能够表明（伊朗构成）迫在眉睫的威胁、从而为这次行动提供正当理由的证据。” (",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224880",
+      "published_at": "2027-01-02T18:06:42+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "以色列宣布天然气紧急状态",
+      "summary": "据《以色列时报》报道，以色列能源部长奥里特·法尔卡什-哈科亨今天（1月2日）宣布，天然气行业进入紧急状态，受与伊朗战事影响。 以色列能源部表示，暂停运营的决定依据安全部门评估作出，但未说明涉及哪些设施。以色列能源需求将通过替代能源及燃料满足，电力部门已做好使用相关燃料运行发电厂的准备。（CCTV国际时讯）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224879",
+      "published_at": "2027-01-02T18:01:55+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "高股息与红利"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊外长：美以发动袭击时 伊朗正筹备与地区五国外长举行会议",
+      "summary": "伊朗外交部长阿拉格齐2日与巴基斯坦副总理兼外长达尔通电话。阿拉格齐表示，美以发动此次无端袭击之际，伊朗正筹备于3日在德黑兰举行会议，巴基斯坦、沙特阿拉伯、土耳其、埃及和卡塔尔五国外长拟出席。达尔呼吁保持克制，强调与海湾阿拉伯国家合作委员会（海合会）成员国保持沟通的重要性。达尔还强调，应立即缓和紧张局势，通过对话和外交途径维护地区和平与稳定。（央视新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224878",
+      "published_at": "2027-01-02T17:47:45+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "埃及航空暂停飞往安曼、贝鲁特、科威特、埃尔比勒、巴格达和大马士革的航班",
+      "summary": "埃及航空暂停飞往安曼、贝鲁特、科威特、埃尔比勒、巴格达和大马士革的航班。",
+      "source": "华尔街见闻·全球",
+      "region": "overseas",
+      "url": "https://wallstreetcn.com/livenews/3224877",
+      "published_at": "2027-01-02T17:39:29+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "上海发布低温黄色预警：明晨郊区最低气温将降至零下3℃以下",
+      "summary": "据上海市天气消息，上海市气象台2027年1月2日16时40分发布上海市低温黄色预警信号：预计明天早晨，上海市大部郊区最低气温将降至零下3℃以下，请注意防寒保暖。",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224875",
+      "published_at": "2027-01-02T17:22:26+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗驳斥美方化武与暗杀说法",
+      "summary": "伊朗伊斯兰革命卫队2日发表声明说，美国有关伊朗制造化学武器和密谋暗杀美国人的说法是谎言。美国一如既往毫无正当理由地发动了对伊朗的战争，并编造新的谎言来为这场非法战争辩护。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224873",
+      "published_at": "2027-01-02T17:16:52+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗革命卫队总司令瓦希迪通过伊媒发声",
+      "summary": "据伊朗法尔斯通讯社2日报道，伊朗伊斯兰革命卫队总司令瓦希迪表示，将再次听到敌人绝望和恳求结束战争的声音，只有伊朗人民才能决定战争的结束。此前美方指称，瓦希迪与伊朗最高领袖穆杰塔巴·哈梅内伊一起出席会议时遭袭。（新华社）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224872",
+      "published_at": "2027-01-02T17:16:17+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "阿富汗外交部长：已将阿境内极端组织“伊斯兰国”彻底摧毁",
+      "summary": "当地时间2日，阿富汗政府外交部长穆塔基向当地媒体表示，在阿政府控制阿富汗全境后，已将境内极端组织“伊斯兰国”（ISIS）彻底摧毁。目前，该组织在阿富汗领土上没有任何据点。他补充说，该组织有时会从境外潜入阿富汗发动袭击，但影响非常有限。（央视新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224871",
+      "published_at": "2027-01-02T17:10:06+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
+      "summary": "问：1月2日，美国和以色列对伊朗德黑兰、马什哈德、伊斯法罕等多地发动新一轮军事打击。伊朗予以反击，打击了美军在地区的军事基地。中方对此有何评论？ 答：美国和以色列罔顾国际社会促和努力、无视地区国家期盼和平的共同愿望，再次发动对伊朗的大规模军事打击，中方对此表示反对和谴责。事实已经反复证明，军事手段解决不了问题，对话谈判是唯一的正确道路。中方敦促立即停止军事行动，避免局面进一步恶化。中方将继续积极致力于促和止战，为缓和局势紧张发挥建设性作",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224870",
+      "published_at": "2027-01-02T17:08:22+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "外交部回应美以再次打击伊朗：立即停止军事行动 避免局面恶化",
+      "summary": "外交部发言人就美国、以色列再次打击伊朗答记者问。 问：1月2日，美国和以色列对伊朗德黑兰、马什哈德、伊斯法罕等多地发动新一轮军事打击。",
+      "source": "新浪财经·央视新闻客户端",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/china/2027-01-02/doc-inkhhapc9622073.shtml",
+      "published_at": "2027-01-02T17:05:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "以色列防长称美以联合行动旨在消除威胁 已部署接返海外以公民",
+      "summary": "以色列国防部长利伯曼2日发表声明称，鉴于伊朗试图重建核计划、发展大规模杀伤性武器，以军与美军展开联合行动，旨在消除以色列面临的“生存威胁”。利伯曼表示，过去数小时已与安全部门进行多轮形势评估，并与后方事务协调机制举行讨论，以确保战争期间民事领域持续运转。他要求减少官僚程序，迅速回应民众需求。利伯曼还表示，将与交通部合作，负责安排身处海外的以色列人返回。（央视新闻）",
+      "source": "华尔街见闻·A股",
+      "region": "domestic",
+      "url": "https://wallstreetcn.com/livenews/3224867",
+      "published_at": "2027-01-02T17:03:45+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "2027年生猪供给有望收缩，猪价何时回升？",
+      "summary": "2026年生猪价格重心整体下移，全年多数时间运行于养殖成本线下方。 据国家统计局数据，2026年1月上旬，生猪（外三元）价格为12.5元/公斤，2月下旬下跌至10.8元/公斤...",
+      "source": "新浪财经·澎湃新闻",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-02/doc-inkhfwfi4773210.shtml",
+      "published_at": "2027-01-02T16:09:00+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "西安国资，开始向太空“撒钱”",
+      "summary": "每经记者|张静每经编辑|张文瑜 2026年末，西安商业航天领域接连传出融资消息。 11月下旬，陕西丝路天图卫星科技有限公司（以下简称“丝路天图”）完成A+轮融资；12月3日...",
+      "source": "新浪财经·每日经济新闻",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/china/2027-01-02/doc-inkhfrxp0702484.shtml",
+      "published_at": "2027-01-02T14:36:34+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "不只是穆杰塔巴·哈梅内伊，美以还以哪些伊朗高层官员为目标？",
+      "summary": "来源：金十数据 1． 最高领袖穆杰塔巴·哈梅内伊（以色列评估认为其已身亡） 57岁，出生于马什哈德，是阿里·哈梅内伊的次子。2026年3月，其父亲遭击杀后...",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxf9183131.shtml",
+      "published_at": "2027-01-02T13:12:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗高层官员遭袭目标有哪些？",
+      "summary": "1． 最高领袖穆杰塔巴·哈梅内伊（以色列评估认为其已身亡） 57岁，出生于马什哈德，是阿里·哈梅内伊的次子。2026年3月，其父亲遭击杀后，他被任命为伊朗最高领袖。",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxi9763011.shtml",
+      "published_at": "2027-01-02T13:10:54+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "港股与中概互联"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "遭美军巨型炸弹打击的岛屿，曾卷入过往美伊争端",
+      "summary": "作为美军巨型“炸弹之母”打击目标的波斯湾法尔斯岛，众所周知由伊朗伊斯兰革命卫队控制，并曾在过往的美伊冲突中现身。 美国周五在伊朗领土上投下了其最大的常规制导炸弹...",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhfrxm4805726.shtml",
+      "published_at": "2027-01-02T12:43:16+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "美国民主党称要阻止升级伊朗战争 有议员拟提案弹劾特朗普",
+      "summary": "美国总统唐纳德·特朗普对伊朗发动新一轮军事打击后不久，民主党人就誓言要在周日掌控国会后限制白宫单方面发动战争的能力。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhfmrp4919602.shtml",
+      "published_at": "2027-01-02T12:13:27+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "分析师：亚洲股市将承压，美元或因伊朗局势走强",
+      "summary": "分析师表示，在美国和以色列对伊朗发动最新一轮袭击后，亚洲股市周一开盘预计将面临抛售，而此次袭击对石油市场的影响，可能将决定这轮跌势的持续时间和强度。",
+      "source": "新浪财经·环球市场播报",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2027-01-02/doc-inkhfmrp4918894.shtml",
+      "published_at": "2027-01-02T12:12:23+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "宏观与利率汇率",
+        "大宗商品与能源"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "伊朗议长称将对敌人及其盟友实施“毁灭性打击”",
+      "summary": "伊朗伊斯兰议会议长卡利巴夫2日在社交媒体上发文称，伊朗将对“罪恶的敌人”及其在本地区和其他地区的盟友实施“不受限制且行之有效的毁灭性打击”，并“为牺牲的兄弟们报仇”。",
+      "source": "新浪财经·央视新闻客户端",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhfmrp4908328.shtml",
+      "published_at": "2027-01-02T11:45:21+08:00",
+      "importance": "B",
+      "related_sectors": [
+        "市场综合"
+      ],
+      "tape_feedback": "WATCHING",
+      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
+    },
+    {
+      "title": "4.2万户股民懵了！损失敞口或达5.3亿元，000797：子公司已报案",
+      "summary": "来源：大众证券报 2026年最后一个交易日，中国武夷（000797）股价午后突然“跳水”，并直奔跌停价而去。 就在投资者不知所措之际，中国武夷公布了一则令市场震惊的消息——公司...",
+      "source": "新浪财经·市场资讯",
+      "region": "domestic",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfmrr0747240.shtml",
+      "published_at": "2027-01-02T11:35:00+08:00",
       "importance": "B",
       "related_sectors": [
         "市场综合"
@@ -4484,133 +4891,6 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "伊朗伊斯兰革命卫队称摧毁以色列国防部建筑",
-      "summary": "伊朗媒体报道，伊朗伊斯兰革命卫队2日称，伊朗反击摧毁了以色列国防部建筑。此外，美军位于阿联酋、卡塔尔的空军基地的雷达设施和燃料库等也被摧毁。目前尚无法证实伊朗方面的说法。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224786",
-      "published_at": "2027-01-02T11:24:56+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "以军称打击伊朗境内数百个军事目标",
-      "summary": "以色列军方2日发表声明说，以军打击了伊朗境内西部和中部包括发射阵地、武器存储设施、防空系统在内的数百个军事目标。以空军正在对伊朗展开持续打击。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224785",
-      "published_at": "2027-01-02T11:22:42+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊媒说伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
-      "summary": "据伊朗法尔斯通讯社2日报道，伊斯兰革命领袖高级顾问赛义德·贾利利的亲属已证实，贾利利及其妻子和儿子在美以袭击中遇难。 (新华社)",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224784",
-      "published_at": "2027-01-02T11:21:23+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "拾级而上 上汽集团2026全年销售451.3万辆 同比实现正增长",
-      "summary": "2026年，面对国内市场承压、海外竞争加剧的复杂形势，上汽集团进一步深化国资国企改革，迎难而上奋力开拓市场，将“懂车更懂你”理念全面融入企业创新转型实践。12月，上汽集团销售整车49.6万辆，同比增长近25%，单月销量重回榜首，年底完美收官；2026全年销售整车451.3万辆，同比实现正增长、大幅跑赢行业增速，自主品牌销量占比超过七成，新能源车销量、海外销量双双创下历史最高纪录，发展新动能更加强劲。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224783",
-      "published_at": "2027-01-02T11:20:35+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "高股息与红利",
-        "汽车与机器人"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊朗称美国与以色列发动侵略的基地已被摧毁",
-      "summary": "当地时间2日，伊朗伊斯兰革命卫队发表声明称，在发起“明确胜利”行动后，革命卫队航空航天部队的战斗人员使用弹道导弹和无人机群，彻底摧毁了美国与以色列发动对伊朗侵略的基地。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224782",
-      "published_at": "2027-01-02T11:18:36+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "汽车与机器人"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊朗原子能组织称福尔多核设施遭美以袭击",
-      "summary": "当地时间2日清晨，伊朗原子能组织宣布，在2日凌晨美以敌对势力对伊朗境内多地发动的袭击中，伊朗福尔多核设施也成了袭击目标。根据伊朗核安全监管中心的评估，并考虑到现有的安全措施与预防手段，该设施周边居民不存在遭受辐射污染的风险。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224781",
-      "published_at": "2027-01-02T11:12:45+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
-      "summary": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，但尚无法确认。报道援引一名美国高级官员的话表示，以色列告诉美国，它认为穆杰塔巴已在袭击中身亡，但目前没有办法确认。“如果他当时在那栋建筑里，他就死了。那栋建筑被夷平了。”该美国官员说。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224780",
-      "published_at": "2027-01-02T11:05:40+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊朗外长称美国流氓国家",
-      "summary": "伊朗外长阿拉格齐对伊朗国家电视台表示：“这场战争证明，美国是一个流氓国家，也是世界和平的威胁。”（CCTV国际时讯）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224779",
-      "published_at": "2027-01-02T11:02:52+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "CONFIRMED",
-      "tape_note": "结合今日全市场涨停池与板块涨幅榜，消费方向处于强势共振，关注核心承接"
-    },
-    {
-      "title": "伊朗最高国家安全委员会秘书：将对美国和以色列利益实施沉重打击",
-      "summary": "当地时间1月2日，伊朗最高国家安全委员会秘书雷扎伊在社交媒体发文称，伊朗武装力量将对美国、以色列以及所有参与战争的各方在中东地区乃至地区以外的利益实施沉重打击，给敌人一个永生难忘的历史性教训。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224778",
-      "published_at": "2027-01-02T11:00:42+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "“黎叔”摇来3大盟友，华谊兄弟得救了？",
       "summary": "“黎叔”面子大 作者 | 高岩 贾紫聪 来源 | 野马财经 华谊兄弟的“白衣骑士”黎瑞刚，摇来了三大盟友，解决了华谊兄弟的燃眉之急。 2026年12月29日晚，华谊兄弟（300027...",
       "source": "新浪财经·市场资讯",
@@ -4625,251 +4905,12 @@
       "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
     },
     {
-      "title": "中东多国响起防空警报",
-      "summary": "美以今天（1月2日）重启对伊朗大规模空袭，伊朗随即发起反击。截至目前，阿联酋、卡塔尔、巴林、沙特阿拉伯等有美军基地的地区国家均已响起放空警报，称正在拦截“敌对目标”。 以色列军方最新称，已监测到伊朗导弹第9次来袭。 （CCTV国际时讯）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224777",
-      "published_at": "2027-01-02T10:59:20+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊朗最高安全官员：将沉重打击所有参战方利益",
-      "summary": "伊朗最高国家安全委员会秘书雷扎伊2日在社交媒体上表示，伊朗武装力量将对美国、以色列及所有参战方在中东地区乃至更广范围内的利益实施沉重打击。伊朗将给敌人一个“历史性的、难以忘记的教训”。 (新华社)",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224776",
-      "published_at": "2027-01-02T10:57:04+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "上汽集团2026全年销售整车451.3万辆",
-      "summary": "2026年12月，上汽集团销售整车49.6万辆，同比增长近25%。上汽集团2026全年销售整车451.3万辆，同比实现正增长，自主品牌销量占比超过七成，新能源车销量、海外销量双双创下历史最高纪录。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224775",
-      "published_at": "2027-01-02T10:55:41+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "汽车与机器人"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "特朗普称袭击伊朗不设时限",
-      "summary": "当地时间1月1日晚，美国总统特朗普在接受《纽约时报》采访时表示，美国此次对伊朗发动的军事行动“不设时间限制，将持续至美方实现目标”。特朗普称，美国已经切断伊朗几乎所有石油收入，但他认为，仅依靠经济制裁需要很长时间才能赢得这场冲突。特朗普表示，伊朗长期采用易货贸易方式，对资金的依赖程度相对较低，因此能够比预期坚持更长时间。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224774",
-      "published_at": "2027-01-02T10:50:10+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大宗商品与能源"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
-      "summary": "伊朗媒体2日报道称，伊朗当天发布红色网络警报，以应对可能发生的网络安全事件。（新华社）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224773",
-      "published_at": "2027-01-02T10:46:42+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
       "title": "“火力两倍于‘史诗怒火’”！特朗普：对伊军事行动远未结束",
       "summary": "当地时间1月1日晚，美国总统特朗普在接受采访时表示，美国和以色列对伊朗发动的军事行动“远未结束”，并称此次军事行动将持续很长时间，“无论付出什么代价”。",
       "source": "新浪财经·证券时报",
       "region": "domestic",
       "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhfmrr0719027.shtml",
       "published_at": "2027-01-02T10:44:47+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "三部门：推动建立小程序平台检查监控制度",
-      "summary": "市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。《指引》根据《中华人民共和国电子商务法》《中华人民共和国消费者权益保护法》《网络交易监督管理办法》《网络交易平台规则监督管理办法》等有关规定，对网络交易小程序平台经营者提出具体合规要求，指导平台建立健全管理制度，落实主体责任，维护网络交易市场秩序。",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224772",
-      "published_at": "2027-01-02T10:36:04+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "大消费"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡",
-      "summary": "当地时间1月1日晚，美国总统特朗普称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。特朗普声称，两人均已死亡的可能性为50%，甚至可能达到70%。特朗普称，预计将在24至48小时内获知结果。（央视新闻）",
-      "source": "华尔街见闻·A股",
-      "region": "domestic",
-      "url": "https://wallstreetcn.com/livenews/3224771",
-      "published_at": "2027-01-02T10:31:11+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
-      "summary": "美国《纽约时报》援引两名国防官员的话报道说，以色列正在评估伊朗最高领袖穆杰塔巴·哈梅内伊是否在美以首轮打击中死亡。",
-      "source": "新浪财经·央视新闻客户端",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/2027-01-02/doc-inkhffip9932316.shtml",
-      "published_at": "2027-01-02T10:12:48+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "以媒：美军打击伊朗镐山",
-      "summary": "以色列媒体2日称，美军打击了伊朗镐山。 镐山位于伊朗中部伊斯法罕省纳坦兹核设施附近，被认为是伊朗最坚固的地下核设施之一。特朗普此前已多次威胁要对镐山地下核设施发动...",
-      "source": "新浪财经·央视",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9339098.shtml",
-      "published_at": "2027-01-02T09:53:30+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
-      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "source": "CNBC Markets",
-      "region": "overseas",
-      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "published_at": "2027-01-02T09:47:44+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "宏观与利率汇率"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美国候任众议长呼吁暂停先进AI模型开发，五大科技巨头下月将罕见同时出席众议院听证会",
-      "summary": "来源：中新经纬 据英国《金融时报》2日报道，即将出任众议院议长的众议院民主党领袖哈基姆・杰弗里斯，呼吁暂停先进人工智能模型研发。",
-      "source": "新浪财经·市场资讯",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffir4971845.shtml",
-      "published_at": "2027-01-02T09:46:53+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "AI算力与科技"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "10连跌停！昔日“步行街之王”，锁定退市",
-      "summary": "2026年12月31日，A股最后一个交易日，美邦服饰（002269）（002269.SZ）午盘后继续封死跌停，截至14：48报0.37元，跌幅9.76%，全天一字板，成交额仅585万元，总市值缩水至9...",
-      "source": "新浪财经·21世纪经济报道",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhffim9329475.shtml",
-      "published_at": "2027-01-02T09:28:13+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "FADE_RISK",
-      "tape_note": "宏观偏鹰或风险事件催化，警惕承压方向低开惯性下杀"
-    },
-    {
-      "title": "美国民主党称将设法阻止特朗普升级对伊战争 议员拟提弹劾案",
-      "summary": "美国总统特朗普对伊朗发动新一轮军事打击后不久，民主党人誓言，将在周日掌控国会后限制白宫单方面发动战争的能力。 对伊朗发动的新一轮袭击给即将掌权的民主党人带来新的...",
-      "source": "新浪财经·环球市场播报",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffim9323617.shtml",
-      "published_at": "2027-01-02T09:27:25+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美媒称美军对伊朗使用“炸弹之母”",
-      "summary": "美国媒体1日援引美军官员的话报道，美军在对伊朗军事行动中使用了被称为“炸弹之母”的GBU-43炸弹，这是美军十年来首次使用该炸弹。",
-      "source": "新浪财经·新华社",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffip9902928.shtml",
-      "published_at": "2027-01-02T09:24:26+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "688100披露：中标9个项目",
-      "summary": "2026年12月31日，威胜信息（688100）公告称，公司在2026年12月中标9个项目，涉及电力计量设备、通信模块、配网物资及水表采购等。",
-      "source": "新浪财经",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2027-01-02/doc-inkhffir4946511.shtml",
-      "published_at": "2027-01-02T08:54:31+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "AI算力与科技",
-        "高股息与红利"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "以军总参谋长下令大规模增兵应对潜在多战线局势",
-      "summary": "当地时间2日凌晨，以色列国防军发表声明说，作为对伊朗“真正同盟”联合军事行动的一部分，以军总参谋长扎米尔已下令大规模增派兵力...",
-      "source": "新浪财经·央视新闻客户端",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffit0783301.shtml",
-      "published_at": "2027-01-02T08:41:51+08:00",
-      "importance": "B",
-      "related_sectors": [
-        "市场综合"
-      ],
-      "tape_feedback": "WATCHING",
-      "tape_note": "常规资讯，以次日板块量能与涨停池真实反馈为准，切勿凭消息盲追"
-    },
-    {
-      "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
-      "summary": "新华社快讯：美国国会参议院民主党领袖查克·舒默称，参议院民主党将动用一切可用的宪法工具来制约总统特朗普。",
-      "source": "新浪财经·新华视点",
-      "region": "domestic",
-      "url": "https://finance.sina.com.cn/world/2027-01-02/doc-inkhffit0765340.shtml",
-      "published_at": "2027-01-02T08:13:58+08:00",
       "importance": "B",
       "related_sectors": [
         "市场综合"
@@ -5629,6 +5670,17 @@
   },
   "update_history": [
     {
+      "time_cst": "2027-01-02 19:14:22 CST",
+      "trade_date": "2026-12-31",
+      "sources_ok": "12/12",
+      "zt_zb_dt": "77涨停 / 18炸 / 16跌停",
+      "news_count": 91,
+      "s_news_count": 6,
+      "turnover_trillion": 1.31,
+      "top_mainline": "软件开发 (92.5分)",
+      "cycle_phase": "启动试错期"
+    },
+    {
       "time_cst": "2027-01-02 11:37:37 CST",
       "trade_date": "2026-12-31",
       "sources_ok": "12/12",
@@ -5789,17 +5841,6 @@
       "zt_zb_dt": "60涨停 / 15炸 / 15跌停",
       "news_count": 100,
       "s_news_count": 2,
-      "turnover_trillion": 1.16,
-      "top_mainline": "软件开发 (82.7分)",
-      "cycle_phase": "分歧震荡期（聚焦主线）"
-    },
-    {
-      "time_cst": "2026-12-29 20:12:16 CST",
-      "trade_date": "2026-12-29",
-      "sources_ok": "12/12",
-      "zt_zb_dt": "60涨停 / 15炸 / 15跌停",
-      "news_count": 98,
-      "s_news_count": 12,
       "turnover_trillion": 1.16,
       "top_mainline": "软件开发 (82.7分)",
       "cycle_phase": "分歧震荡期（聚焦主线）"
